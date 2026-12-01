@@ -33,7 +33,6 @@ Toca **“Download Pack”** (Check Pack) para cada par de idiomas que vayas a u
 Activa el modo avión o pierde la señal: SubLive sigue traduciendo con los paquetes que ya están en el teléfono, tanto en el modo System Audio como en Microphone.
 
 * Los idiomas o pares nuevos no se pueden descargar hasta que vuelvas a tener conexión
-* Los modelos locales opcionales de Qwen son aparte: no vienen en la descarga de la app y deben instalarse por separado (~680 MB)
 
 > **Antes de un vuelo o un viaje:** abre SubLive la noche anterior, ejecuta Download Speech y Download Pack para tus pares y confirma que ambos digan Ready. Esa es toda la configuración sin conexión.
 
@@ -43,10 +42,6 @@ Activa el modo avión o pierde la señal: SubLive sigue traduciendo con los paqu
 
 No. Los recursos de voz y traducción de primer uso deben descargarse una vez, y eso necesita internet. Después, la traducción funciona en el dispositivo sin conexión.
 
-### ¿Los modelos Qwen vienen incluidos en la descarga?
-
-No. Los modelos locales de Qwen no forman parte de la descarga de App Store: deben instalarse por separado y pesan aproximadamente 680 MB.
-
 ### ¿Cuánto cuesta?
 
-SubLive Pro comienza con un 3-day free trial, luego $2.99/month o $24.99/year. El uso gratis es de 10 minutos en total, luego 5 minutos por día (se reinicia a diario, nunca se acumula).
+SubLive Pro comienza con una prueba gratis de 3 días, luego $2.99/month o $24.99/year. El uso gratis es de 10 minutos en total, luego 5 minutos por día (se reinicia a diario, nunca se acumula).
