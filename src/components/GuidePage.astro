@@ -1,0 +1,50 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { alternatesFor } from '../i18n/langs.ts';
+const { lang, dict, guide, related } = Astro.props;
+const { Content } = await guide.render();
+const APP_STORE = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871';
+const prefix = lang === 'en' ? '' : `/${lang}`;
+const guideHref = (slug) => `${prefix}/guides/${slug}`;
+const slug = guide.slug.split('/').pop();
+const alternates = alternatesFor((l) => (l.path ? `/${l.path}/guides/${slug}/` : `/guides/${slug}/`));
+---
+<Layout lang={lang} title={`${guide.data.title} — SubLive`} description={guide.data.dek} alternates={alternates}>
+<div class="view article article-page">
+<div class="wrap">
+<div class="crumb"><a class="back-btn" href={`${prefix}/#guides`}>{dict.guideBack}</a></div>
+<div class="art-hero">
+<span class="pill">{guide.data.scenario}</span>
+<h1 style="margin-top:16px">{guide.data.title}</h1>
+<p class="dek">{guide.data.dek}</p>
+<div class="art-meta">{guide.data.meta.map((m) => <span class="tag">{m}</span>)}</div>
+</div>
+<Content />
+<div class="cta-card">
+<div>
+<h3>{dict.guideCtaTitle}</h3>
+<p>{dict.guideCtaText}</p>
+</div>
+<a class="btn btn-apple" href={APP_STORE} target="_blank" rel="noopener" aria-label={dict.appStoreAria} style="background:#fff;color:#000">
+<span><small>{dict.ctaDownloadSmall}</small><strong>{dict.ctaDownloadStrong}</strong></span>
+</a>
+</div>
+<h2 style="margin-top:28px">{dict.guideKeepReading}</h2>
+<div class="guides" style="margin-top:14px">
+{related.map((g) => (
+<a class="guide-card" href={guideHref(g.slug)}>
+<span class={`guide-cover cover-${g.slug}`}>
+<span class="plat">{g.data.scenario}</span>
+<span class="big">{g.data.cardTitle}</span>
+</span>
+<span class="guide-body">
+<span class="meta-row">{g.data.meta.map((m, i) => (<><span>{m}</span>{i < g.data.meta.length - 1 && <span>•</span>}</>))}</span>
+<p>{g.data.cardDek}</p>
+<span class="read-link">{dict.readGuide}</span>
+</span>
+</a>
+))}
+</div>
+</div>
+</div>
+</Layout>
