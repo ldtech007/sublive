@@ -17,37 +17,37 @@ updated: "2026-12-01"
 
 O SubLive traduz áudio. Um vídeo pausado, uma transmissão silenciada ou uma cena sem fala não gera legendas — não há nada para traduzir.
 
-* Aperte play e aumente o volume
-* Espere haver fala de fato — trechos só com música não produzem nada
+- Aperte play e aumente o volume
+- Espere haver fala de fato — trechos só com música não produzem nada
 
 ### Passo 1: O conteúdo é protegido por DRM?
 
 Conteúdo protegido (DRM) pode bloquear o compartilhamento de áudio no nível do iOS. Se um app ou vídeo nunca gera legendas enquanto outros geram, essa é a causa provável — e nenhuma configuração do SubLive pode contornar isso.
 
-* Teste com um vídeo sem proteção para confirmar que o SubLive em si funciona
+- Teste com um vídeo sem proteção para confirmar que o SubLive em si funciona
 
 ### Passo 2: O idioma de origem está certo?
 
 O reconhecimento segue o idioma de origem que você selecionou. Fala em coreano com a origem ajustada para japonês não vai produzir nada útil.
 
-* Ajuste a origem para o idioma que está sendo falado de fato
-* O SubLive não detecta o idioma de origem automaticamente — é você quem escolhe
-* Confira se o par está entre os suportados
+- Ajuste a origem para o idioma que está sendo falado de fato
+- O SubLive não detecta o idioma de origem automaticamente — é você quem escolhe
+- Confira se o par está entre os suportados
 
 ### Passo 3: O pacote está pronto?
 
 Se os recursos de fala ou tradução não foram baixados, o Start fica desativado ou o par não consegue rodar.
 
-* Confirme **“Speech Ready”** depois de **“Download Speech”**
-* Confirme **“Pack Ready”** depois de **“Download Pack”** / Check Pack
-* O primeiro download precisa de internet — reconecte e termine o download
+- Confirme **“Speech Ready”** depois de **“Download Speech”**
+- Confirme **“Pack Ready”** depois de **“Download Pack”** / Check Pack
+- O primeiro download precisa de internet — reconecte e termine o download
 
 ### Passo 4: Sua cota grátis acabou?
 
 O uso grátis é de 10 minutos no total, depois 5 minutos por dia. Quando os 5 minutos do dia acabam, as legendas param até a cota zerar no dia seguinte — os minutos não usados nunca acumulam, então também não dá para guardá-los.
 
-* O SubLive Pro tira o limite de minutos: toque em **“Unlock SubLive Pro”** ou **“Começar o teste grátis de 3 dias”**
-* Para quem não é Pro, o paywall reaparece ao abrir o app e quando ele volta para o primeiro plano
+- O SubLive Pro tira o limite de minutos: toque em **“Unlock SubLive Pro”** ou **“Começar o teste grátis de 3 dias”**
+- Para quem não é Pro, o paywall reaparece ao abrir o app e quando ele volta para o primeiro plano
 
 > **Ainda nada?** Reinicie a sessão: pare a tradução, confirme Speech Ready e Pack Ready, selecione o par de idiomas de novo, toque em “Start Translation” e refaça a etapa do diálogo do sistema — no iOS 26.4, escolha SubLive no seletor e toque em Iniciar transmissão; no iOS 27+, é só confirmar no diálogo.
 
