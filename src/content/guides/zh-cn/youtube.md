@@ -32,8 +32,7 @@ updated: "2026-12-01"
 
 在 iOS 弹窗里确认共享，点 <strong>Start Broadcast</strong>，等待倒计时。
 
-- iOS 26.4：系统菜单里会出现一个选择列表——选 <strong>SubLive</strong>，再点「开始直播」
-- iOS 27+：在系统菜单里选 SubLive 就行，不用再多点一步
+- 在系统菜单里选 <strong>SubLive</strong>，再点「开始直播」
 - 只采集音频——画面从不保存或传输
 
 ### Step 3: 关掉弹窗，播放音频
