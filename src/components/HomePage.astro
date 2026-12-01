@@ -128,9 +128,16 @@ const APP_STORE = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id
 <h2 class="title" set:html={dict.howTitle}></h2>
 <p class="sub">{dict.howSub}</p>
 <div class="how">
-<article class="how-card"><div class="num">1</div><h3>{dict.step1Title}</h3><p set:html={dict.step1Text}></p></article>
-<article class="how-card"><div class="num">2</div><h3>{dict.step2Title}</h3><p set:html={dict.step2Text}></p></article>
-<article class="how-card"><div class="num">3</div><h3>{dict.step3Title}</h3><p set:html={dict.step3Text}></p></article>
+<article class="how-card"><img class="how-img" src="/how-step1.jpg" alt={dict.step1Title} loading="lazy"><div class="num">1</div><h3>{dict.step1Title}</h3><p set:html={dict.step1Text}></p></article>
+<article class="how-card"><img class="how-img" src="/how-step2.jpg" alt={dict.step2Title} loading="lazy"><div class="num">2</div><h3>{dict.step2Title}</h3><p set:html={dict.step2Text}></p></article>
+<article class="how-card"><img class="how-img" src="/how-step3.jpg" alt={dict.step3Title} loading="lazy"><div class="num">3</div><h3>{dict.step3Title}</h3><p set:html={dict.step3Text}></p></article>
+</div>
+<div class="how-shots">
+<h3>{dict.resultTitle}</h3>
+<div class="shots">
+<figure><img src="/how-picker.jpg" alt={dict.resultPickerCaption} loading="lazy"><figcaption>{dict.resultPickerCaption}</figcaption></figure>
+<figure><img src="/how-live.jpg" alt={dict.resultLiveCaption} loading="lazy"><figcaption>{dict.resultLiveCaption}</figcaption></figure>
+</div>
 </div>
 <div class="modes">
 <article class="mode-card"><span class="ui">{dict.modeCardSystemUi}</span><h3>{dict.modeCardSystemTitle}</h3><p>{dict.modeCardSystemText}</p></article>
