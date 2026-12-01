@@ -27,8 +27,7 @@ Machen Sie das vor dem Meeting über WLAN — der erste Download braucht Interne
 
 Wählen Sie **"System Audio — Translate video and app audio"**. Das ist derselbe Modus wie bei Weverse, TikTok und YouTube: Er erfasst den Ton einer anderen App, nur Ton, und speichert oder überträgt niemals Ihren Bildschirm.
 
-- Unter iOS 26.4 wählen Sie SubLive in der Systemauswahl und tippen auf **„Übertragung starten“**
-- Ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog
+- Wählen Sie SubLive in der Systemauswahl und tippen Sie auf **„Übertragung starten“** — warten Sie dann den Countdown ab
 
 ### Schritt 2: Sprachen einstellen, dann dem Anruf beitreten
 
