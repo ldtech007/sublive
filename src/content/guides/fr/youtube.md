@@ -18,31 +18,31 @@ updated: "2026-12-01"
 
 “Start Translation” n'est activé qu'une fois les ressources de votre paire présentes sur le téléphone :
 
-* Touchez **“Download Speech”** → attendez **“Speech Ready”**
-* Touchez **“Download Pack”** → attendez **“Pack Ready”**
+- Touchez **“Download Speech”** → attendez **“Speech Ready”**
+- Touchez **“Download Pack”** → attendez **“Pack Ready”**
 
 ### Étape 1 : Choisissez les langues et démarrez
 
 Choisissez **“System Audio — Translate video and app audio”**, réglez la source sur la langue parlée dans la vidéo et la cible sur la vôtre, puis touchez **“Start Translation”**.
 
-* Exemple : une vidéo de cuisine en coréen → coréen → anglais
-* La langue source doit correspondre à l'audio, et la paire doit être disponible
+- Exemple : une vidéo de cuisine en coréen → coréen → anglais
+- La langue source doit correspondre à l'audio, et la paire doit être disponible
 
 ### Étape 2 : Confirmez dans la boîte de dialogue système
 
 Confirmez le partage dans la boîte de dialogue iOS, touchez **Démarrer la diffusion**, puis attendez le compte à rebours.
 
-* iOS 26.4 : choisissez **SubLive** dans le sélecteur système, puis touchez **Démarrer la diffusion**
-* iOS 27+ : confirmez simplement le partage dans la boîte de dialogue système
-* Seul l'audio est capté — jamais l'image de votre écran
+- iOS 26.4 : choisissez **SubLive** dans le sélecteur système, puis touchez **Démarrer la diffusion**
+- iOS 27+ : confirmez simplement le partage dans la boîte de dialogue système
+- Seul l'audio est capté — jamais l'image de votre écran
 
 ### Étape 3 : Fermez et lancez l'audio
 
 Touchez en dehors de la boîte de dialogue pour la fermer, basculez vers YouTube et lancez la vidéo. Les sous-titres flottent dans la fenêtre **“PiP”**.
 
-* Mettez la vidéo en pause et les sous-titres se mettent en pause aussi — pas d'audio, pas de sous-titres
-* Revenez en arrière et SubLive retraduit ce passage pendant sa relecture
-* Les vidéos protégées (DRM) peuvent bloquer entièrement le partage audio
+- Mettez la vidéo en pause et les sous-titres se mettent en pause aussi — pas d'audio, pas de sous-titres
+- Revenez en arrière et SubLive retraduit ce passage pendant sa relecture
+- Les vidéos protégées (DRM) peuvent bloquer entièrement le partage audio
 
 > **Pourquoi ça fonctionne quand la traduction automatique ne fonctionne pas :** YouTube traduit des fichiers de sous-titres ; SubLive traduit le son lui-même, donc l'absence de piste de sous-titres n'a aucune importance.
 
