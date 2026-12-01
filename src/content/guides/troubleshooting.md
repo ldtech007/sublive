@@ -49,7 +49,7 @@ Free use is 10 minutes total, then 5 minutes per day. When the day's 5 minutes a
 - SubLive Pro removes the minute limit: tap **“Unlock SubLive Pro”** or **“Start 3-Day Free Trial”**
 - For non-Pro users the paywall reappears on cold start and when the app returns to the foreground
 
-> **Still nothing?** Restart the session: stop translation, confirm Speech Ready and Pack Ready, re-select the language pair, tap “Start Translation”, and redo the system dialog step — on iOS 26.4, pick SubLive in the system picker and tap Start Broadcast; on iOS 27+, pick SubLive in the system picker.
+> **Still nothing?** Restart the session: stop translation, confirm Speech Ready and Pack Ready, re-select the language pair, tap “Start Translation”, and redo the system dialog step — pick SubLive in the system picker, then tap Start Broadcast and wait for the countdown.
 
 ## FAQ
 
