@@ -33,8 +33,7 @@ Wählen Sie **„System Audio — Translate video and app audio“**, stellen Si
 
 Bestätigen Sie die Freigabe im iOS-Dialog.
 
-- Unter iOS 26.4 wählen Sie **SubLive** in der Systemauswahl und tippen auf **„Übertragung starten“** — warten Sie dann den Countdown ab
-- Ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog
+- Wählen Sie **SubLive** in der Systemauswahl und tippen Sie auf **„Übertragung starten“** — warten Sie dann den Countdown ab
 - Nur Ton — Ihr Bildschirm wird niemals gespeichert oder übertragen
 
 ### Schritt 3: Schließen & Ton abspielen
