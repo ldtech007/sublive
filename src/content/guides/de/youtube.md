@@ -30,10 +30,10 @@ Wählen Sie **„System Audio — Translate video and app audio“**, stellen Si
 
 ### Schritt 2: Im Systemdialog bestätigen
 
-Bestätigen Sie die Freigabe im iOS-Dialog, tippen Sie auf **Start Broadcast** und warten Sie den Countdown ab.
+Bestätigen Sie die Freigabe im iOS-Dialog.
 
-* iOS 26.4: Wählen Sie **SubLive** im ReplayKit-Broadcast-Picker
-* iOS 27+: Der native ScreenCaptureKit-Ablauf übernimmt es
+* iOS 26.4: Wählen Sie **SubLive** in der Systemauswahl und tippen Sie auf **„Übertragung starten“** — warten Sie dann den Countdown ab
+* iOS 27+: Bestätigen Sie die Freigabe direkt im Systemdialog
 * Es wird nur Ton erfasst — niemals Ihre Bildschirmbilder
 
 ### Schritt 3: Schließen & Ton abspielen
@@ -54,7 +54,7 @@ Ja, solange iOS den Ton teilt. Dieselben System-Audio-Schritte gelten — Premie
 
 ### Wird etwas zum Übersetzen an einen Server gesendet?
 
-Die Übersetzungsberechnung läuft auf dem Gerät, nachdem die Sprach- und Übersetzungsressourcen für die erste Nutzung heruntergeladen wurden (dieser Download braucht Internet). Die App enthält Firebase Analytics.
+Nein. Die Übersetzung läuft direkt auf Ihrem iPhone, nachdem die Sprach- und Übersetzungsressourcen für die erste Nutzung heruntergeladen wurden — dieser erste Download braucht Internet, danach funktioniert es offline.
 
 ### Was kostet es?
 
