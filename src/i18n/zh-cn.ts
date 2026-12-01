@@ -1,0 +1,168 @@
+// SubLive 内容站简体中文（zh-CN）字符串，面向海外华人用户。
+//
+// 由 src/i18n/en.ts 翻译而来，只翻译 VALUES——键、结构、导出形式与英文版完全一致。
+// 详见 I18N_KEYS.md 的翻译规则。
+//
+// 保持原样、不翻译：SubLive、PiP、System Audio、Microphone、"Download Speech"、
+// "Speech Ready"、"Download Pack"、"Pack Ready"、"Start Translation"、
+// "Start 3-Day Free Trial"、"Unlock SubLive Pro"、"Live Translation"、App Store、
+// iOS 26.4+、$2.99/month、$24.99/year，以及 <strong> / <br/> 标签和
+// guideCountTemplate 里的 {shown} / {total} 占位符。
+// App 内语言选择器里显示的语言名（Mandarin (Simplified) 等）也保持英文原样。
+//
+// 注意：SubLive 未在中国大陆 App Store 上架，本文件任何文案都不得暗示
+// 中国大陆有售或可在大陆下载。
+
+export const dict = {
+  // 页面默认值（页面未传标题时 Layout 回退到这里）。
+  defaultTitle: "SubLive - Live Video Subtitles",
+  defaultDescription: "任何视频或语音，都能实时出字幕、实时翻译。悬浮画中画窗口让你切换到其他 App 时也能继续翻译！",
+
+  // 顶部导航 + 页脚。
+  navLogoAlt: "SubLive App 图标",
+  navGuides: "指南",
+  navHow: "使用方法",
+  navPricing: "价格",
+  navGetApp: "下载 App",
+  footerTagline: "SubLive - Live Video Subtitles • PiP Audio & Speech Translator • sublive.ldtiger.com",
+  footerLine2: "iOS 26.4+ • 11 source → 21 target languages • 3-day free trial • $2.99/month • $24.99/year",
+  footerDownload: "在 App Store 下载",
+
+  // App Store 按钮（首屏、价格区、指南 CTA 共用这两项）。
+  appStoreAria: "在 App Store 下载 SubLive",
+  ctaDownloadSmall: "在",
+  ctaDownloadStrong: "App Store",
+
+  // 首屏。
+  heroIconAlt: "SubLive App 图标——蓝紫渐变，带白色声波条和麦克风",
+  heroPill: "LIVE • iPhone 悬浮 PiP 字幕",
+  heroTitle: "SubLive",
+  heroAppStoreName: "App Store：“SubLive - Live Video Subtitles”• PiP Audio & Speech Translator",
+  heroLead: "任何视频或语音，都能实时出字幕、实时翻译。悬浮画中画窗口让你切换到其他 App 时也能继续翻译！",
+  heroCtaGuides: "查看指南 ↓",
+  heroMetaTrial: "3 天免费试用",
+  heroMetaIos: "iOS 26.4+",
+  heroMetaPip: "悬浮 PiP 窗口",
+  heroMetaOnDevice: "Apple 端侧翻译",
+  audioNoteBefore: "在 System Audio 模式下，SubLive 会采集",
+  audioNoteStrong: "任意 App 的音频",
+  audioNoteAfter: "——仅音频，不会保存或传输你的画面。视频暂停时不会出字幕，受保护（DRM）内容可能会阻止音频共享。",
+
+  // 手机演示（仅标签——字幕行仍硬编码在演示脚本里）。
+  demoAriaLabel: "根据 App Store 预览截图还原的 SubLive 演示",
+  demoPipPairZh: "EN → ZH • Live Translation • PiP",
+  demoPipPairEs: "EN → ES • Live Translation • PiP",
+  demoVidTitle: "开发者主题演讲：端侧实时语音与神经机器翻译",
+  demoVidChan: "DevTalks Live",
+  demoVidTags: "#AI #OnDevice #Tech",
+  demoPrevHead: "字幕跟着声音走",
+  demoPrevPill: "预览",
+  demoPrevCap: "麦克风音频；字幕同时出现在 App 内和 PiP 窗口",
+  demoSrcHead: "音频来源",
+  demoSrcGuide: "System Audio 指南",
+  demoModeSystemName: "System Audio",
+  demoModeSystemDesc: "翻译视频和 App 音频",
+  demoModeMicName: "Microphone",
+  demoModeMicDesc: "翻译身边的对话",
+  // App 内语言名——保持英文原样，不翻译。
+  demoLangMandarin: "Mandarin (Simplified)",
+  demoLangEnglish: "English (US)",
+  demoLangSpanish: "Spanish (ES)",
+  demoHint: "靠近说话的人，即可看到实时翻译",
+  demoStart: "Start Translation",
+  demoPause: "❚❚ 暂停演示",
+  demoPlay: "▶ 播放演示",
+  demoCaptionNote: "根据 SubLive 的 App Store 预览截图还原：开发者主题演讲正在播放，双语字幕出现在悬浮 PiP 窗口中，窗口可以拖到视频上方——切换到任何 App 都一直显示。",
+
+  // 数据条。
+  stat1Value: "11 → 21",
+  stat1Label: "可识别的源语言 → 可翻译成的目标语言",
+  stat2Value: "3 天",
+  stat2Label: "SubLive Pro 免费试用",
+  stat3Value: "10 分钟，之后每天 5 分钟",
+  stat3Label: "免费额度——每天重置，不累计",
+  stat4Value: "iOS 26.4+",
+  stat4Label: "Broadcast 流程 • 原生流程需要 iOS 27+",
+
+  // 使用方法。
+  howKicker: "使用方法",
+  howTitle: "设置一次。<br/>之后按播放就行。",
+  howSub: "在 “Start Translation” 可用之前，SubLive 需要先在你的 iPhone 上装好 Apple 的端侧资源。请先完成下面两项下载——首次下载需要联网，之后离线也能用。",
+  step1Title: "Download Speech",
+  step1Text: "在 SubLive 里点 <strong>“Download Speech”</strong>，等它显示 <strong>“Speech Ready”</strong>。这一步会安装 Apple 的语音识别资源（对应你的源语言）。",
+  step2Title: "Download Pack",
+  step2Text: "点 <strong>“Download Pack”</strong>（Check Pack），为你的语言对下载语言包，等它显示 <strong>“Pack Ready”</strong>。这是 Apple 翻译语言包——没就绪之前，开始按钮一直是灰的。",
+  step3Title: "Start Translation",
+  step3Text: "在下面选一种模式，选好语言，再点 <strong>“Start Translation”</strong>。字幕会出现在悬浮 <strong>“PiP”</strong> 窗口里，位于 <strong>“Live Translation”</strong> 下方。",
+  modeCardSystemUi: "System Audio——翻译视频和 App 音频",
+  modeCardSystemTitle: "System Audio",
+  modeCardSystemText: "采集其他 App 的音频——仅音频，绝不保存或传输你的画面。iOS 26.4 走 ReplayKit Broadcast 流程；iOS 27+ 走原生 ScreenCaptureKit 流程。具体步骤见下方每个视频指南。",
+  modeCardMicUi: "Microphone——翻译身边的对话",
+  modeCardMicTitle: "Microphone",
+  modeCardMicText: "通过 iPhone 麦克风收听会议和面对面交谈。不需要系统共享弹窗，也不需要选广播——允许麦克风权限后直接开始。",
+
+  // System Audio 说明框。
+  noteTitle: "System Audio 能做什么、不能做什么——说清楚",
+  noteBullet1: "它只采集<strong>其他 App 的音频</strong>。屏幕上的内容不会被保存或传输。",
+  noteBullet2: "<strong>暂停的视频不会出字幕</strong>——没有音频，就没东西可翻译。",
+  noteBullet3: "<strong>受保护（DRM）的内容可能会阻止音频共享</strong>，所以有些 App 和视频出不了字幕。",
+  noteBullet4: "你选的<strong>源语言必须和实际说的语言一致</strong>。",
+  noteBullet5: "语言对必须是 <strong>Apple 支持的组合</strong>——不支持的组合跑不起来。",
+
+  // 指南区。
+  guidesKicker: "使用指南",
+  guidesTitle: "按你真实的使用场景<br/>写的指南",
+  guidesSub: "Weverse、TikTok 和 YouTube 用的都是同一套通用 System Audio 流程——SubLive 没有针对其中任何一个 App 的专门集成。其他指南讲 Microphone 模式、离线使用、字幕样式、历史记录、故障排查，以及 iOS 26.4 和 iOS 27 的区别。",
+  filterAll: "全部指南",
+  filterVideo: "视频与直播",
+  filterEveryday: "对话与离线",
+  filterCustomise: "自定义与历史记录",
+  filterHelp: "帮助",
+  showMore: "显示更多指南",
+  // {shown} / {total} 由指南脚本在运行时替换。
+  guideCountTemplate: "已显示 {shown} 篇，共 {total} 篇指南",
+  guideCountEmpty: "这个分类下还没有指南。",
+  newBadge: "最新",
+  readGuide: "阅读指南 →",
+
+  // 价格区。
+  pricingKicker: "语言、试用与价格",
+  pricingTitle: "这些数字<br/>到底是什么意思",
+  langPanelTitle: "语言数量，说准确一点",
+  langPanelText: "“20 种语言”指的是 App 的界面语言数量，不是翻译语种数。语音识别和翻译各有自己的数字：",
+  fact1Value: "11",
+  fact1Label: "内置的识别源语言（Apple 在运行时也可能提供动态列表）",
+  fact2Value: "21",
+  fact2Label: "可以翻译成的目标语言",
+  fact3Value: "20",
+  fact3Label: "App 自身界面的语言",
+  recogLine: "可识别的源语言：中文 (zh_CN)、美式英语 (en_US)、英式英语 (en_GB)、日语 (ja_JP)、韩语 (ko_KR)、法语 (fr_FR)、德语 (de_DE)、西班牙语 (es_ES)、意大利语 (it_IT)、巴西葡萄牙语 (pt_BR)、印地语 (hi_IN)。",
+  langCheck1: "你选的源语言必须和实际说的语言一致",
+  langCheck2: "语言对必须受 Apple 支持",
+  langCheck3: "开始之前，先为你的语言对下载好语音资源和语言包",
+  tryPanelTitle: "试用 SubLive Pro",
+  tryPanelText: "需要 iOS 26.4 或更高版本。在付费墙上点 <strong>“Start 3-Day Free Trial”</strong> 开始试用，或点 <strong>“Unlock SubLive Pro”</strong> 直接订阅。",
+  tryCheck1: "<strong>3-day free trial</strong>：SubLive Pro 免费试用 3 天，之后 <strong>$2.99/month</strong> 或 <strong>$24.99/year</strong>",
+  tryCheck2: "免费额度：先给 <strong>10 分钟</strong>，之后<strong>每天 5 分钟</strong>",
+  tryCheck3: "每天的 5 分钟<strong>每天重置，不累计</strong>——没用完的分钟不会留到第二天",
+  tryCheck4: "非 Pro 用户每次冷启动、以及 App 回到前台时，付费墙会<strong>再次弹出</strong>",
+  tryCheck5: "随时可以在 iPhone 的订阅设置里取消",
+  searchHint: "在 App Store 搜索 “SubLive - Live Video Subtitles” • sublive.ldtiger.com",
+
+  // 端侧说明框。
+  deviceTitle: "端侧运行，但有几点要说清楚",
+  deviceBullet1: "Apple 的语音识别和翻译在<strong>设备端侧</strong>运行——但首次使用的语音和翻译资源要先下载下来，<strong>首次下载需要联网</strong>。",
+  deviceBullet2: "System Audio 是<strong>纯音频</strong>：SubLive 从不保存或传输你的画面。",
+  deviceBullet3: "可选的 Qwen 本地模型<strong>不包含在 App 下载里</strong>——需要另外侧载，大约 <strong>680 MB</strong>。",
+  deviceBullet4: "App 内含 <strong>Firebase Analytics</strong>，所以“什么都不离开手机”这个说法并不准确——翻译推理在端侧完成，但分析统计是有的。",
+
+  // 指南页。
+  guideBack: "← 所有指南",
+  guideCtaTitle: "下一场直播就试试",
+  guideCtaText: "Start 3-Day Free Trial • Unlock SubLive Pro • iOS 26.4+",
+  guideKeepReading: "继续阅读",
+};
+
+export type Dict = typeof dict;
+
+export default dict;
