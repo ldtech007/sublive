@@ -73,8 +73,8 @@ export const dict = {
   // 데모 자막 (데모 영상은 영어예요. 아래는 영상 아래에 표시되는 한국어 자막 문구예요).
   demoSubLong: "음성 인식과 번역은 휴대폰 안에서 바로 이뤄져요. 오프라인에서도 되고, 내 목소리는 휴대폰 밖으로 나가지 않아요.",
   demoSubLine2: "이 기능으로 어떤 영상이든 실시간으로 이해할 수 있어요.",
-  demoPrevSrc: "세상에 조금 더 가까이.",
-  demoPrevTgt: "세상을 듣고, 서로를 이해해요.",
+  demoPrevSrc: "A little closer to the world.",
+  demoPrevTgt: "听见世界，理解彼此。",
 
   // 통계 스트립.
 

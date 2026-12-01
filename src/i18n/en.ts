@@ -14,11 +14,15 @@
 // $2.99/month, $24.99/year.
 //
 // NOT in this dict (deliberately): the demo's PiP subtitle lines
-// (EN_LONG / ZH_LONG / EN_LINE2 / ZH_LINE2 / ES_LINE2) and the preview-card
-// subtitle lines ("A little closer to the world." / "听见世界，理解彼此。").
-// Those are demo subtitle content, not UI strings, and stay hardcoded in the
-// demo script in HomePage.astro. The four demo* keys below mirror those
-// hardcoded lines exactly, so the English demo is unchanged.
+// (EN_LONG / ZH_LONG / EN_LINE2 / ZH_LINE2 / ES_LINE2). Those are demo
+// subtitle content, not UI strings, and stay hardcoded in the demo script
+// in HomePage.astro. The four demo* keys below mirror those hardcoded
+// lines exactly, so the English demo is unchanged — except the two
+// preview-card slogans (demoPrevSrc / demoPrevTgt), which are fixed
+// exactly as in the original app screenshot — top line English
+// ("A little closer to the world.") and bottom line Chinese
+// ("听见世界，理解彼此。") — and are never localized: every language
+// shows the same two lines.
 
 export const dict = {
   // Page defaults (Layout falls back to these when a page passes no title).

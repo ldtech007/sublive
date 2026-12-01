@@ -13,8 +13,10 @@
 // Strings containing inline <strong> / <br/> markup are stored as HTML and
 // rendered with set:html — the tags are kept, the text around them translated.
 // Demo subtitle lines are dict keys (demoSubLong, demoSubLine2, demoPrevSrc,
-// demoPrevTgt); HomePage.astro still hardcodes the English/Chinese demo lines
-// and needs wiring to use them.
+// demoPrevTgt), wired into HomePage.astro. The two preview-card slogans
+// (demoPrevSrc / demoPrevTgt) are fixed exactly as in the original app
+// screenshot — top line English ("A little closer to the world.") and
+// bottom line Chinese ("听见世界，理解彼此。") — and are never localized.
 
 export const dict = {
   // Page defaults (Layout falls back to these when a page passes no title).
@@ -80,8 +82,8 @@ export const dict = {
   // Demo subtitle lines (Portuguese subtitles shown under the English demo video).
   demoSubLong: "O reconhecimento de fala e a tradução rodam direto no seu celular — funcionam até sem internet, e o seu áudio nunca sai do aparelho.",
   demoSubLine2: "Com isso, você entende qualquer vídeo em tempo real.",
-  demoPrevSrc: "Um pouco mais perto do mundo.",
-  demoPrevTgt: "Ouvir o mundo, entender uns aos outros.",
+  demoPrevSrc: "A little closer to the world.",
+  demoPrevTgt: "听见世界，理解彼此。",
 
   // Stats strip.
 

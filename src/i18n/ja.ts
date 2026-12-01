@@ -76,8 +76,8 @@ export const dict = {
   // デモ動画の下に表示する日本語字幕（デモ動画自体は英語音声です）。
   demoSubLong: "音声認識も翻訳も、あなたのスマホの中で行われます。オフラインでも使えて、音声がスマホの外に出ることはありません。",
   demoSubLine2: "この機能があれば、どんな動画もリアルタイムで理解できます。",
-  demoPrevSrc: "世界が、もう少し近くなる。",
-  demoPrevTgt: "世界の声を聞いて、互いに理解し合う。",
+  demoPrevSrc: "A little closer to the world.",
+  demoPrevTgt: "听见世界，理解彼此。",
 
   // 統計ストリップ。
   // 使い方。

@@ -70,8 +70,8 @@ export const dict = {
   demoCaptionNote: "Recréé à partir des captures d'aperçu de SubLive sur l'App Store : une keynote de développeur est diffusée, des sous-titres bilingues apparaissent dans la fenêtre PiP flottante, et la fenêtre se déplace en haut de la vidéo — elle reste affichée par-dessus toutes les apps.",
   demoSubLong: "La reconnaissance vocale et la traduction se font directement sur votre téléphone : elles marchent même hors ligne, et votre voix ne quitte jamais votre appareil.",
   demoSubLine2: "Grâce à cette fonction, vous comprenez n'importe quelle vidéo en temps réel.",
-  demoPrevSrc: "Un peu plus près du monde.",
-  demoPrevTgt: "Écouter le monde, se comprendre.",
+  demoPrevSrc: "A little closer to the world.",
+  demoPrevTgt: "听见世界，理解彼此。",
 
   // Stats strip.
 
