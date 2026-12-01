@@ -32,8 +32,7 @@ updated: "2026-12-01"
 
 iOS 会弹出系统共享弹窗。确认共享，点 <strong>Start Broadcast</strong>，等待倒计时结束。
 
-- iOS 26.4：系统菜单里会出现一个选择列表——选 <strong>SubLive</strong>，再点「开始直播」
-- iOS 27+：在系统菜单里选 SubLive 就行，不用再多点一步
+- 在系统菜单里选 <strong>SubLive</strong>，再点「开始直播」
 - SubLive 只接收音频——你的画面从不保存或传输
 
 ### Step 3: 关掉弹窗，播放音频
@@ -57,7 +56,7 @@ iOS 会弹出系统共享弹窗。确认共享，点 <strong>Start Broadcast</st
 
 ### 需要什么样的 iPhone？
 
-iOS 26.4 或更高版本。iOS 26.4 上开始时要在系统菜单里选 SubLive、再点「开始直播」；iOS 27+ 在系统菜单里选 SubLive 就行。
+iOS 26.4 或更高版本。开始 System Audio 时，在系统菜单里选 SubLive、再点「开始直播」，等待倒计时结束。
 
 ### 多少钱？
 
