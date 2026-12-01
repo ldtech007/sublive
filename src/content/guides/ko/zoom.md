@@ -18,32 +18,32 @@ updated: "2026-12-02"
 
 해당 쌍의 리소스가 설치되면 Start가 활성화돼요.
 
-* **“Download Speech”**를 누르고 **“Speech Ready”**가 될 때까지 기다리세요
-* **“Download Pack”**을 누르고 **“Pack Ready”**가 될 때까지 기다리세요
+- <strong>“Download Speech”</strong>를 누르고 <strong>“Speech Ready”</strong>가 될 때까지 기다리세요
+- <strong>“Download Pack”</strong>을 누르고 <strong>“Pack Ready”</strong>가 될 때까지 기다리세요
 
 회의 전에 Wi-Fi에서 미리 하세요. 첫 다운로드는 인터넷이 필요해요.
 
 ### Step 1: System Audio 모드를 고르세요
 
-**“System Audio — Translate video and app audio”**를 선택하세요. Weverse, TikTok, YouTube에 쓰는 것과 같은 모드예요. 다른 앱의 오디오를 가져오고, 오디오만 가져오며, 화면을 저장하거나 전송하지 않아요.
+<strong>“System Audio — Translate video and app audio”</strong>를 선택하세요. Weverse, TikTok, YouTube에 쓰는 것과 같은 모드예요. 다른 앱의 오디오를 가져오고, 오디오만 가져오며, 화면을 저장하거나 전송하지 않아요.
 
-* iOS 27+에서는 시스템 선택 화면에서 SubLive를 고르세요
-* iOS 26.4에서는 시스템 선택 화면에서 SubLive를 고른 뒤 Start Broadcast를 누르세요
+- iOS 27+에서는 시스템 선택 화면에서 SubLive를 고르세요
+- iOS 26.4에서는 시스템 선택 화면에서 SubLive를 고른 뒤 Start Broadcast를 누르세요
 
 ### Step 2: 언어를 설정하고 회의에 참여하세요
 
 원본 언어는 회의에서 말하는 언어, 대상 언어는 내 언어로 설정하세요. 예를 들어 English (US) → Chinese (Simplified)처럼요. 그다음 Zoom을 열고 회의에 참여하세요.
 
-* 원본 언어가 실제 말소리와 일치해야 해요. SubLive는 원본 언어를 자동으로 감지하지 않아요
-* 회의 도중에 언어가 바뀌면 원본 언어도 바꿔 주세요
-* 일시 정지되거나 음소거된 발언자는 자막이 나오지 않아요. 자막은 실시간 오디오만 따라가요
+- 원본 언어가 실제 말소리와 일치해야 해요. SubLive는 원본 언어를 자동으로 감지하지 않아요
+- 회의 도중에 언어가 바뀌면 원본 언어도 바꿔 주세요
+- 일시 정지되거나 음소거된 발언자는 자막이 나오지 않아요. 자막은 실시간 오디오만 따라가요
 
 ### Step 3: Start Translation을 누르고 따라가세요
 
-**“Start Translation”**을 누르세요. **“Live Translation”** 아래와 떠다니는 **“PiP”** 창에 자막이 나와요. Notes, Mail, 캘린더로 전환해도 화면에 계속 떠 있어요.
+<strong>“Start Translation”</strong>을 누르세요. **“Live Translation”** 아래와 떠다니는 **“PiP”** 창에 자막이 나와요. Notes, Mail, 캘린더로 전환해도 화면에 계속 떠 있어요.
 
-* PiP 창은 어디든 드래그할 수 있어요. 발언자 영상을 오래 가리지는 않을 거예요
-* 말한 내용은 번역 기록에 저장돼요(최근 500개). 회의가 끝난 뒤 다시 볼 수 있어요
+- PiP 창은 어디든 드래그할 수 있어요. 발언자 영상을 오래 가리지는 않을 거예요
+- 말한 내용은 번역 기록에 저장돼요(최근 500개). 회의가 끝난 뒤 다시 볼 수 있어요
 
 > **알아두세요:** 이 가이드는 Zoom 회의를 듣는 경우를 다뤄요. 회의에서 직접 말하거나, 같은 방에서 대면 대화를 하는 경우에는 Microphone 모드를 쓰세요. 회의 가이드를 참고하세요.
 
