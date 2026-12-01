@@ -17,27 +17,27 @@ updated: "2026-12-01"
 
 En iOS 26.4, al iniciar System Audio aparece un selector del sistema para elegir qué app capta el audio:
 
-* Toca **“Start Translation”** en SubLive
-* En el selector del sistema, elige **SubLive**
-* Toca **Iniciar transmisión** (Start Broadcast) y espera la cuenta regresiva
-* Toca fuera del diálogo para cerrarlo, cambia de app y reproduce audio
+- Toca **“Start Translation”** en SubLive
+- En el selector del sistema, elige **SubLive**
+- Toca **Iniciar transmisión** (Start Broadcast) y espera la cuenta regresiva
+- Toca fuera del diálogo para cerrarlo, cambia de app y reproduce audio
 
 ### Paso 1: En iOS 27+: el inicio es directo
 
 En iOS 27, el paso de uso compartido se resuelve dentro del flujo del sistema, sin el selector de transmisión:
 
-* Toca **“Start Translation”** en SubLive
-* Confirma el uso compartido en el diálogo del sistema
-* Cambia a tu app y reproduce video o audio; los subtítulos flotan en PiP
+- Toca **“Start Translation”** en SubLive
+- Confirma el uso compartido en el diálogo del sistema
+- Cambia a tu app y reproduce video o audio; los subtítulos flotan en PiP
 
 ### Paso 2: Qué se mantiene igual en ambas
 
 Todo lo demás es idéntico en las dos versiones:
 
-* **“Download Speech”** y **“Download Pack”** deben estar en Ready antes de que Start se active
-* La captura es **solo audio**: lo que ves en pantalla nunca se guarda ni se transmite
-* El modo Microphone **no necesita diálogo de uso compartido del sistema** en ninguna de las dos versiones
-* Los mismos límites: un video en pausa no genera subtítulos, el DRM puede bloquear el uso compartido, el idioma de origen debe coincidir y los pares deben ser compatibles con Apple
+- **“Download Speech”** y **“Download Pack”** deben estar en Ready antes de que Start se active
+- La captura es **solo audio**: lo que ves en pantalla nunca se guarda ni se transmite
+- El modo Microphone **no necesita diálogo de uso compartido del sistema** en ninguna de las dos versiones
+- Los mismos límites: un video en pausa no genera subtítulos, el DRM puede bloquear el uso compartido, el idioma de origen debe coincidir y los pares deben ser compatibles con Apple
 
 > **¿No sabes cuál tienes?** Si al iniciar System Audio aparece un selector del sistema, tienes iOS 26.4: elige SubLive y toca Iniciar transmisión (Start Broadcast). Si va directo a una confirmación del sistema, tienes iOS 27 o posterior.
 
