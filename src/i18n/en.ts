@@ -19,8 +19,10 @@
 // in HomePage.astro. The four demo* keys below mirror those hardcoded
 // lines exactly, so the English demo is unchanged — except the two
 // preview-card slogans (demoPrevSrc / demoPrevTgt), which are fixed
-// Chinese originals ("离世界更近一点。" / "听见世界，理解彼此。") and are
-// never localized: every language shows the Chinese text.
+// exactly as in the original app screenshot — top line English
+// ("A little closer to the world.") and bottom line Chinese
+// ("听见世界，理解彼此。") — and are never localized: every language
+// shows the same two lines.
 
 export const dict = {
   // Page defaults (Layout falls back to these when a page passes no title).
@@ -62,7 +64,7 @@ export const dict = {
   // The four demo* keys mirror those hardcoded lines exactly.
   demoSubLong: "把语音识别和翻译完全放在手机本地运行 不仅离线也能照常使用，而且音频数据完全不会上传到云端服务器，真正做到零延迟。",
   demoSubLine2: "此功能可让您实时理解任何视频。",
-  demoPrevSrc: "离世界更近一点。",
+  demoPrevSrc: "A little closer to the world.",
   demoPrevTgt: "听见世界，理解彼此。",
   demoAriaLabel: "SubLive demo recreated from the App Store preview screenshots",
   demoPipPairZh: "EN → ZH • Live Translation • PiP",
