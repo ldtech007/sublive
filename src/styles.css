@@ -155,6 +155,8 @@ h2.title{font-size:clamp(32px,4.5vw,48px);font-weight:800;max-width:700px}
 @media(max-width:900px){ .guides{grid-template-columns:1fr} }
 .guide-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;text-align:left;padding:0;cursor:pointer;width:100%;font:inherit;color:inherit;text-decoration:none;display:flex;flex-direction:column;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 @media (hover:hover) and (pointer:fine){ .guide-card:hover{border-color:var(--brand)} }
+.guide-card.return-flash{outline:2px solid var(--brand);outline-offset:3px;animation:returnFade 2s ease forwards}
+@keyframes returnFade{to{outline-color:transparent}}
 .guide-cover{padding:20px 22px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;background:var(--grad)}
 .cover-brand{background:var(--grad)}
 .cover-weverse{background:linear-gradient(135deg,#0B3D36,#0B7668 55%,#14A38A)}
