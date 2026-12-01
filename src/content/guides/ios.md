@@ -17,27 +17,27 @@ updated: "2026-12-01"
 
 On iOS 26.4, System Audio starts with one extra step — you pick SubLive from a list first:
 
-* Tap **“Start Translation”** in SubLive
-* In the system picker, pick **SubLive**
-* Tap **Start Broadcast** and wait for the countdown
-* Tap outside the dialog to dismiss it, switch apps, and play audio
+- Tap **“Start Translation”** in SubLive
+- In the system picker, pick **SubLive**
+- Tap **Start Broadcast** and wait for the countdown
+- Tap outside the dialog to dismiss it, switch apps, and play audio
 
 ### Step 1: On iOS 27+: pick SubLive in the system picker
 
 On iOS 27, the sharing step happens inside the system flow — no extra picker step:
 
-* Tap **“Start Translation”** in SubLive
-* Confirm sharing in the system dialog
-* Switch to your app and play video or audio; subtitles float in PiP
+- Tap **“Start Translation”** in SubLive
+- Confirm sharing in the system dialog
+- Switch to your app and play video or audio; subtitles float in PiP
 
 ### Step 2: What stays the same on both
 
 Everything else is identical across versions:
 
-* **“Download Speech”** and **“Download Pack”** must be Ready before Start is enabled
-* Capture is **audio-only** — screen visuals are never saved or transmitted
-* Microphone mode needs **no system share dialog** on either version
-* Same limits: paused video gives no subtitles, DRM may block sharing, source language must match, pairs must be Apple-supported
+- **“Download Speech”** and **“Download Pack”** must be Ready before Start is enabled
+- Capture is **audio-only** — screen visuals are never saved or transmitted
+- Microphone mode needs **no system share dialog** on either version
+- Same limits: paused video gives no subtitles, DRM may block sharing, source language must match, pairs must be Apple-supported
 
 > **Not sure which you have?** If starting System Audio asks you to pick SubLive from a list, you're on iOS 26.4 — pick SubLive and tap Start Broadcast. If it goes straight to a system confirmation, you're on iOS 27+.
 
