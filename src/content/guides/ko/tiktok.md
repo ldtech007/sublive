@@ -18,29 +18,29 @@ updated: "2026-12-01"
 
 LIVE 시작을 놓치지 않도록, 참여하기 전에 미리 준비하세요.
 
-* **“Download Speech”**를 누르고 **“Speech Ready”**가 될 때까지 기다리세요
-* 크리에이터의 언어 → 내 언어 순서로 **“Download Pack”**을 누르고 **“Pack Ready”**가 될 때까지 기다리세요
-* 두 가지가 모두 준비되기 전에는 Start가 비활성화돼 있어요
+- <strong>“Download Speech”</strong>를 누르고 <strong>“Speech Ready”</strong>가 될 때까지 기다리세요
+- 크리에이터의 언어 → 내 언어 순서로 <strong>“Download Pack”</strong>을 누르고 <strong>“Pack Ready”</strong>가 될 때까지 기다리세요
+- 두 가지가 모두 준비되기 전에는 Start가 비활성화돼 있어요
 
 ### Step 1: 언어를 고르고 시작하세요
 
-**“System Audio — Translate video and app audio”**를 고르고, 원본 언어는 크리에이터가 말하는 언어, 대상 언어는 내 언어로 설정한 뒤 **“Start Translation”**을 누르세요.
+<strong>“System Audio — Translate video and app audio”</strong>를 고르고, 원본 언어는 크리에이터가 말하는 언어, 대상 언어는 내 언어로 설정한 뒤 <strong>“Start Translation”</strong>을 누르세요.
 
-* 원본 언어가 실제 말소리와 일치해야 해요. SubLive는 원본 언어를 자동으로 감지하지 않아요
-* 언어 쌍은 지원되는 조합이어야 해요
+- 원본 언어가 실제 말소리와 일치해야 해요. SubLive는 원본 언어를 자동으로 감지하지 않아요
+- 언어 쌍은 지원되는 조합이어야 해요
 
 ### Step 2: 시스템 대화상자에서 확인하세요
 
-시스템 선택 화면이 나타나면 공유를 확인하세요. iOS 26.4에서는 화면에서 **SubLive**를 고르고 **Start Broadcast**를 누른 뒤 카운트다운을 기다리세요. iOS 27+에서는 화면에서 **SubLive**를 고르기만 하면 돼요.
+시스템 선택 화면이 나타나면 공유를 확인하세요. iOS 26.4에서는 화면에서 <strong>SubLive</strong>를 고르고 <strong>Start Broadcast</strong>를 누른 뒤 카운트다운을 기다리세요. iOS 27+에서는 화면에서 <strong>SubLive</strong>를 고르기만 하면 돼요.
 
-* 오디오만 가져와요. 화면은 절대 저장하거나 전송하지 않아요
+- 오디오만 가져와요. 화면은 절대 저장하거나 전송하지 않아요
 
 ### Step 3: 닫고 오디오를 재생하세요
 
 대화상자 바깥을 눌러 닫고, TikTok으로 전환해 LIVE에 참여하세요. **“PiP”** 창에 **“Live Translation”** 아래 자막이 떠요.
 
-* 선물과 댓글이 아래를 가득 채우면 PiP 창을 위쪽에 두세요
-* 일시 정지되거나 음소거된 LIVE에서는 자막이 나오지 않아요
+- 선물과 댓글이 아래를 가득 채우면 PiP 창을 위쪽에 두세요
+- 일시 정지되거나 음소거된 LIVE에서는 자막이 나오지 않아요
 
 > **팁:** 크리에이터가 LIVE 도중에 언어를 바꾸면 SubLive에서 원본 언어를 바꿔 주세요. 인식은 선택한 언어를 따라가요.
 
