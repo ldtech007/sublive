@@ -146,7 +146,7 @@ export const dict = {
   fact2Label: "Zielsprachen, in die Sie übersetzen können",
   fact3Value: "20",
   fact3Label: "Sprachen für die eigene Oberfläche der App",
-  recogLine: "Erkannte Ausgangssprachen: Chinesisch (zh_CN), Englisch US (en_US), Englisch UK (en_GB), Japanisch (ja_JP), Koreanisch (ko_KR), Französisch (fr_FR), Deutsch (de_DE), Spanisch (es_ES), Italienisch (it_IT), Portugiesisch Brasilien (pt_BR), Hindi (hi_IN).",
+  recogLine: "Erkannte Ausgangssprachen: Chinesisch, Englisch US, Englisch UK, Japanisch, Koreanisch, Französisch, Deutsch, Spanisch, Italienisch, Portugiesisch Brasilien, Hindi.",
   langCheck1: "Die gewählte Ausgangssprache muss mit dem Gesprochenen übereinstimmen",
   langCheck2: "Sprachenpaare müssen von Apple unterstützt werden",
   langCheck3: "Laden Sie vor dem Start die Spracherkennungsressourcen und das Paket für Ihr Paar herunter",
