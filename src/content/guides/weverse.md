@@ -32,8 +32,7 @@ In SubLive, choose **“System Audio — Translate video and app audio”** , se
 
 iOS shows its system sharing dialog. Confirm sharing, tap **Start Broadcast** , and wait for the countdown to finish.
 
-- On iOS 26.4, pick **SubLive** in the system picker, then tap **Start Broadcast**
-- On iOS 27+, pick **SubLive** in the system picker
+- Pick **SubLive** in the system picker, then tap **Start Broadcast**
 - SubLive receives audio only — your screen visuals are never saved or transmitted
 
 ### Step 3: Dismiss & Play Audio
@@ -57,7 +56,7 @@ No. System Audio captures audio only — screen visuals are never saved or trans
 
 ### Which iPhones does it need?
 
-iOS 26.4 or later. On iOS 26.4, start System Audio by picking SubLive in the system picker and tapping Start Broadcast; on iOS 27 or later, just pick SubLive in the system picker.
+iOS 26.4 or later. To start System Audio, pick SubLive in the system picker, then tap Start Broadcast and wait for the countdown — the same steps on every supported version.
 
 ### How much does it cost?
 
