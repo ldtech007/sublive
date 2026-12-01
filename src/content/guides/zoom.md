@@ -18,8 +18,8 @@ updated: "2026-12-02"
 
 Start is enabled once the resources for your pair are installed:
 
-* Tap **"Download Speech"** → wait for **"Speech Ready"**
-* Tap **"Download Pack"** → wait for **"Pack Ready"**
+- Tap **"Download Speech"** → wait for **"Speech Ready"**
+- Tap **"Download Pack"** → wait for **"Pack Ready"**
 
 Do this on Wi-Fi before the meeting — the first download needs internet.
 
@@ -27,23 +27,23 @@ Do this on Wi-Fi before the meeting — the first download needs internet.
 
 Select **"System Audio — Translate video and app audio"**. This is the same mode used for Weverse, TikTok and YouTube: it captures another app's audio, audio only, and never saves or transmits your screen.
 
-* On iOS 27+, pick SubLive in the system picker
-* On iOS 26.4, pick SubLive in the system picker, then tap Start Broadcast
+- On iOS 27+, pick SubLive in the system picker
+- On iOS 26.4, pick SubLive in the system picker, then tap Start Broadcast
 
 ### Step 2: Set the languages, then join the call
 
 Set the source language to the language spoken in the meeting and the target to yours — for example English (US) → Chinese (Simplified). Then open Zoom and join the call.
 
-* The source must match the speech — SubLive doesn't detect it automatically
-* If the meeting switches language, switch the source language to match
-* A paused or muted speaker produces no subtitles — subtitles follow live audio only
+- The source must match the speech — SubLive doesn't detect it automatically
+- If the meeting switches language, switch the source language to match
+- A paused or muted speaker produces no subtitles — subtitles follow live audio only
 
 ### Step 3: Tap Start Translation and follow along
 
 Tap **"Start Translation"**. Subtitles appear under **"Live Translation"** and in the floating **"PiP"** window, which stays on screen when you switch to Notes, Mail or your calendar.
 
-* Drag the PiP window anywhere — it won't cover the speaker's video for long
-* What was said is kept in translation history (most recent 500 items), so you can review the meeting afterwards
+- Drag the PiP window anywhere — it won't cover the speaker's video for long
+- What was said is kept in translation history (most recent 500 items), so you can review the meeting afterwards
 
 > **Good to know:** this guide covers listening to a Zoom call. For speaking in a meeting yourself, or for a face-to-face conversation in the same room, use Microphone mode instead — see the meeting guide.
 
