@@ -1,55 +1,56 @@
 ---
-title: "System Audio unter iOS 26.4 vs. iOS 27"
-scenario: "iOS-Versionen"
+title: "System Audio starten"
+scenario: "iOS 26.4+"
 category: "help"
 pair: "iOS 26.4+"
-dek: "SubLive braucht iOS 26.4 oder neuer und läuft auf beiden Versionen — aber System Audio startet je nach Version ein bisschen anders. Dieser eine Schritt ist der einzige echte Unterschied."
+dek: "System Audio starten ist auf jeder iOS-Version derselbe Ablauf: SubLive in der Systemauswahl wählen, auf „Übertragung starten“ tippen und den Countdown abwarten. Dieser eine Ablauf gilt auf iOS 26.4 und auf jeder neueren Version."
 meta:
   - "⏱ 2 Min. Lesezeit"
-  - "Was sich je nach Version ändert"
+  - "3 Schritte"
   - "iOS 26.4+"
-cardTitle: "System Audio unter iOS 26.4 vs. iOS 27."
-cardDek: "Warum die Einrichtung je nach iOS-Version anders aussieht — und was gleich bleibt."
+cardTitle: "System Audio starten."
+cardDek: "Ein Ablauf für jede iOS-Version — SubLive in der Systemauswahl wählen, auf „Übertragung starten“ tippen, Countdown abwarten."
 updated: "2026-12-01"
 ---
 
-### Schritt 0: Unter iOS 26.4: ein Schritt mehr in der Systemauswahl
+### Schritt 0: Vor dem Start: Downloads abschließen
 
-Unter iOS 26.4 fragt das System noch einmal nach, bevor der Ton geteilt wird:
+„Start Translation“ bleibt deaktiviert, bis die Sprachressourcen bereit sind. Machen Sie das einmal, wenn möglich über WLAN:
 
-- Tippen Sie in SubLive auf **„Start Translation“**
-- Wählen Sie in der Systemauswahl **SubLive**
+- Tippen Sie auf **„Download Speech“** → warten Sie auf **„Speech Ready“**
+- Tippen Sie auf **„Download Pack“** für Ihr Sprachenpaar → warten Sie auf **„Pack Ready“**
+
+### Schritt 1: System Audio starten
+
+Wählen Sie in SubLive **„System Audio — Translate video and app audio“**, stellen Sie Ausgangs- und Zielsprache ein und tippen Sie dann auf **„Start Translation“**. Danach erscheint die Systemauswahl:
+
+- Wählen Sie **SubLive** in der Systemauswahl
 - Tippen Sie auf **„Übertragung starten“** und warten Sie den Countdown ab
-- Tippen Sie außerhalb des Dialogs, um ihn zu schließen, wechseln Sie die App und spielen Sie Ton ab
+- Tippen Sie außerhalb des Dialogs, um ihn zu schließen
 
-### Schritt 1: Unter iOS 27+: direkt über die Systembestätigung
+### Schritt 2: App wechseln und Ton abspielen
 
-Ab iOS 27 entfällt der zusätzliche Auswahlschritt — die Freigabe läuft direkt im Systemdialog:
+Wechseln Sie zu Ihrer App und spielen Sie Ton ab. Die Untertitel schweben im **„PiP“**-Fenster unter **„Live Translation“**.
 
-- Tippen Sie in SubLive auf **„Start Translation“**
-- Bestätigen Sie die Freigabe im Systemdialog
-- Wechseln Sie zu Ihrer App und spielen Sie Video oder Ton ab; die Untertitel schweben im PiP
+- Ein pausiertes Video liefert keine Untertitel — es gibt keinen Ton
+- Geschützte (DRM-)Inhalte können die Tonfreigabe blockieren
 
-### Schritt 2: Was auf beiden gleich bleibt
+### Was immer gilt
 
-Alles andere ist auf beiden Versionen identisch:
-
-- **„Download Speech“** und **„Download Pack“** müssen Ready sein, bevor Start aktiviert wird
-- Die Aufnahme ist **nur Ton** — Bildschirmbilder werden niemals gespeichert oder übertragen
-- Der Microphone-Modus braucht auf keiner Version einen **System-Freigabedialog**
-- Dieselben Grenzen: Ein pausiertes Video liefert keine Untertitel, DRM kann die Freigabe blockieren, die Ausgangssprache muss stimmen, Paare müssen von Apple unterstützt werden
-
-> **Nicht sicher, welche Version Sie haben?** Wenn beim Starten von System Audio eine Auswahl erscheint, in der Sie SubLive antippen müssen, sind Sie auf dem iOS-26.4-Weg. Wenn es direkt zu einer Systembestätigung geht, sind Sie auf iOS 27+.
+- System Audio erfasst **nur Ton** — Bildschirmbilder werden niemals gespeichert oder übertragen
+- Der Microphone-Modus braucht **keinen Systemdialog** — einfach Mikrofonzugriff erlauben und loslegen
+- Die Ausgangssprache muss mit dem übereinstimmen, was tatsächlich gesprochen wird
+- Das Sprachenpaar muss eines sein, das **Apple unterstützt**
 
 ## FAQ
 
-### Brauche ich iOS 27, um SubLive zu nutzen?
+### Brauche ich die neueste iOS-Version?
 
-Nein. SubLive braucht iOS 26.4 oder neuer. iOS 27 ändert nur, wie System Audio startet — unter 26.4 wählen Sie SubLive zusätzlich in der Systemauswahl, das Ergebnis ist dasselbe.
+Nein. SubLive braucht iOS 26.4 oder neuer, und die Schritte sind auf jeder Version dieselben: SubLive in der Systemauswahl wählen, auf „Übertragung starten“ tippen und den Countdown abwarten.
 
-### Erfasst der iOS-27-Ablauf meinen Bildschirm?
+### Wird mein Bildschirm aufgenommen?
 
-Nein. SubLive nutzt System Audio nur für den Ton. Bildschirmbilder werden von SubLive auf keiner Version gespeichert oder übertragen.
+Nein. System Audio erfasst nur Ton — Bildschirmbilder werden niemals gespeichert oder übertragen.
 
 ### Was kostet es?
 
