@@ -24,7 +24,6 @@ export const dict = {
   navPricing: "料金",
   navGetApp: "アプリを入手",
   footerTagline: "SubLive - ライブ動画字幕 • PiPオーディオ＆音声翻訳 • sublive.ldtiger.com",
-  footerLine2: "iOS 26.4+ • 11言語の音声 → 21言語に翻訳 • 3日間無料トライアル • $2.99/month • $24.99/year",
   footerDownload: "App Storeでダウンロード",
 
   // App Store ボタン（ヒーロー、料金パネル、ガイド CTA で共通）。
