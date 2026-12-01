@@ -49,7 +49,7 @@ SubLive는 오디오를 번역해요. 일시 정지된 영상, 음소거된 스�
 - SubLive Pro는 시간 제한을 없애요. **“Unlock SubLive Pro”** 또는 <strong>“3일 무료 체험 시작”</strong>을 누르세요
 - Pro가 아닌 사용자는 앱을 처음 실행할 때와 포그라운드로 돌아올 때 페이월이 다시 나타나요
 
-> **그래도 안 되나요?** 세션을 다시 시작하세요. 번역을 멈추고 Speech Ready와 Pack Ready를 확인한 뒤, 언어 쌍을 다시 고르고 “Start Translation”을 누른 뒤 시스템 대화상자 단계를 다시 진행하세요. iOS 26.4에서는 선택 화면에서 SubLive를 고르고 Start Broadcast를 누르고, iOS 27+에서는 선택 화면에서 SubLive를 고르기만 하면 돼요.
+> **그래도 안 되나요?** 세션을 다시 시작하세요. 번역을 멈추고 Speech Ready와 Pack Ready를 확인한 뒤, 언어 쌍을 다시 고르고 “Start Translation”을 누른 뒤 시스템 대화상자 단계를 다시 진행하세요. 시스템 선택 화면에서 SubLive를 고르고 Start Broadcast를 누른 뒤 카운트다운이 끝날 때까지 기다리세요.
 
 ## FAQ
 
