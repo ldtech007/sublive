@@ -33,7 +33,6 @@ Tippen Sie auf **„Download Pack“** (Check Pack) für jedes Sprachenpaar, das
 Schalten Sie den Flugmodus ein oder verlieren Sie das Signal — SubLive übersetzt mit den Paketen, die bereits auf dem Telefon sind, weiter, sowohl im System-Audio- als auch im Microphone-Modus.
 
 * Neue Sprachen oder Paare können erst heruntergeladen werden, wenn Sie wieder online sind
-* Optionale lokale Qwen-Modelle sind separat: Sie sind nicht im App-Download enthalten und müssen per Sideload installiert werden (~680 MB)
 
 > **Vor einem Flug oder einer Reise:** Öffnen Sie SubLive am Abend vorher, führen Sie Download Speech und Download Pack für Ihre Paare aus und bestätigen Sie, dass beide Ready anzeigen. Das ist die ganze Offline-Einrichtung.
 
@@ -42,10 +41,6 @@ Schalten Sie den Flugmodus ein oder verlieren Sie das Signal — SubLive überse
 ### Ist SubLive ab dem ersten Start vollständig offline?
 
 Nein. Die Sprach- und Übersetzungsressourcen für die erste Nutzung müssen einmal heruntergeladen werden, und das braucht Internet. Danach läuft die Übersetzung offline auf dem Gerät.
-
-### Sind die Qwen-Modelle im Download enthalten?
-
-Nein. Lokale Qwen-Modelle sind nicht Teil des App-Store-Downloads — sie müssen separat per Sideload installiert werden und belegen etwa 680 MB.
 
 ### Was kostet es?
 
