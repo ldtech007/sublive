@@ -18,30 +18,30 @@ updated: "2026-12-01"
 
 “Start Translation” 在资源就绪之前一直是灰的。做一次就行，有 Wi-Fi 时做最好：
 
-* 点 **“Download Speech”** → 等待 **“Speech Ready”**
-* 点 **“Download Pack”**，语言对为韩语 → 你的语言 → 等待 **“Pack Ready”**
+- 点 **“Download Speech”** → 等待 **“Speech Ready”**
+- 点 <strong>“Download Pack”</strong>，语言对为韩语 → 你的语言 → 等待 **“Pack Ready”**
 
 ### Step 1: 选语言，开始
 
-在 SubLive 里选择 **“System Audio——翻译视频和 App 音频”**，把源语言设为韩语，目标语言设为你的语言，然后点 **“Start Translation”**。
+在 SubLive 里选择 <strong>“System Audio——翻译视频和 App 音频”</strong>，把源语言设为韩语，目标语言设为你的语言，然后点 **“Start Translation”**。
 
-* 源语言必须和实际说的语言一致——韩语直播就选韩语
-* 语言对必须是支持的组合
+- 源语言必须和实际说的语言一致——韩语直播就选韩语
+- 语言对必须是支持的组合
 
 ### Step 2: 在系统弹窗里确认
 
-iOS 会弹出系统共享弹窗。确认共享，点 **Start Broadcast**，等待倒计时结束。
+iOS 会弹出系统共享弹窗。确认共享，点 <strong>Start Broadcast</strong>，等待倒计时结束。
 
-* iOS 26.4：系统菜单里会出现一个选择列表——选 **SubLive**，再点「开始直播」
-* iOS 27+：在系统菜单里选 SubLive 就行，不用再多点一步
-* SubLive 只接收音频——你的画面从不保存或传输
+- iOS 26.4：系统菜单里会出现一个选择列表——选 <strong>SubLive</strong>，再点「开始直播」
+- iOS 27+：在系统菜单里选 SubLive 就行，不用再多点一步
+- SubLive 只接收音频——你的画面从不保存或传输
 
 ### Step 3: 关掉弹窗，播放音频
 
 点对话框外面把它关掉，切换到 Weverse，播放直播。字幕会悬浮在 **“PiP”** 窗口里，位于 **“Live Translation”** 下方。
 
-* 暂停的直播不会出字幕——没有音频
-* 受保护（DRM）的内容可能会阻止音频共享
+- 暂停的直播不会出字幕——没有音频
+- 受保护（DRM）的内容可能会阻止音频共享
 
 > **顺便一提：** TikTok 和 YouTube 用的也是完全相同的流程。学会一次，任何 App 的音频都适用。
 
