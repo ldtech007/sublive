@@ -27,14 +27,14 @@ Do this on Wi-Fi before the meeting — the first download needs internet.
 
 Select **"System Audio — Translate video and app audio"**. This is the same mode used for Weverse, TikTok and YouTube: it captures another app's audio, audio only, and never saves or transmits your screen.
 
-* On iOS 27+, pick SubLive in the system ScreenCaptureKit picker
-* On iOS 26.4, pick SubLive in the ReplayKit Broadcast picker, then tap Start Broadcast
+* On iOS 27+, pick SubLive in the system picker
+* On iOS 26.4, pick SubLive in the system picker, then tap Start Broadcast
 
 ### Step 2: Set the languages, then join the call
 
 Set the source language to the language spoken in the meeting and the target to yours — for example English (US) → Chinese (Simplified). Then open Zoom and join the call.
 
-* The source must match the speech — the Apple engine doesn't detect it automatically
+* The source must match the speech — SubLive doesn't detect it automatically
 * If the meeting switches language, switch the source language to match
 * A paused or muted speaker produces no subtitles — subtitles follow live audio only
 
