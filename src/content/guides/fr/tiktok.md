@@ -18,31 +18,31 @@ updated: "2026-12-01"
 
 Préparez tout avant de rejoindre le LIVE pour ne pas rater le début :
 
-* Touchez **“Download Speech”** → attendez **“Speech Ready”**
-* Touchez **“Download Pack”** pour la langue du créateur → votre langue → attendez **“Pack Ready”**
-* Le bouton Démarrer reste désactivé tant que les deux ne sont pas prêts
+- Touchez **“Download Speech”** → attendez **“Speech Ready”**
+- Touchez **“Download Pack”** pour la langue du créateur → votre langue → attendez **“Pack Ready”**
+- Le bouton Démarrer reste désactivé tant que les deux ne sont pas prêts
 
 ### Étape 1 : Choisissez les langues et démarrez
 
 Choisissez **“System Audio — Translate video and app audio”**, réglez la langue source sur celle que parle le créateur et la langue cible sur la vôtre, puis touchez **“Start Translation”**.
 
-* La langue source doit correspondre à ce qui est parlé — SubLive ne détecte pas automatiquement la langue parlée
-* La paire doit être disponible
+- La langue source doit correspondre à ce qui est parlé — SubLive ne détecte pas automatiquement la langue parlée
+- La paire doit être disponible
 
 ### Étape 2 : Confirmez dans la boîte de dialogue système
 
 Confirmez le partage dans la boîte de dialogue iOS, puis touchez **Démarrer la diffusion** et attendez le compte à rebours.
 
-* Sous iOS 26.4, choisissez **SubLive** dans le sélecteur système, puis touchez **Démarrer la diffusion**
-* Sous iOS 27+, confirmez simplement le partage dans la boîte de dialogue système
-* Audio uniquement — votre écran n'est jamais enregistré ni transmis
+- Sous iOS 26.4, choisissez **SubLive** dans le sélecteur système, puis touchez **Démarrer la diffusion**
+- Sous iOS 27+, confirmez simplement le partage dans la boîte de dialogue système
+- Audio uniquement — votre écran n'est jamais enregistré ni transmis
 
 ### Étape 3 : Fermez et lancez l'audio
 
 Touchez en dehors de la boîte de dialogue pour la fermer, basculez vers TikTok et rejoignez le LIVE. Les sous-titres flottent dans la fenêtre **“PiP”**, sous **“Live Translation”**.
 
-* Placez la fenêtre PiP en haut si les cadeaux et les commentaires remplissent le bas
-* Un LIVE en pause ou muet ne produit aucun sous-titre
+- Placez la fenêtre PiP en haut si les cadeaux et les commentaires remplissent le bas
+- Un LIVE en pause ou muet ne produit aucun sous-titre
 
 > **Astuce :** si le créateur change de langue en plein LIVE, changez la langue source dans SubLive pour qu'elle corresponde — la reconnaissance suit la langue que vous avez sélectionnée.
 
