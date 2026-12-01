@@ -18,28 +18,28 @@ updated: "2026-12-01"
 
 語言組合的資源安裝完成後，開始按鈕才會啟用：
 
-* 點按 **「Download Speech」** → 等待顯示 **「Speech Ready」**
-* 點按 **「Download Pack」** → 等待顯示 **「Pack Ready」**
+- 點按 **「Download Speech」** → 等待顯示 **「Speech Ready」**
+- 點按 **「Download Pack」** → 等待顯示 **「Pack Ready」**
 
 ### Step 1: 選擇麥克風模式
 
-選擇 **「Microphone — Translate conversations around you」**，在 iOS 詢問時允許麥克風存取。
+選擇 <strong>「Microphone — Translate conversations around you」</strong>，在 iOS 詢問時允許麥克風存取。
 
-* 這個模式不會出現系統分享對話框，也沒有倒數
+- 這個模式不會出現系統分享對話框，也沒有倒數
 
 ### Step 2: 設定語言
 
 來源語言設為對方說的語言，目標語言設為你的語言。
 
-* 來源語言必須與說話內容相符——SubLive 不會自動偵測
-* 對話換人說另一種語言時，請跟著切換語言組合
+- 來源語言必須與說話內容相符——SubLive 不會自動偵測
+- 對話換人說另一種語言時，請跟著切換語言組合
 
 ### Step 3: 點按 Start Translation 開始交談
 
-點按 **「Start Translation」**，把手機放在你們中間。翻譯會出現在 **「Live Translation」** 下方，切換 App 時也會出現在 **「PiP」** 視窗。
+點按 <strong>「Start Translation」</strong>，把手機放在你們中間。翻譯會出現在 **「Live Translation」** 下方，切換 App 時也會出現在 **「PiP」** 視窗。
 
-* 離講者越近，辨識越準確
-* 說過的內容會保留在翻譯紀錄中（最近 500 則）
+- 離講者越近，辨識越準確
+- 說過的內容會保留在翻譯紀錄中（最近 500 則）
 
 > **小提醒：** SubLive 不會標示是誰在說話——沒有說話者標籤。如果兩種語言交替出現，請在換人說話時切換來源語言。
 
