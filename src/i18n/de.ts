@@ -31,6 +31,8 @@ export const dict = {
   navGetApp: "App laden",
   footerTagline: "SubLive - Live Video Subtitles • PiP Audio & Speech Translator • sublive.ldtiger.com",
   footerDownload: "Im App Store laden",
+  footerPrivacy: "Datenschutz",
+  footerTerms: "Nutzungsbedingungen",
 
   // App Store buttons (hero, pricing panel, guide CTA) share these two.
   appStoreAria: "SubLive im App Store laden",
@@ -84,18 +86,18 @@ export const dict = {
   demoPrevTgt: "Die Welt hören, einander verstehen.",
 
   // Stats strip.
-  stat1Value: "11 → 21",
+  stat1Value: "11→21",
   stat1Label: "erkannte Ausgangssprachen → Zielsprachen",
   stat2Value: "3 Tage",
   stat2Label: "kostenlose Testphase von SubLive Pro",
-  stat3Value: "10 Min., danach 5/Tag",
+  stat3Value: "10 Min. + 5/Tag",
   stat3Label: "kostenloses Kontingent — wird täglich zurückgesetzt, nie angesammelt",
   stat4Value: "iOS 26.4+",
   stat4Label: "Erfordert iOS 26.4 oder neuer",
 
   // How it works.
   howKicker: "So funktioniert's",
-  howTitle: "Einmal einrichten.<br/>Dann auf Play drücken.",
+  howTitle: "Einmal einrichten. Dann auf Play drücken.",
   howSub: "Bevor „Start Translation“ aktiviert wird, braucht SubLive die Sprach- und Übersetzungsressourcen von Apple auf Ihrem iPhone. Laden Sie beides zuerst herunter — für den ersten Download brauchen Sie Internet, danach funktioniert es offline.",
   step1Title: "Download Speech",
   step1Text: "Tippen Sie in SubLive auf <strong>„Download Speech“</strong> und warten Sie, bis <strong>„Speech Ready“</strong> angezeigt wird. Damit werden Apples Spracherkennungsressourcen für Ihre Ausgangssprache installiert.",
@@ -120,7 +122,7 @@ export const dict = {
 
   // Guides section.
   guidesKicker: "Anleitungen",
-  guidesTitle: "Anleitungen für<br/>die echte Nutzung",
+  guidesTitle: "Anleitungen für die echte Nutzung",
   guidesSub: "Weverse, TikTok und YouTube nutzen alle denselben allgemeinen System-Audio-Ablauf — SubLive hat keine eigene Integration für eine dieser Apps. Die anderen Anleitungen behandeln den Microphone-Modus, die Offline-Nutzung, Untertitel-Styling, den Verlauf und die Fehlerbehebung.",
   filterAll: "Alle Anleitungen",
   filterVideo: "Video & LIVE",
@@ -136,11 +138,11 @@ export const dict = {
 
   // Pricing section.
   pricingKicker: "Sprachen, Testphase & Preise",
-  pricingTitle: "Was die Zahlen<br/>wirklich bedeuten",
+  pricingTitle: "Was die Zahlen wirklich bedeuten",
   langPanelTitle: "Sprachen, genau gesagt",
   langPanelText: "„20 Sprachen“ ist die Liste der Oberflächensprachen der App — nicht die Anzahl der Übersetzungen. Spracherkennung und Übersetzung haben eigene Zahlen:",
   fact1Value: "11",
-  fact1Label: "fest hinterlegte Ausgangssprachen für die Erkennung (Apple zeigt Ihnen in der App eventuell weitere Sprachen an)",
+  fact1Label: "Ausgangssprachen für die Erkennung",
   fact2Value: "21",
   fact2Label: "Zielsprachen, in die Sie übersetzen können",
   fact3Value: "20",
@@ -151,9 +153,9 @@ export const dict = {
   langCheck3: "Laden Sie vor dem Start die Spracherkennungsressourcen und das Paket für Ihr Paar herunter",
   tryPanelTitle: "SubLive Pro ausprobieren",
   tryPanelText: "Erfordert iOS 26.4 oder neuer. Tippen Sie auf der Bezahlseite auf <strong>„3-tägige kostenlose Testphase starten“</strong>, um zu beginnen, oder auf <strong>„Unlock SubLive Pro“</strong>, um zu abonnieren.",
-  tryCheck1: "<strong>3-tägige kostenlose Testphase</strong> von SubLive Pro — danach <strong>$2.99/month</strong> oder <strong>$24.99/year</strong>",
+  tryCheck1: "<strong>3-tägige kostenlose Testphase</strong> von SubLive Pro — danach <span style='white-space:nowrap'><strong>$2.99/month</strong> oder <strong>$24.99/year</strong></span>",
   tryCheck2: "Kostenloses Kontingent: <strong>insgesamt 10 Minuten</strong> zum Start, danach <strong>5 Minuten pro Tag</strong>",
-  tryCheck3: "Die täglichen 5 Minuten <strong>werden jeden Tag zurückgesetzt und nie angesammelt</strong> — ungenutzte Minuten verfallen",
+  tryCheck3: "Ungenutzte Minuten <strong>verfallen</strong> — sie werden nicht auf den nächsten Tag übertragen",
   tryCheck4: "Für Nutzer ohne Pro erscheint die Bezahlseite <strong>bei jedem Kaltstart und wenn die App wieder in den Vordergrund kommt</strong> erneut",
   tryCheck5: "Jederzeit in den Abonnement-Einstellungen Ihres iPhones kündbar",
   searchHint: "Suchen Sie im App Store nach „SubLive - Live Video Subtitles“ • sublive.ldtiger.com",
