@@ -16,7 +16,7 @@ updated: "2026-12-01"
 
 ### Step 0: 開始之前：先完成下載
 
-在「Start Translation」啟用之前，裝置端資源必須先就緒。做一次就好，有 Wi-Fi 時做最方便：
+在「Start Translation」啟用之前，語音與翻譯資源必須先下載好。做一次就好，有 Wi-Fi 時做最方便：
 
 * 點按 **「Download Speech」** → 等待顯示 **「Speech Ready」**
 * 點按 **「Download Pack」**，選擇韓文 → 你的語言 → 等待顯示 **「Pack Ready」**
@@ -32,8 +32,8 @@ updated: "2026-12-01"
 
 iOS 會顯示系統分享對話框。確認分享，點按 **Start Broadcast**，等待倒數結束。
 
-* iOS 26.4 是 ReplayKit 廣播選擇器——在選擇器中選擇 **SubLive**
-* iOS 27+ 則由原生 ScreenCaptureKit 流程處理這個步驟
+* iOS 26.4：在系統選單中選擇 **SubLive**，再點「開始直播」
+* iOS 27+：在系統選單中選擇 **SubLive** 就好
 * SubLive 只接收音訊——你的畫面絕不會被儲存或傳送
 
 ### Step 3: 關閉對話框並播放音訊
@@ -49,15 +49,15 @@ iOS 會顯示系統分享對話框。確認分享，點按 **Start Broadcast**�
 
 ### Weverse 直播完全沒有字幕，也能用嗎？
 
-可以。SubLive 是用 Apple 的裝置端語音與翻譯直接翻譯音訊，不依賴 Weverse 提供字幕。
+可以。SubLive 是直接翻譯直播的音訊，不依賴 Weverse 提供字幕。
 
 ### 我的畫面會被錄製或上傳嗎？
 
-不會。System Audio 只擷取音訊——畫面絕不會被儲存或傳送。第一次下載資源後，翻譯推論在裝置端執行；App 內含 Firebase Analytics。
+不會。System Audio 只擷取音訊——畫面絕不會被儲存或傳送。第一次下載好資源之後，翻譯就不需要連線。
 
 ### 需要哪種 iPhone？
 
-iOS 26.4 或以上版本。iOS 26.4 的 System Audio 使用 ReplayKit 廣播流程；原生 ScreenCaptureKit 流程需要 iOS 27 或以上版本。
+iOS 26.4 或以上版本。iOS 26.4 開始時要在系統選單中選擇 SubLive，再點「開始直播」；iOS 27+ 的步驟更直接，在系統選單中選擇 SubLive 就好。
 
 ### 費用是多少？
 
