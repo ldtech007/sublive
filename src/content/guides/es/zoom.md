@@ -27,8 +27,7 @@ Hazlo con Wi-Fi antes de la reunión: la primera descarga necesita internet.
 
 Selecciona **"System Audio — Translate video and app audio"**. Es el mismo modo que se usa para Weverse, TikTok y YouTube: capta el audio de otra app, solo audio, y nunca guarda ni transmite tu pantalla.
 
-- En iOS 27 o posterior, elige SubLive en el selector del sistema
-- En iOS 26.4, elige SubLive en el selector del sistema y luego toca Iniciar transmisión (Start Broadcast)
+- Elige **SubLive** en el selector del sistema y luego toca **Iniciar transmisión** (Start Broadcast)
 
 ### Paso 2: Configura los idiomas y entra a la llamada
 
