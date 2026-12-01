@@ -27,14 +27,14 @@ updated: "2026-12-02"
 
 选择 **“System Audio——翻译视频和 App 音频”**。这和 Weverse、TikTok、YouTube 用的模式一样：它采集另一个 App 的音频，只采集音频，从不保存或传输你的画面。
 
-* iOS 27+：在系统 ScreenCaptureKit 选择器里选 SubLive
-* iOS 26.4：在 ReplayKit Broadcast 选择器里选 SubLive，再点 Start Broadcast
+* iOS 26.4：在系统菜单里选 SubLive，再点「开始直播」
+* iOS 27+：在系统菜单里选 SubLive 就行
 
 ### Step 2: 设好语言，再加入会议
 
 把源语言设为会议里说的语言，目标语言设为你的语言——例如 English (US) → Chinese (Simplified)。然后打开 Zoom，加入会议。
 
-* 源语言必须和实际说的语言一致——Apple 引擎不会自动识别
+* 源语言必须和实际说的语言一致——SubLive 不会自动识别
 * 会议中途换了语言，就跟着换源语言
 * 说话的人暂停或静音时不会出字幕——字幕只跟着实时音频走
 
