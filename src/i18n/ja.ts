@@ -25,6 +25,8 @@ export const dict = {
   navGetApp: "アプリを入手",
   footerTagline: "SubLive - ライブ動画字幕 • PiPオーディオ＆音声翻訳 • sublive.ldtiger.com",
   footerDownload: "App Storeでダウンロード",
+  footerPrivacy: "プライバシーポリシー",
+  footerTerms: "利用規約",
 
   // App Store ボタン（ヒーロー、料金パネル、ガイド CTA で共通）。
   appStoreAria: "App StoreでSubLiveをダウンロード",
@@ -78,17 +80,17 @@ export const dict = {
   demoPrevTgt: "世界の声を聞いて、互いに理解し合う。",
 
   // 統計ストリップ。
-  stat1Value: "11 → 21",
+  stat1Value: "11→21",
   stat1Label: "認識できる音声言語 → 翻訳先言語",
   stat2Value: "3日間",
   stat2Label: "SubLive Proの無料トライアル",
-  stat3Value: "10分、その後1日5分",
+  stat3Value: "10分＋1日5分",
   stat3Label: "無料枠 — 毎日リセット、繰り越しなし",
   stat4Value: "iOS 26.4+",
   stat4Label: "iOS 26.4以降が必要です",
   // 使い方。
   howKicker: "使い方",
-  howTitle: "一度設定すれば、<br/>あとは再生するだけ。",
+  howTitle: "一度設定すれば、あとは再生するだけ。",
   howSub: "“Start Translation”が有効になるには、iPhoneに音声認識と翻訳の準備が必要です。2つのダウンロードを先に済ませてください。初回はインターネットが必要ですが、その後はオフラインで使えます。",
   step1Title: "Download Speech",
   step1Text: "SubLiveで<strong>“Download Speech”</strong>をタップし、<strong>“Speech Ready”</strong>と表示されるまで待ちます。音声言語の認識に必要なデータがインストールされます。",
@@ -113,7 +115,7 @@ export const dict = {
 
   // ガイドセクション。
   guidesKicker: "使い方ガイド",
-  guidesTitle: "実際の使い方に<br/>合わせたガイド",
+  guidesTitle: "実際の使い方に合わせたガイド",
   guidesSub: "Weverse、TikTok、YouTubeはすべて同じ汎用のSystem Audioフローを使います。SubLiveにアプリごとの連携はありません。その他のガイドでは、Microphoneモード、オフライン利用、字幕のスタイル、履歴、トラブルシューティングを解説します。",
   filterAll: "すべてのガイド",
   filterVideo: "動画・LIVE",
@@ -128,7 +130,7 @@ export const dict = {
   readGuide: "ガイドを読む →",
   // 料金セクション。
   pricingKicker: "言語・トライアル・料金",
-  pricingTitle: "数字の意味を<br/>正確に解説します",
+  pricingTitle: "数字の意味を正確に解説します",
   langPanelTitle: "言語について、正確に",
   langPanelText: "「20言語」とは、アプリの表示言語の一覧です — 翻訳できる言語数ではありません。音声認識と翻訳には、それぞれ別の数字があります。",
   fact1Value: "11",
@@ -143,9 +145,9 @@ export const dict = {
   langCheck3: "開始前に、ペア用の音声リソースとパックをダウンロードしてください",
   tryPanelTitle: "SubLive Proを試す",
   tryPanelText: "iOS 26.4以降が必要です。ペイウォールで<strong>「3日間無料トライアルを開始」</strong>をタップして開始するか、<strong>“Unlock SubLive Pro”</strong>をタップして登録します。",
-  tryCheck1: "SubLive Proの<strong>3日間無料トライアル</strong> — その後は<strong>$2.99/month</strong>または<strong>$24.99/year</strong>",
+  tryCheck1: "SubLive Proの<strong>3日間無料トライアル</strong> — その後は<span style='white-space:nowrap'><strong>$2.99/month</strong>または<strong>$24.99/year</strong></span>",
   tryCheck2: "無料枠：最初は<strong>合計10分</strong>、その後は<strong>1日5分</strong>",
-  tryCheck3: "1日5分は<strong>毎日リセットされ、繰り越しはできません</strong> — 使わなかった分は翌日に持ち越せません",
+  tryCheck3: "使わなかった分は<strong>翌日に持ち越せません</strong>",
   tryCheck4: "Pro以外のユーザーは、アプリを<strong>コールドスタートしたときやフォアグラウンドに戻ったときにペイウォールが再表示されます</strong>",
   tryCheck5: "iPhoneのサブスクリプション設定からいつでもキャンセルできます",
   searchHint: "App Storeで「SubLive - Live Video Subtitles」を検索 • sublive.ldtiger.com",
