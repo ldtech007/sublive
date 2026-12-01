@@ -1,55 +1,49 @@
 ---
-title: "System Audio no iOS 26.4 vs iOS 27"
-scenario: "Versões do iOS"
+title: "Como iniciar o System Audio"
+scenario: "iOS 26.4+"
 category: "help"
 pair: "iOS 26.4+"
-dek: "A versão mínima do SubLive é o iOS 26.4, então ele roda nos dois — mas o jeito de começar o System Audio muda um pouco de uma versão para a outra. Esse passo é a única diferença real."
+dek: "O SubLive precisa de iOS 26.4 ou posterior, e o jeito de começar o System Audio é o mesmo em todas as versões: escolha o SubLive no seletor do sistema, toque em «Iniciar transmissão» e aguarde a contagem regressiva."
 meta:
   - "⏱ 2 min de leitura"
-  - "iOS 26.4 e iOS 27: o que muda para você"
   - "iOS 26.4+"
-cardTitle: "System Audio no iOS 26.4 vs iOS 27."
-cardDek: "Por que a configuração muda conforme a sua versão do iOS — e o que continua igual."
+cardTitle: "Como iniciar o System Audio."
+cardDek: "Um único fluxo para começar o System Audio: escolha o SubLive no seletor do sistema e toque em «Iniciar transmissão»."
 updated: "2026-12-01"
 ---
 
-### Passo 0: No iOS 26.4: escolha o SubLive no seletor do sistema
+### Passo 0: Deixe os downloads prontos
 
-No iOS 26.4, antes de começar, o sistema mostra um seletor para você escolher de onde vem o áudio:
+O “Start Translation” fica desativado até os recursos no aparelho estarem prontos. Faça isso uma vez, antes de começar:
+
+- Toque em **“Download Speech”** → aguarde **“Speech Ready”**
+- Toque em **“Download Pack”** para o seu par de idiomas → aguarde **“Pack Ready”**
+- O primeiro download precisa de internet; depois disso, funciona offline
+
+### Passo 1: Inicie o System Audio
+
+O fluxo é o mesmo em todas as versões do iOS:
 
 - Toque em **“Start Translation”** no SubLive
-- No seletor do sistema, escolha **SubLive**
-- Toque em **Iniciar transmissão** e aguarde a contagem regressiva
-- Toque fora do diálogo para fechá-lo, troque de app e reproduza o áudio
+- Escolha **SubLive** no seletor do sistema
+- Toque em **«Iniciar transmissão»** e aguarde a contagem regressiva terminar
+- Toque fora do diálogo para fechá-lo, troque de app e reproduza o áudio — as legendas flutuam na janela **“PiP”**, em **“Live Translation”**
 
-### Passo 1: No iOS 27+: confirme no diálogo do sistema
+### Passo 2: O que continua valendo
 
-No iOS 27, o próprio sistema resolve essa etapa dentro do diálogo — sem precisar escolher no seletor:
-
-- Toque em **“Start Translation”** no SubLive
-- Confirme o compartilhamento no diálogo do sistema
-- Troque para o seu app e reproduza o vídeo ou o áudio; as legendas flutuam no PiP
-
-### Passo 2: O que continua igual nos dois
-
-Todo o resto é idêntico nas duas versões:
-
-- **“Download Speech”** e **“Download Pack”** precisam estar prontos (Ready) antes de o Start ser liberado
 - A captura é **só de áudio** — a imagem da tela nunca é salva nem transmitida
-- O modo Microphone **não precisa de diálogo de compartilhamento** do sistema em nenhuma das versões
-- Os mesmos limites: vídeo pausado não gera legendas, DRM pode bloquear o compartilhamento, o idioma de origem precisa ser o da fala, e os pares precisam estar entre os suportados
-
-> **Não sabe qual é o seu?** Se ao iniciar o System Audio aparecer um seletor, você está no iOS 26.4 — escolha SubLive e toque em Iniciar transmissão. Se for direto para uma confirmação do sistema, você está no iOS 27+.
+- O modo Microphone **não precisa de diálogo de compartilhamento** do sistema — basta permitir o acesso ao microfone e começar
+- Os mesmos limites valem sempre: vídeo pausado não gera legendas, conteúdo protegido (DRM) pode bloquear o compartilhamento de áudio, o idioma de origem precisa ser o da fala, e os pares precisam estar entre os suportados
 
 ## FAQ
 
-### Preciso do iOS 27 para usar o SubLive?
+### Preciso de uma versão mais nova do iOS para usar o SubLive?
 
-Não. A versão mínima do SubLive é o iOS 26.4. O iOS 27 só muda como o System Audio começa — o passo a mais do 26.4 faz o mesmo trabalho.
+Não. O SubLive precisa de iOS 26.4 ou posterior, e os passos para iniciar o System Audio são os mesmos em todas as versões.
 
-### O iOS 27 captura a minha tela?
+### Minha tela é gravada?
 
-O SubLive só usa essa etapa para pegar o áudio. A imagem da tela nunca é salva nem transmitida pelo SubLive, em nenhuma das versões.
+Não. O System Audio captura só o áudio — a imagem da sua tela nunca é salva nem transmitida.
 
 ### Quanto custa?
 
