@@ -1,0 +1,35 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import HomePage from '../../components/HomePage.astro';
+import { getCollection } from 'astro:content';
+import { getDict } from '../../i18n/index.ts';
+import { NON_EN_LANGS, alternatesFor } from '../../i18n/langs.ts';
+
+export async function getStaticPaths() {
+  return NON_EN_LANGS.map((l) => ({ params: { lang: l.code } }));
+}
+
+const { lang } = Astro.params;
+
+// Translated guides for this language: entries whose slug starts with
+// '<lang>/'. For now none exist, so these pages render with an empty
+// guides list — that is expected until translators add the files.
+const all = await getCollection('guides');
+const guides = all.filter((g) => g.slug.startsWith(lang + '/'));
+// Same sort + "New" logic as the English homepage.
+const parseUpdated = (d) => { const t = Date.parse(d || ''); return Number.isNaN(t) ? 0 : t; };
+guides.sort((a, b) => (parseUpdated(b.data.updated) - parseUpdated(a.data.updated)) || a.slug.localeCompare(b.slug));
+const BUILD_NOW = Date.now();
+const isNewGuide = (g) => {
+  const t = parseUpdated(g.data.updated);
+  return t > 0 && t <= BUILD_NOW + 86400000 && (BUILD_NOW - t) <= 7 * 86400000;
+};
+// Strip the '<lang>/' prefix so card links, cover classes and guide hrefs
+// use the plain slug (e.g. 'zoom', not 'ja/zoom').
+const normalized = guides.map((g) => ({ slug: g.slug.slice(lang.length + 1), data: g.data, isNew: isNewGuide(g) }));
+const dict = getDict(lang);
+const alternates = alternatesFor((l) => (l.path ? `/${l.path}/` : '/'));
+---
+<Layout lang={lang} title={dict.defaultTitle} description={dict.defaultDescription} alternates={alternates}>
+  <HomePage lang={lang} dict={dict} guides={normalized} />
+</Layout>
