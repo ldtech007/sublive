@@ -18,31 +18,31 @@ updated: "2026-12-01"
 
 Richten Sie alles ein, bevor Sie dem LIVE beitreten, damit Sie den Anfang nicht verpassen:
 
-* Tippen Sie auf **„Download Speech“** → warten Sie auf **„Speech Ready“**
-* Tippen Sie auf **„Download Pack“** für die Sprache des Creators → Ihre Sprache → warten Sie auf **„Pack Ready“**
-* Start bleibt deaktiviert, bis beides bereit ist
+- Tippen Sie auf **„Download Speech“** → warten Sie auf **„Speech Ready“**
+- Tippen Sie auf **„Download Pack“** für die Sprache des Creators → Ihre Sprache → warten Sie auf **„Pack Ready“**
+- Start bleibt deaktiviert, bis beides bereit ist
 
 ### Schritt 1: Sprachen wählen & starten
 
 Wählen Sie **„System Audio — Translate video and app audio“**, stellen Sie die Ausgangssprache auf die Sprache ein, die der Creator spricht, und die Zielsprache auf Ihre Sprache, und tippen Sie dann auf **„Start Translation“**.
 
-* Die Ausgangssprache muss mit dem Gesprochenen übereinstimmen — SubLive erkennt die Sprache nicht automatisch, Sie wählen sie
-* Das Paar muss von Apple unterstützt werden
+- Die Ausgangssprache muss mit dem Gesprochenen übereinstimmen — SubLive erkennt die Sprache nicht automatisch, Sie wählen sie
+- Das Paar muss von Apple unterstützt werden
 
 ### Schritt 2: Im Systemdialog bestätigen
 
 Bestätigen Sie die Freigabe im iOS-Dialog.
 
-* Unter iOS 26.4 wählen Sie **SubLive** in der Systemauswahl und tippen auf **„Übertragung starten“** — warten Sie dann den Countdown ab
-* Ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog
-* Nur Ton — Ihr Bildschirm wird niemals gespeichert oder übertragen
+- Unter iOS 26.4 wählen Sie **SubLive** in der Systemauswahl und tippen auf **„Übertragung starten“** — warten Sie dann den Countdown ab
+- Ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog
+- Nur Ton — Ihr Bildschirm wird niemals gespeichert oder übertragen
 
 ### Schritt 3: Schließen & Ton abspielen
 
 Tippen Sie außerhalb des Dialogs, um ihn zu schließen, wechseln Sie zu TikTok und treten Sie dem LIVE bei. Die Untertitel schweben im **„PiP“**-Fenster unter **„Live Translation“**.
 
-* Platzieren Sie das PiP-Fenster oben, wenn Geschenke und Kommentare den unteren Bereich füllen
-* Ein pausiertes oder stummgeschaltetes LIVE erzeugt keine Untertitel
+- Platzieren Sie das PiP-Fenster oben, wenn Geschenke und Kommentare den unteren Bereich füllen
+- Ein pausiertes oder stummgeschaltetes LIVE erzeugt keine Untertitel
 
 > **Tipp:** Wenn der Creator mitten im LIVE die Sprache wechselt, ändern Sie die Ausgangssprache in SubLive entsprechend — die Erkennung folgt der Sprache, die Sie ausgewählt haben.
 
