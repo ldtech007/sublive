@@ -18,21 +18,21 @@ updated: "2026-12-01"
 
 Tippen Sie bei bestehender Verbindung auf **„Download Speech“** für jede Ausgangssprache, die Sie brauchen, und warten Sie auf **„Speech Ready“**.
 
-* Machen Sie das für jede Ausgangssprache, nicht nur für eine
-* Große Downloads sind über WLAN schneller
+- Machen Sie das für jede Ausgangssprache, nicht nur für eine
+- Große Downloads sind über WLAN schneller
 
 ### Schritt 1: Während Sie online sind: Download Pack
 
 Tippen Sie auf **„Download Pack“** (Check Pack) für jedes Sprachenpaar, das Sie nutzen werden, und warten Sie auf **„Pack Ready“**.
 
-* Ein Paket deckt eine Richtung eines Paares ab — laden Sie beide Richtungen, wenn Sie wechseln werden
-* „Start Translation“ bleibt für Paare deaktiviert, deren Paket nicht bereit ist
+- Ein Paket deckt eine Richtung eines Paares ab — laden Sie beide Richtungen, wenn Sie wechseln werden
+- „Start Translation“ bleibt für Paare deaktiviert, deren Paket nicht bereit ist
 
 ### Schritt 2: Offline gehen und übersetzen
 
 Schalten Sie den Flugmodus ein oder verlieren Sie das Signal — SubLive übersetzt mit den Paketen, die bereits auf dem Telefon sind, weiter, sowohl im System-Audio- als auch im Microphone-Modus.
 
-* Neue Sprachen oder Paare können erst heruntergeladen werden, wenn Sie wieder online sind
+- Neue Sprachen oder Paare können erst heruntergeladen werden, wenn Sie wieder online sind
 
 > **Vor einem Flug oder einer Reise:** Öffnen Sie SubLive am Abend vorher, führen Sie Download Speech und Download Pack für Ihre Paare aus und bestätigen Sie, dass beide Ready anzeigen. Das ist die ganze Offline-Einrichtung.
 
