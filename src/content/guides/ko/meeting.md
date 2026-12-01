@@ -18,29 +18,29 @@ updated: "2026-12-01"
 
 해당 언어 쌍의 리소스가 설치되면 Start가 활성화돼요.
 
-* **“Download Speech”**를 누르고 **“Speech Ready”**가 될 때까지 기다리세요
-* **“Download Pack”**을 누르고 **“Pack Ready”**가 될 때까지 기다리세요
+- <strong>“Download Speech”</strong>를 누르고 <strong>“Speech Ready”</strong>가 될 때까지 기다리세요
+- <strong>“Download Pack”</strong>을 누르고 <strong>“Pack Ready”</strong>가 될 때까지 기다리세요
 
 ### Step 1: Microphone 모드를 고르세요
 
-**“Microphone — Translate conversations around you”**를 선택하고, iOS가 물으면 마이크 접근을 허용하세요.
+<strong>“Microphone — Translate conversations around you”</strong>를 선택하고, iOS가 물으면 마이크 접근을 허용하세요.
 
-* 이 모드에서는 시스템 공유 대화상자가 나타나지 않아요
-* 시스템 선택 화면도, 카운트다운도 없어요
+- 이 모드에서는 시스템 공유 대화상자가 나타나지 않아요
+- 시스템 선택 화면도, 카운트다운도 없어요
 
 ### Step 2: 언어를 설정하세요
 
 원본 언어는 상대방이 말하는 언어로, 대상 언어는 내 언어로 설정하세요.
 
-* 원본 언어가 실제 말소리와 일치해야 해요. SubLive는 원본 언어를 자동으로 감지하지 않아요
-* 대화 상대가 언어를 바꾸면 언어 쌍도 바꿔 주세요
+- 원본 언어가 실제 말소리와 일치해야 해요. SubLive는 원본 언어를 자동으로 감지하지 않아요
+- 대화 상대가 언어를 바꾸면 언어 쌍도 바꿔 주세요
 
 ### Step 3: Start Translation을 누르고 대화하세요
 
-**“Start Translation”**을 누르고 휴대폰을 두 사람 사이에 두세요. 번역은 **“Live Translation”** 아래에 나타나고, 앱을 전환하면 **“PiP”** 창에도 떠요.
+<strong>“Start Translation”</strong>을 누르고 휴대폰을 두 사람 사이에 두세요. 번역은 **“Live Translation”** 아래에 나타나고, 앱을 전환하면 **“PiP”** 창에도 떠요.
 
-* 화자에게 가까울수록 인식이 더 정확해져요
-* 말한 내용은 번역 기록에 저장돼요(최근 500개)
+- 화자에게 가까울수록 인식이 더 정확해져요
+- 말한 내용은 번역 기록에 저장돼요(최근 500개)
 
 > **알아두세요:** SubLive는 누가 말하는지 표시하지 않아요. 화자 구분 기능이 없어요. 두 언어가 번갈아 나오면 화자가 바뀔 때마다 원본 언어를 바꿔 주세요.
 
