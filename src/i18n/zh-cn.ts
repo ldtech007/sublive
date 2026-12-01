@@ -16,7 +16,7 @@
 
 export const dict = {
   // 页面默认值（页面未传标题时 Layout 回退到这里）。
-  defaultTitle: "SubLive - Live Video Subtitles",
+  defaultTitle: "随译 SubLive - 实时视频字幕",
   defaultDescription: "任何视频或语音，都能实时出字幕、实时翻译。悬浮画中画窗口让你切换到其他 App 时也能继续翻译！",
 
   // 顶部导航 + 页脚。
