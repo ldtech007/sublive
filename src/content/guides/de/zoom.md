@@ -18,8 +18,8 @@ updated: "2026-12-02"
 
 Start wird aktiviert, sobald die Ressourcen für Ihr Paar installiert sind:
 
-* Tippen Sie auf **"Download Speech"** → warten Sie auf **"Speech Ready"**
-* Tippen Sie auf **"Download Pack"** → warten Sie auf **"Pack Ready"**
+- Tippen Sie auf **"Download Speech"** → warten Sie auf **"Speech Ready"**
+- Tippen Sie auf **"Download Pack"** → warten Sie auf **"Pack Ready"**
 
 Machen Sie das vor dem Meeting über WLAN — der erste Download braucht Internet.
 
@@ -27,23 +27,23 @@ Machen Sie das vor dem Meeting über WLAN — der erste Download braucht Interne
 
 Wählen Sie **"System Audio — Translate video and app audio"**. Das ist derselbe Modus wie bei Weverse, TikTok und YouTube: Er erfasst den Ton einer anderen App, nur Ton, und speichert oder überträgt niemals Ihren Bildschirm.
 
-* Unter iOS 26.4 wählen Sie SubLive in der Systemauswahl und tippen auf **„Übertragung starten“**
-* Ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog
+- Unter iOS 26.4 wählen Sie SubLive in der Systemauswahl und tippen auf **„Übertragung starten“**
+- Ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog
 
 ### Schritt 2: Sprachen einstellen, dann dem Anruf beitreten
 
 Stellen Sie die Ausgangssprache auf die Sprache ein, die im Meeting gesprochen wird, und die Zielsprache auf Ihre Sprache — zum Beispiel Englisch (US) → Chinesisch (Vereinfacht). Öffnen Sie dann Zoom und treten Sie dem Anruf bei.
 
-* Die Quelle muss mit dem Gesprochenen übereinstimmen — SubLive erkennt die Sprache nicht automatisch, Sie wählen sie
-* Wenn das Meeting die Sprache wechselt, wechseln Sie die Ausgangssprache entsprechend
-* Ein pausierter oder stummgeschalteter Sprecher erzeugt keine Untertitel — Untertitel folgen nur dem Live-Ton
+- Die Quelle muss mit dem Gesprochenen übereinstimmen — SubLive erkennt die Sprache nicht automatisch, Sie wählen sie
+- Wenn das Meeting die Sprache wechselt, wechseln Sie die Ausgangssprache entsprechend
+- Ein pausierter oder stummgeschalteter Sprecher erzeugt keine Untertitel — Untertitel folgen nur dem Live-Ton
 
 ### Schritt 3: Auf Start Translation tippen und mitlesen
 
 Tippen Sie auf **"Start Translation"**. Die Untertitel erscheinen unter **"Live Translation"** und im schwebenden **"PiP"**-Fenster, das auf dem Bildschirm bleibt, wenn Sie zu Notizen, Mail oder Ihrem Kalender wechseln.
 
-* Ziehen Sie das PiP-Fenster an eine beliebige Stelle — es verdeckt das Video des Sprechers nicht lange
-* Was gesagt wurde, bleibt im Übersetzungsverlauf gespeichert (neueste 500 Einträge), sodass Sie das Meeting danach noch einmal durchgehen können
+- Ziehen Sie das PiP-Fenster an eine beliebige Stelle — es verdeckt das Video des Sprechers nicht lange
+- Was gesagt wurde, bleibt im Übersetzungsverlauf gespeichert (neueste 500 Einträge), sodass Sie das Meeting danach noch einmal durchgehen können
 
 > **Gut zu wissen:** Diese Anleitung behandelt das Zuhören bei einem Zoom-Anruf. Wenn Sie in einem Meeting selbst sprechen oder ein Gespräch von Angesicht zu Angesicht im selben Raum führen, nutzen Sie stattdessen den Microphone-Modus — siehe die Meeting-Anleitung.
 
