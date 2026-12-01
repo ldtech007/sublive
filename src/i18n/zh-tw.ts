@@ -72,14 +72,6 @@ export const dict = {
   demoPrevTgt: "聽見世界,理解彼此。",
 
   // Stats strip.
-  stat1Value: "11→21",
-  stat1Label: "可辨識的來源語言 → 可翻譯的目標語言",
-  stat2Value: "3 天",
-  stat2Label: "SubLive Pro 免費試用",
-  stat3Value: "10 分鐘＋每日 5 分",
-  stat3Label: "免費額度——每天重設，絕不累積",
-  stat4Value: "iOS 26.4+",
-  stat4Label: "需要 iOS 26.4 或以上版本",
 
   // How it works.
   howKicker: "使用方式",
