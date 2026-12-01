@@ -21,7 +21,6 @@ export const dict = {
   navPricing: "요금",
   navGetApp: "앱 다운로드",
   footerTagline: "SubLive - Live Video Subtitles • PiP Audio & Speech Translator • sublive.ldtiger.com",
-  footerLine2: "iOS 26.4+ • 원본 언어 11개 → 번역 언어 21개 • 3일 무료 체험 • $2.99/month • $24.99/year",
   footerDownload: "App Store에서 다운로드",
 
   // App Store 버튼 (히어로, 요금 패널, 가이드 CTA가 이 두 개를 공유해요).
