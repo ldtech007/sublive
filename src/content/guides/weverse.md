@@ -32,8 +32,8 @@ In SubLive, choose **“System Audio — Translate video and app audio”** , se
 
 iOS shows its system sharing dialog. Confirm sharing, tap **Start Broadcast** , and wait for the countdown to finish.
 
-* On iOS 26.4 this is the ReplayKit Broadcast picker — pick **SubLive** in the picker
-* On iOS 27+, the native ScreenCaptureKit flow handles this step
+* On iOS 26.4, pick **SubLive** in the system picker, then tap **Start Broadcast**
+* On iOS 27+, pick **SubLive** in the system picker
 * SubLive receives audio only — your screen visuals are never saved or transmitted
 
 ### Step 3: Dismiss & Play Audio
@@ -49,15 +49,15 @@ Tap outside the dialog to dismiss it, switch to Weverse, and play the live. Subt
 
 ### Does this work if the Weverse live has no subtitles at all?
 
-Yes. SubLive translates the audio itself with Apple's on-device speech and translation, so it doesn't depend on Weverse providing captions.
+Yes. SubLive translates the audio itself with speech recognition and translation on your iPhone, so it doesn't depend on Weverse providing captions.
 
 ### Is my screen recorded or uploaded?
 
-No. System Audio captures audio only — screen visuals are never saved or transmitted. Translation inference runs on-device after the first resource download; the app does include Firebase Analytics.
+No. System Audio captures audio only — screen visuals are never saved or transmitted. Translation runs on your iPhone after the first-use resources are downloaded (that first download needs internet).
 
 ### Which iPhones does it need?
 
-iOS 26.4 or later. On iOS 26.4, System Audio uses the ReplayKit Broadcast flow; the native ScreenCaptureKit flow needs iOS 27 or later.
+iOS 26.4 or later. On iOS 26.4, start System Audio by picking SubLive in the system picker and tapping Start Broadcast; on iOS 27 or later, just pick SubLive in the system picker.
 
 ### How much does it cost?
 
