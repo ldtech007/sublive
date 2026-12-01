@@ -47,7 +47,6 @@ Si les ressources vocales ou de traduction ne sont pas téléchargées, le bouto
 L'utilisation gratuite est de 10 minutes au total, puis 5 minutes par jour. Quand les 5 minutes du jour sont écoulées, les sous-titres s'arrêtent jusqu'à la réinitialisation du quota le lendemain — les minutes non utilisées ne s'accumulent jamais, on ne peut donc pas les mettre de côté non plus.
 
 - SubLive Pro supprime la limite de minutes : touchez **« Commencer l'essai gratuit de 3 jours »** ou **“Unlock SubLive Pro”**
-- Pour les utilisateurs non Pro, l'écran de paiement réapparaît au lancement à froid et quand l'app revient au premier plan
 
 > **Toujours rien ?** Redémarrez la session : arrêtez la traduction, vérifiez Speech Ready et Pack Ready, sélectionnez de nouveau la paire de langues, touchez “Start Translation”, puis choisissez SubLive dans le sélecteur système et touchez « Démarrer la diffusion ».
 
