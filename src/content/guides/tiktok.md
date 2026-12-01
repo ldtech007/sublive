@@ -26,15 +26,15 @@ Set up before you join the LIVE so you don't miss the start:
 
 Choose **“System Audio — Translate video and app audio”** , set the source language to what the creator speaks and the target to your language, then tap **“Start Translation”**.
 
-* The source language must match the speech — SubLive's Apple engine doesn't auto-detect it
+* The source language must match the speech — SubLive doesn't auto-detect it
 * The pair must be supported by Apple
 
 ### Step 2: Confirm in System Dialog
 
-Confirm sharing in the iOS dialog and tap **Start Broadcast** , then wait for the countdown.
+Confirm sharing in the iOS dialog.
 
-* On iOS 26.4, pick **SubLive** in the ReplayKit Broadcast picker
-* On iOS 27+, this step uses the native ScreenCaptureKit flow
+* On iOS 26.4, pick **SubLive** in the system picker, then tap **Start Broadcast**
+* On iOS 27+, pick **SubLive** in the system picker
 * Audio only — your screen is never saved or transmitted
 
 ### Step 3: Dismiss & Play Audio
