@@ -18,21 +18,21 @@ updated: "2026-12-01"
 
 Con conexión, toca **“Download Speech”** para cada idioma de origen que vayas a necesitar y espera a que aparezca **“Speech Ready”**.
 
-* Hazlo para cada idioma de origen, no solo para uno
-* Las descargas grandes son más rápidas con Wi-Fi
+- Hazlo para cada idioma de origen, no solo para uno
+- Las descargas grandes son más rápidas con Wi-Fi
 
 ### Paso 1: Con conexión: Download Pack
 
 Toca **“Download Pack”** (Check Pack) para cada par de idiomas que vayas a usar y espera a que aparezca **“Pack Ready”**.
 
-* Un paquete cubre una dirección de un par: descarga ambas direcciones si vas a intercambiarlas
-* “Start Translation” sigue desactivado para los pares cuyo paquete no está listo
+- Un paquete cubre una dirección de un par: descarga ambas direcciones si vas a intercambiarlas
+- “Start Translation” sigue desactivado para los pares cuyo paquete no está listo
 
 ### Paso 2: Ponte sin conexión y traduce
 
 Activa el modo avión o pierde la señal: SubLive sigue traduciendo con los paquetes que ya están en el teléfono, tanto en el modo System Audio como en Microphone.
 
-* Los idiomas o pares nuevos no se pueden descargar hasta que vuelvas a tener conexión
+- Los idiomas o pares nuevos no se pueden descargar hasta que vuelvas a tener conexión
 
 > **Antes de un vuelo o un viaje:** abre SubLive la noche anterior, ejecuta Download Speech y Download Pack para tus pares y confirma que ambos digan Ready. Esa es toda la configuración sin conexión.
 
