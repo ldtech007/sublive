@@ -26,15 +26,15 @@ Prepárate antes de entrar al LIVE para no perderte el inicio:
 
 Elige **“System Audio — Translate video and app audio”**, configura el idioma de origen según lo que habla el creador y el de destino según tu idioma, luego toca **“Start Translation”**.
 
-* El idioma de origen debe coincidir con lo que se habla: el motor de Apple de SubLive no lo detecta automáticamente
+* El idioma de origen debe coincidir con lo que se habla: SubLive no detecta el idioma automáticamente
 * El par debe ser compatible con Apple
 
 ### Paso 2: Confirma en el diálogo del sistema
 
 Confirma el uso compartido en el diálogo de iOS y toca **Start Broadcast**, luego espera la cuenta regresiva.
 
-* En iOS 26.4, elige **SubLive** en el selector ReplayKit Broadcast
-* En iOS 27+, este paso usa el flujo nativo ScreenCaptureKit
+* En iOS 26.4, elige **SubLive** en el selector del sistema y toca **Iniciar transmisión** (Start Broadcast)
+* En iOS 27 o posterior, este paso es directo: solo confirma el uso compartido en el diálogo del sistema
 * Solo audio: tu pantalla nunca se guarda ni se transmite
 
 ### Paso 3: Cierra y reproduce el audio
@@ -58,4 +58,4 @@ Funciona en cualquier LIVE cuyo audio comparta iOS. El contenido protegido (DRM)
 
 ### ¿Cuánto cuesta?
 
-SubLive Pro comienza con un 3-day free trial, luego $2.99/month o $24.99/year. El uso gratis es de 10 minutos en total, luego 5 minutos por día (se reinicia a diario, nunca se acumula). Requiere iOS 26.4 o posterior.
+SubLive Pro comienza con una prueba gratis de 3 días, luego $2.99/month o $24.99/year. El uso gratis es de 10 minutos en total, luego 5 minutos por día (se reinicia a diario, nunca se acumula). Requiere iOS 26.4 o posterior.
