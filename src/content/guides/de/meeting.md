@@ -18,29 +18,29 @@ updated: "2026-12-01"
 
 Start wird aktiviert, sobald die Ressourcen für Ihr Paar installiert sind:
 
-* Tippen Sie auf **„Download Speech“** → warten Sie auf **„Speech Ready“**
-* Tippen Sie auf **„Download Pack“** → warten Sie auf **„Pack Ready“**
+- Tippen Sie auf **„Download Speech“** → warten Sie auf **„Speech Ready“**
+- Tippen Sie auf **„Download Pack“** → warten Sie auf **„Pack Ready“**
 
 ### Schritt 1: Microphone-Modus wählen
 
 Wählen Sie **„Microphone — Translate conversations around you“** und erlauben Sie den Mikrofonzugriff, wenn iOS danach fragt.
 
-* In diesem Modus erscheint kein System-Freigabedialog
-* Keine zusätzliche Auswahl, kein Countdown
+- In diesem Modus erscheint kein System-Freigabedialog
+- Keine zusätzliche Auswahl, kein Countdown
 
 ### Schritt 2: Sprachen einstellen
 
 Stellen Sie die Ausgangssprache auf die Sprache ein, die die andere Person spricht, und die Zielsprache auf Ihre Sprache.
 
-* Die Quelle muss mit dem Gesprochenen übereinstimmen — SubLive erkennt die Sprache nicht automatisch, Sie wählen sie
-* Wechseln Sie das Paar, wenn das Gespräch die Sprache der Sprecher wechselt
+- Die Quelle muss mit dem Gesprochenen übereinstimmen — SubLive erkennt die Sprache nicht automatisch, Sie wählen sie
+- Wechseln Sie das Paar, wenn das Gespräch die Sprache der Sprecher wechselt
 
 ### Schritt 3: Auf Start Translation tippen und sprechen
 
 Tippen Sie auf **„Start Translation“** und legen Sie das Telefon zwischen Sie. Die Übersetzungen erscheinen unter **„Live Translation“** und im **„PiP“**-Fenster, wenn Sie die App wechseln.
 
-* Näher am Sprecher = sauberere Erkennung
-* Was gesagt wurde, bleibt im Übersetzungsverlauf gespeichert (neueste 500 Einträge)
+- Näher am Sprecher = sauberere Erkennung
+- Was gesagt wurde, bleibt im Übersetzungsverlauf gespeichert (neueste 500 Einträge)
 
 > **Gut zu wissen:** SubLive kennzeichnet nicht, wer spricht — es gibt keine Sprecherlabels. Wenn zwei Sprachen abwechseln, ändern Sie die Ausgangssprache, wenn der Sprecher wechselt.
 
