@@ -18,8 +18,8 @@ updated: "2026-12-02"
 
 Start se activa una vez que los recursos de tu par están instalados:
 
-* Toca **"Download Speech"** → espera a que aparezca **"Speech Ready"**
-* Toca **"Download Pack"** → espera a que aparezca **"Pack Ready"**
+- Toca **"Download Speech"** → espera a que aparezca **"Speech Ready"**
+- Toca **"Download Pack"** → espera a que aparezca **"Pack Ready"**
 
 Hazlo con Wi-Fi antes de la reunión: la primera descarga necesita internet.
 
@@ -27,23 +27,23 @@ Hazlo con Wi-Fi antes de la reunión: la primera descarga necesita internet.
 
 Selecciona **"System Audio — Translate video and app audio"**. Es el mismo modo que se usa para Weverse, TikTok y YouTube: capta el audio de otra app, solo audio, y nunca guarda ni transmite tu pantalla.
 
-* En iOS 27 o posterior, elige SubLive en el selector del sistema
-* En iOS 26.4, elige SubLive en el selector del sistema y luego toca Iniciar transmisión (Start Broadcast)
+- En iOS 27 o posterior, elige SubLive en el selector del sistema
+- En iOS 26.4, elige SubLive en el selector del sistema y luego toca Iniciar transmisión (Start Broadcast)
 
 ### Paso 2: Configura los idiomas y entra a la llamada
 
 Configura el idioma de origen según el idioma que se habla en la reunión y el de destino según el tuyo; por ejemplo, inglés (EE. UU.) → chino (simplificado). Luego abre Zoom y entra a la llamada.
 
-* El idioma de origen debe coincidir con lo que se habla: SubLive no detecta el idioma automáticamente
-* Si la reunión cambia de idioma, cambia el idioma de origen para que coincida
-* Un hablante en pausa o silenciado no genera subtítulos: los subtítulos solo siguen el audio en vivo
+- El idioma de origen debe coincidir con lo que se habla: SubLive no detecta el idioma automáticamente
+- Si la reunión cambia de idioma, cambia el idioma de origen para que coincida
+- Un hablante en pausa o silenciado no genera subtítulos: los subtítulos solo siguen el audio en vivo
 
 ### Paso 3: Toca Start Translation y sigue la reunión
 
 Toca **"Start Translation"**. Los subtítulos aparecen bajo **"Live Translation"** y en la ventana flotante **"PiP"**, que se mantiene en pantalla cuando cambias a Notas, Mail o tu calendario.
 
-* Arrastra la ventana PiP a donde quieras: no tapará el video del hablante por mucho tiempo
-* Lo que se dijo queda en el historial de traducciones (los 500 elementos más recientes), así que puedes repasar la reunión después
+- Arrastra la ventana PiP a donde quieras: no tapará el video del hablante por mucho tiempo
+- Lo que se dijo queda en el historial de traducciones (los 500 elementos más recientes), así que puedes repasar la reunión después
 
 > **Conviene saberlo:** esta guía cubre escuchar una llamada de Zoom. Para hablar tú en una reunión, o para una conversación cara a cara en la misma sala, usa el modo Microphone: mira la guía de reuniones.
 
