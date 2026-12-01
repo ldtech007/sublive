@@ -100,7 +100,7 @@ export const dict = {
   modeCardMicText: "Écoute via le microphone de votre iPhone pour les réunions et les conversations en face à face. Aucune boîte de dialogue de partage système, aucune étape de partage — autorisez simplement l'accès au microphone et lancez la traduction.",
 
   // System Audio note-box.
-  noteTitle: "Ce que System Audio peut et ne peut pas faire — en toute clarté",
+  noteTitle: "Ce que System Audio peut et ne peut pas faire",
   noteBullet1: "Il capte <strong>uniquement l'audio des autres apps</strong>. Rien de ce qui s'affiche à l'écran n'est enregistré ni transmis.",
   noteBullet2: "Une <strong>vidéo en pause ne produit aucun sous-titre</strong> — il n'y a pas d'audio à traduire.",
   noteBullet3: "Les <strong>contenus protégés (DRM) peuvent bloquer le partage audio</strong> : certaines apps et vidéos ne produiront donc pas de sous-titres.",
@@ -148,9 +148,6 @@ export const dict = {
   searchHint: "Recherchez “SubLive - Live Video Subtitles” sur l'App Store • sublive.ldtiger.com",
 
   // Offline note-box.
-  deviceTitle: "Hors ligne, en toute honnêteté",
-  deviceBullet1: "La reconnaissance vocale et la traduction se font <strong>sur votre iPhone</strong> — mais seulement après le téléchargement des ressources vocales et de traduction de la première utilisation, et <strong>ce premier téléchargement nécessite Internet</strong>.",
-  deviceBullet2: "System Audio est <strong>audio uniquement</strong> : SubLive n'enregistre ni ne transmet jamais l'image de votre écran.",
 
   // Guide page.
   guideBack: "← Tous les guides",
