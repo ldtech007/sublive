@@ -32,8 +32,7 @@ No SubLive, escolha **“System Audio — Translate video and app audio”**, aj
 
 O iOS mostra o diálogo de compartilhamento do sistema. Confirme o compartilhamento, toque em **Iniciar transmissão** e aguarde a contagem regressiva terminar.
 
-- No iOS 26.4, escolha **SubLive** no seletor do sistema
-- No iOS 27+, é só confirmar no diálogo do sistema
+- Escolha **SubLive** no seletor do sistema e toque em **«Iniciar transmissão»**
 - O SubLive recebe só o áudio — a imagem da sua tela nunca é salva nem transmitida
 
 ### Passo 3: Feche e reproduza o áudio
@@ -57,7 +56,7 @@ Não. O System Audio captura só o áudio — a imagem da tela nunca é salva ne
 
 ### De quais iPhones ele precisa?
 
-iOS 26.4 ou posterior. No iOS 26.4, você escolhe o SubLive no seletor do sistema e toca em Iniciar transmissão; no iOS 27 ou posterior, é só confirmar no diálogo do sistema.
+iOS 26.4 ou posterior. Para começar o System Audio, escolha **SubLive** no seletor do sistema e toque em «Iniciar transmissão» — os passos são os mesmos em todas as versões.
 
 ### Quanto custa?
 
