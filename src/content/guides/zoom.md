@@ -27,8 +27,7 @@ Do this on Wi-Fi before the meeting — the first download needs internet.
 
 Select **"System Audio — Translate video and app audio"**. This is the same mode used for Weverse, TikTok and YouTube: it captures another app's audio, audio only, and never saves or transmits your screen.
 
-- On iOS 27+, pick SubLive in the system picker
-- On iOS 26.4, pick SubLive in the system picker, then tap Start Broadcast
+- Pick SubLive in the system picker, then tap Start Broadcast
 
 ### Step 2: Set the languages, then join the call
 
