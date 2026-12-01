@@ -26,15 +26,15 @@ updated: "2026-12-01"
 
 選擇 **「System Audio — Translate video and app audio」**，來源語言設為創作者說的語言、目標語言設為你的語言，再點按 **「Start Translation」**。
 
-* 來源語言必須與說話內容相符——SubLive 的 Apple 引擎不會自動偵測
+* 來源語言必須與說話內容相符——SubLive 不會自動偵測
 * 語言組合必須是 Apple 支援的組合
 
 ### Step 2: 在系統對話框中確認
 
 在 iOS 對話框中確認分享，再點按 **Start Broadcast**，等待倒數結束。
 
-* iOS 26.4：在 ReplayKit 廣播選擇器中選擇 **SubLive**
-* iOS 27+：這個步驟改用原生 ScreenCaptureKit 流程
+* iOS 26.4：在系統選單中選擇 **SubLive**，再點「開始直播」
+* iOS 27+：在系統選單中選擇 **SubLive** 就好
 * 僅限音訊——你的畫面絕不會被儲存或傳送
 
 ### Step 3: 關閉對話框並播放音訊
