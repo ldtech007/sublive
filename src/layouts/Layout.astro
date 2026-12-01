@@ -1,25 +1,73 @@
 ---
 import '../styles.css';
-const { title = 'SubLive - Live Video Subtitles', description = 'Real-time live subtitles & translation for any video or speech. Floating Picture-in-Picture window keeps translating even when you switch to other apps!' } = Astro.props;
+import { LANGS, langByCode } from '../i18n/langs.ts';
+import { getDict } from '../i18n/index.ts';
+
+const { lang = 'en', title, description, alternates = [] } = Astro.props;
+const info = langByCode(lang);
+const dict = getDict(lang);
+const pageTitle = title ?? dict.defaultTitle;
+const pageDescription = description ?? dict.defaultDescription;
+const prefix = info.path ? `/${info.path}` : '';
+const SITE_URL = 'https://sublive.ldtiger.com';
+// Canonical = this page's own URL; x-default points at the English version.
+const currentHref = alternates.find((a) => a.lang === lang)?.href ?? (prefix ? `${prefix}/` : '/');
+const enHref = alternates.find((a) => a.lang === 'en')?.href ?? '/';
 ---
 <!doctype html>
-<html lang="en">
+<html lang={info.htmlLang}>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>{title}</title>
-<meta name="description" content={description} />
+<title>{pageTitle}</title>
+<meta name="description" content={pageDescription} />
 <link rel="icon" type="image/png" href="/app-icon.png" />
+<link rel="canonical" href={`${SITE_URL}${currentHref}`} />
+<link rel="alternate" hreflang="x-default" href={`${SITE_URL}${enHref}`} />
+{alternates.map((a) => (
+  <link rel="alternate" hreflang={langByCode(a.lang).hreflang} href={`${SITE_URL}${a.href}`} />
+))}
+<script is:inline>
+(function(){try{
+  // First visit only: a stored choice always wins, and this never runs again.
+  if(localStorage.getItem('sublive-lang'))return;
+  var nav=(navigator.language||(navigator.languages&&navigator.languages[0])||'').toLowerCase();
+  var lang='en';
+  if(nav.indexOf('hant')!==-1)lang='zh-tw';
+  else if(nav.indexOf('hans')!==-1)lang='zh-cn';
+  else if(nav==='zh-tw'||nav==='zh-hk'||nav==='zh-mo')lang='zh-tw';
+  else if(nav==='zh-cn'||nav==='zh-sg'||nav==='zh')lang='zh-cn';
+  else if(nav==='pt-br')lang='pt-br';
+  else{var p=nav.split('-')[0];
+    if(p==='ja')lang='ja';else if(p==='ko')lang='ko';else if(p==='es')lang='es';
+    else if(p==='de')lang='de';else if(p==='fr')lang='fr';else if(p==='pt')lang='pt-br';}
+  if(lang==='en')return;
+  var path=location.pathname;
+  if(path==='/'||path===''){location.replace('/'+lang+'/');return;}
+  var m=path.match(/^\/guides\/([^\/]+)\/?$/);
+  if(m){location.replace('/'+lang+'/guides/'+m[1]+'/');}
+}catch(e){}})();
+</script>
 </head>
 <body>
 <header class="site">
 <div class="wrap nav">
-<a class="logo" href="/"><img alt="SubLive app icon" height="38" src="/app-icon.png" width="38"/> SubLive</a>
+<a class="logo" href={`${prefix}/`}><img alt={dict.navLogoAlt} height="38" src="/app-icon.png" width="38"/> SubLive</a>
 <nav aria-label="Main" class="nav-links">
-<a href="/#guides">Guides</a>
-<a class="hide-m" href="/#how">How it works</a>
-<a class="hide-m" href="/#pricing">Pricing</a>
-<a class="btn btn-dark" href="https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871" rel="noopener" style="color:var(--bg)" target="_blank">Get the app</a>
+<a href={`${prefix}/#guides`}>{dict.navGuides}</a>
+<a class="hide-m" href={`${prefix}/#how`}>{dict.navHow}</a>
+<a class="hide-m" href={`${prefix}/#pricing`}>{dict.navPricing}</a>
+<a class="btn btn-dark" href="https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871" rel="noopener" style="color:var(--bg)" target="_blank">{dict.navGetApp}</a>
+<details class="lang-switcher">
+<summary><span class="lang-label">{info.label}</span><span class="lang-code">{info.code.toUpperCase()}</span><span class="caret">▾</span></summary>
+<div class="lang-menu">
+{LANGS.map((l) => {
+  const alt = alternates.find((a) => a.lang === l.code);
+  const href = alt ? alt.href : (l.path ? `/${l.path}/` : '/');
+  return <a href={href} onclick={`localStorage.setItem('sublive-lang','${l.code}')`} aria-current={l.code === lang ? 'page' : undefined}>{l.label}</a>;
+})}
+</div>
+</details>
 </nav>
 </div>
 </header>
@@ -28,9 +76,9 @@ const { title = 'SubLive - Live Video Subtitles', description = 'Real-time live 
 </main>
 <footer>
 <div class="wrap foot">
-<span><strong style="color:var(--ink)">SubLive</strong> — SubLive - Live Video Subtitles • PiP Audio &amp; Speech Translator • sublive.ldtiger.com</span>
-<span>iOS 26.4+ • 11 source → 21 target languages • 3-day free trial • $2.99/month • $24.99/year</span>
-<span><a href="https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871" rel="noopener" style="font-weight:700;color:var(--brand)" target="_blank">Download on the App Store</a></span>
+<span><strong style="color:var(--ink)">SubLive</strong> — {dict.footerTagline}</span>
+<span>{dict.footerLine2}</span>
+<span><a href="https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871" rel="noopener" style="font-weight:700;color:var(--brand)" target="_blank">{dict.footerDownload}</a></span>
 </div>
 </footer>
 </body>
