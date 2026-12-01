@@ -22,6 +22,8 @@ export const dict = {
   navGetApp: "앱 다운로드",
   footerTagline: "SubLive - Live Video Subtitles • PiP Audio & Speech Translator • sublive.ldtiger.com",
   footerDownload: "App Store에서 다운로드",
+  footerPrivacy: "개인정보처리방침",
+  footerTerms: "이용약관",
 
   // App Store 버튼 (히어로, 요금 패널, 가이드 CTA가 이 두 개를 공유해요).
   appStoreAria: "App Store에서 SubLive 다운로드",
@@ -75,18 +77,18 @@ export const dict = {
   demoPrevTgt: "세상을 듣고, 서로를 이해해요.",
 
   // 통계 스트립.
-  stat1Value: "11 → 21",
+  stat1Value: "11→21",
   stat1Label: "인식하는 원본 언어 → 번역할 수 있는 언어",
   stat2Value: "3일",
   stat2Label: "SubLive Pro 무료 체험",
-  stat3Value: "10분, 이후 하루 5분",
+  stat3Value: "10분＋하루 5분",
   stat3Label: "무료 이용 시간 — 매일 초기화되며 누적되지 않아요",
   stat4Value: "iOS 26.4+",
   stat4Label: "iOS 26.4 이상 필요",
 
   // 사용 방법.
   howKicker: "사용 방법",
-  howTitle: "한 번만 설정하세요.<br/>그다음엔 재생만 하면 돼요.",
+  howTitle: "한 번만 설정하세요. 그다음엔 재생만 하면 돼요.",
   howSub: "“Start Translation”이 활성화되려면 먼저 iPhone에 음성·번역 리소스를 받아둬야 해요. 두 가지 다운로드를 먼저 완료하세요. 처음 한 번은 인터넷이 필요하고, 그 뒤로는 오프라인으로 동작해요.",
   step1Title: "Download Speech",
   step1Text: "SubLive에서 <strong>“Download Speech”</strong>를 누르고 <strong>“Speech Ready”</strong>가 표시될 때까지 기다리세요. 원본 언어의 음성 인식 리소스가 설치돼요.",
@@ -111,7 +113,7 @@ export const dict = {
 
   // 가이드 섹션.
   guidesKicker: "사용 가이드",
-  guidesTitle: "실제 사용 방식에 맞는<br/>가이드",
+  guidesTitle: "실제 사용 방식에 맞는 가이드",
   guidesSub: "Weverse, TikTok, YouTube 모두 같은 일반적인 System Audio 방식을 사용해요. SubLive에는 앱별 연동 기능이 없어요. 다른 가이드에서는 Microphone 모드, 오프라인 사용, 자막 스타일, 기록, 문제 해결을 다뤄요.",
   filterAll: "전체 가이드",
   filterVideo: "영상 & LIVE",
@@ -127,7 +129,7 @@ export const dict = {
 
   // 요금 섹션.
   pricingKicker: "언어, 체험 & 요금",
-  pricingTitle: "숫자가<br/>실제로 의미하는 것",
+  pricingTitle: "숫자가 실제로 의미하는 것",
   langPanelTitle: "언어, 정확하게 짚어볼게요",
   langPanelText: "“20개 언어”는 앱의 인터페이스 언어 목록이지 번역 개수가 아니에요. 음성 인식과 번역은 각각 다른 숫자를 가지고 있어요.",
   fact1Value: "11",
@@ -142,9 +144,9 @@ export const dict = {
   langCheck3: "시작하기 전에 해당 쌍의 음성 리소스와 팩을 다운로드하세요",
   tryPanelTitle: "SubLive Pro 체험하기",
   tryPanelText: "iOS 26.4 이상이 필요해요. 페이월에서 <strong>“3일 무료 체험 시작”</strong>을 눌러 시작하거나, <strong>“Unlock SubLive Pro”</strong>를 눌러 구독하세요.",
-  tryCheck1: "<strong>3일 무료 체험</strong> — 이후 <strong>$2.99/month</strong> 또는 <strong>$24.99/year</strong>",
+  tryCheck1: "<strong>3일 무료 체험</strong> — 이후 <span style='white-space:nowrap'><strong>$2.99/month</strong> 또는 <strong>$24.99/year</strong></span>",
   tryCheck2: "무료 이용 시간: 처음 <strong>총 10분</strong>, 이후 <strong>하루 5분</strong>",
-  tryCheck3: "하루 5분은 <strong>매일 초기화되고 절대 누적되지 않아요</strong> — 쓰지 않은 시간은 이월되지 않아요",
+  tryCheck3: "쓰지 않은 시간은 <strong>다음 날로 이월되지 않아요</strong>",
   tryCheck4: "Pro가 아닌 사용자는 앱을 <strong>처음 실행할 때와 포그라운드로 돌아올 때마다 페이월이 다시 나타나요</strong>",
   tryCheck5: "iPhone 구독 설정에서 언제든 취소할 수 있어요",
   searchHint: "App Store에서 “SubLive - Live Video Subtitles” 검색 • sublive.ldtiger.com",
