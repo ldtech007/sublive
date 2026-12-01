@@ -77,14 +77,6 @@ export const dict = {
   demoPrevTgt: "세상을 듣고, 서로를 이해해요.",
 
   // 통계 스트립.
-  stat1Value: "11→21",
-  stat1Label: "인식하는 원본 언어 → 번역할 수 있는 언어",
-  stat2Value: "3일",
-  stat2Label: "SubLive Pro 무료 체험",
-  stat3Value: "10분＋하루 5분",
-  stat3Label: "무료 이용 시간 — 매일 초기화되며 누적되지 않아요",
-  stat4Value: "iOS 26.4+",
-  stat4Label: "iOS 26.4 이상 필요",
 
   // 사용 방법.
   howKicker: "사용 방법",
