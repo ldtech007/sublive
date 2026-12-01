@@ -17,23 +17,23 @@ updated: "2026-12-01"
 
 Choisissez le mode d'affichage des sous-titres dans les réglages de SubLive :
 
-* **Bilingue** — la ligne source et la traduction ensemble ; idéal pour apprendre une langue
-* **Traduction seule** — uniquement votre langue ; la vue la plus épurée
-* **Source seule** — uniquement le texte original reconnu
+- **Bilingue** — la ligne source et la traduction ensemble ; idéal pour apprendre une langue
+- **Traduction seule** — uniquement votre langue ; la vue la plus épurée
+- **Source seule** — uniquement le texte original reconnu
 
 ### Étape 1 : Réglez la taille du texte
 
 Augmentez la taille des sous-titres pour les petites fenêtres PiP ou pour regarder à distance ; réduisez-la quand la fenêtre partage l'écran avec une vidéo chargée.
 
-* Les changements s'appliquent à la fenêtre flottante **“PiP”**
-* Vous pouvez aussi faire glisser la fenêtre PiP pour la repositionner
+- Les changements s'appliquent à la fenêtre flottante **“PiP”**
+- Vous pouvez aussi faire glisser la fenêtre PiP pour la repositionner
 
 ### Étape 2 : Réglez les couleurs
 
 Choisissez des couleurs de texte et d'arrière-plan qui contrastent avec ce que vous regardez — texte clair sur fond sombre pour les scènes lumineuses, ou l'inverse pour les scènes sombres.
 
-* Un fort contraste compte plus que l'harmonie avec la vidéo
-* Vos choix de style sont conservés d'une session à l'autre
+- Un fort contraste compte plus que l'harmonie avec la vidéo
+- Vos choix de style sont conservés d'une session à l'autre
 
 > **Vous apprenez une langue ?** Le mode bilingue avec une taille plus grande transforme chaque live en exercice de lecture — la source en haut, la traduction en dessous.
 
