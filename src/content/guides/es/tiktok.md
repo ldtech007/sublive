@@ -33,8 +33,7 @@ Elige **“System Audio — Translate video and app audio”**, configura el idi
 
 Confirma el uso compartido en el diálogo de iOS y toca **Start Broadcast**, luego espera la cuenta regresiva.
 
-- En iOS 26.4, elige **SubLive** en el selector del sistema y toca **Iniciar transmisión** (Start Broadcast)
-- En iOS 27 o posterior, este paso es directo: solo confirma el uso compartido en el diálogo del sistema
+- En el selector del sistema, elige **SubLive** y toca **Iniciar transmisión** (Start Broadcast)
 - Solo audio: tu pantalla nunca se guarda ni se transmite
 
 ### Paso 3: Cierra y reproduce el audio
