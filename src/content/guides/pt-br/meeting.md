@@ -32,7 +32,7 @@ Selecione **“Microphone — Translate conversations around you”** e permita 
 
 Ajuste o idioma de origem para o que a outra pessoa fala e o de destino para o seu idioma.
 
-* A origem precisa ser a da fala — o mecanismo da Apple não detecta isso automaticamente
+* A origem precisa ser a da fala — o SubLive não detecta isso automaticamente
 * Troque o par quando a conversa mudar de idioma
 
 ### Passo 3: Toque em Start Translation e converse
