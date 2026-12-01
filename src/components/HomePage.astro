@@ -7,7 +7,7 @@ const APP_STORE = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id
 
 <section class="hero">
 <div class="wrap hero-grid">
-<div>
+<div class="hero-copy">
 <div class="hero-top">
 <img alt={dict.heroIconAlt} class="hero-icon" height="72" src="/app-icon.png" width="72"/>
 <span class="pill"><span class="dot"></span> {dict.heroPill}</span>
@@ -58,8 +58,8 @@ const APP_STORE = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id
 <div class="pip" id="pipWin">
 <div class="pip-head"><span class="dots"><i></i><i></i><i></i></span><span id="pipPair">{dict.demoPipPairZh}</span></div>
 <div class="pip-body" id="pipBody">
-<div class="pip-src" id="pipSrc">When speech recognition and translation run completely on-device, they work even offline. Your audio never leaves the phone, giving you instant, private bilingual subtitles anywhere.</div>
-<div class="pip-tgt" id="pipTgt">把语音识别和翻译完全放在手机本地运行 不仅离线也能照常使用，而且音频数据完全不会上传到云端服务器，真正做到零延迟。</div>
+<div class="pip-src" id="pipSrc">Speech recognition and translation run right on your phone, so they work even offline — and your audio never leaves your device.</div>
+<div class="pip-tgt" id="pipTgt">{dict.demoSubLong}</div>
 </div>
 </div>
 <div class="stage-prog"><i id="stageProg"></i></div>
@@ -77,9 +77,9 @@ const APP_STORE = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id
                   <span class="prev-pill">{dict.demoPrevPill}</span>
 </div>
 <div class="prev-box">
-<div class="prev-src">A little closer to the world.</div>
+<div class="prev-src">{dict.demoPrevSrc}</div>
 <div class="prev-div"></div>
-<div class="prev-tgt">听见世界，理解彼此。</div>
+<div class="prev-tgt">{dict.demoPrevTgt}</div>
 </div>
 <div class="prev-cap">{dict.demoPrevCap}</div>
 </div>
@@ -215,18 +215,14 @@ const APP_STORE = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id
 <ul>
 <li set:html={dict.deviceBullet1}></li>
 <li set:html={dict.deviceBullet2}></li>
-<li set:html={dict.deviceBullet3}></li>
-<li set:html={dict.deviceBullet4}></li>
 </ul>
 </div>
 </div>
 </section>
 
-<script is:inline define:vars={{ demoPause: dict.demoPause, demoPlay: dict.demoPlay, demoLangMandarin: dict.demoLangMandarin, demoLangEnglish: dict.demoLangEnglish, demoLangSpanish: dict.demoLangSpanish, demoPipZh: dict.demoPipPairZh, demoPipEs: dict.demoPipPairEs, guideCountTemplate: dict.guideCountTemplate, guideCountEmpty: dict.guideCountEmpty }}>
-var EN_LONG = "When speech recognition and translation run completely on-device, they work even offline. Your audio never leaves the phone, giving you instant, private bilingual subtitles anywhere.";
-var ZH_LONG = "把语音识别和翻译完全放在手机本地运行 不仅离线也能照常使用，而且音频数据完全不会上传到云端服务器，真正做到零延迟。";
+<script is:inline define:vars={{ demoPause: dict.demoPause, demoPlay: dict.demoPlay, demoLangMandarin: dict.demoLangMandarin, demoLangEnglish: dict.demoLangEnglish, demoLangSpanish: dict.demoLangSpanish, demoPipZh: dict.demoPipPairZh, demoPipEs: dict.demoPipPairEs, demoSubLong: dict.demoSubLong, demoSubLine2: dict.demoSubLine2, guideCountTemplate: dict.guideCountTemplate, guideCountEmpty: dict.guideCountEmpty }}>
+var EN_LONG = "Speech recognition and translation run right on your phone, so they work even offline — and your audio never leaves your device.";
 var EN_LINE2 = "This feature lets you understand any video in real time.";
-var ZH_LINE2 = "此功能可让您实时理解任何视频。";
 var ES_LINE2 = "Esta función te permite entender cualquier video en tiempo real.";
 
 var pipWin = document.getElementById('pipWin');
@@ -259,8 +255,8 @@ var demoSteps = [
       pipPair.textContent = demoPipZh;
       setDemoDot(0);
   }},
-  { dur:5800, fn:function(){ setPipLines(EN_LONG, ZH_LONG); pipWin.classList.add('show'); setDemoDot(1); } },
-  { dur:4400, fn:function(){ setPipLines(EN_LINE2, ZH_LINE2); setDemoDot(1); } },
+  { dur:5800, fn:function(){ setPipLines(EN_LONG, demoSubLong); pipWin.classList.add('show'); setDemoDot(1); } },
+  { dur:4400, fn:function(){ setPipLines(EN_LINE2, demoSubLine2); setDemoDot(1); } },
   { dur:4600, fn:function(){
       srcLang.textContent = demoLangEnglish;
       tgtLang.textContent = demoLangSpanish; tgtLang.classList.add('flash');
