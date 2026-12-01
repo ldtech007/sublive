@@ -31,7 +31,7 @@ Geschützte (DRM-)Inhalte können die Tonfreigabe auf iOS-Ebene blockieren. Wenn
 Die Erkennung folgt der Ausgangssprache, die Sie ausgewählt haben. Koreanische Sprache bei auf Japanisch eingestellter Quelle ergibt nichts Brauchbares.
 
 * Stellen Sie die Quelle auf die Sprache ein, die tatsächlich gesprochen wird
-* Die Apple-Engine erkennt die Ausgangssprache nicht automatisch — Sie wählen sie
+* SubLive erkennt die Ausgangssprache nicht automatisch — Sie wählen sie
 * Prüfen Sie, ob das Paar eines ist, das Apple unterstützt
 
 ### Schritt 3: Ist das Paket bereit?
@@ -46,10 +46,10 @@ Wenn Sprach- oder Übersetzungsressourcen nicht heruntergeladen sind, ist Start 
 
 Die kostenlose Nutzung beträgt insgesamt 10 Minuten, danach 5 Minuten pro Tag. Wenn die 5 Minuten des Tages verbraucht sind, stoppen die Untertitel, bis das Kontingent am nächsten Tag zurückgesetzt wird — ungenutzte Minuten werden nie angesammelt, sie lassen sich also auch nicht aufsparen.
 
-* SubLive Pro hebt die Minutenbegrenzung auf: Tippen Sie auf **„Unlock SubLive Pro“** oder **„Start 3-Day Free Trial“**
+* SubLive Pro hebt die Minutenbegrenzung auf: Tippen Sie auf **„Unlock SubLive Pro“** oder **„3-tägige kostenlose Testphase starten“**
 * Für Nutzer ohne Pro erscheint die Bezahlseite bei jedem Kaltstart und wenn die App wieder in den Vordergrund kommt erneut
 
-> **Immer noch nichts?** Starten Sie die Sitzung neu: Stoppen Sie die Übersetzung, bestätigen Sie Speech Ready und Pack Ready, wählen Sie das Sprachenpaar erneut, tippen Sie auf „Start Translation“ und wiederholen Sie den Systemdialog-Schritt — Start Broadcast im Picker unter iOS 26.4 (wählen Sie SubLive) oder den nativen Ablauf unter iOS 27+.
+> **Immer noch nichts?** Starten Sie die Sitzung neu: Stoppen Sie die Übersetzung, bestätigen Sie Speech Ready und Pack Ready, wählen Sie das Sprachenpaar erneut, tippen Sie auf „Start Translation“ und wiederholen Sie den Systemdialog-Schritt — unter iOS 26.4 SubLive in der Systemauswahl wählen und auf „Übertragung starten“ tippen, ab iOS 27 die Freigabe direkt im Systemdialog bestätigen.
 
 ## FAQ
 
