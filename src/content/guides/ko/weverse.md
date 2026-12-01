@@ -18,28 +18,28 @@ updated: "2026-12-01"
 
 음성·번역 리소스가 준비되기 전에는 “Start Translation”이 비활성화돼 있어요. 한 번만 하면 되고, 가능하면 Wi-Fi에서 하세요.
 
-* **“Download Speech”**를 누르고 **“Speech Ready”**가 될 때까지 기다리세요
-* 한국어 → 내 언어 순서로 **“Download Pack”**을 누르고 **“Pack Ready”**가 될 때까지 기다리세요
+- <strong>“Download Speech”</strong>를 누르고 <strong>“Speech Ready”</strong>가 될 때까지 기다리세요
+- 한국어 → 내 언어 순서로 <strong>“Download Pack”</strong>을 누르고 <strong>“Pack Ready”</strong>가 될 때까지 기다리세요
 
 ### Step 1: 언어를 고르고 시작하세요
 
-SubLive에서 **“System Audio — Translate video and app audio”**를 고르고, 원본 언어는 한국어, 대상 언어는 내 언어로 설정한 뒤 **“Start Translation”**을 누르세요.
+SubLive에서 <strong>“System Audio — Translate video and app audio”</strong>를 고르고, 원본 언어는 한국어, 대상 언어는 내 언어로 설정한 뒤 <strong>“Start Translation”</strong>을 누르세요.
 
-* 원본 언어가 실제로 말하는 언어와 일치해야 해요. 한국어 라이브라면 한국어를 고르세요
-* 언어 쌍은 지원되는 조합이어야 해요
+- 원본 언어가 실제로 말하는 언어와 일치해야 해요. 한국어 라이브라면 한국어를 고르세요
+- 언어 쌍은 지원되는 조합이어야 해요
 
 ### Step 2: 시스템 대화상자에서 확인하세요
 
-시스템 선택 화면이 나타나요. iOS 26.4에서는 화면에서 **SubLive**를 고르고 **Start Broadcast**를 누른 뒤 카운트다운이 끝날 때까지 기다리세요. iOS 27+에서는 화면에서 **SubLive**를 고르기만 하면 돼요.
+시스템 선택 화면이 나타나요. iOS 26.4에서는 화면에서 <strong>SubLive</strong>를 고르고 <strong>Start Broadcast</strong>를 누른 뒤 카운트다운이 끝날 때까지 기다리세요. iOS 27+에서는 화면에서 <strong>SubLive</strong>를 고르기만 하면 돼요.
 
-* SubLive는 오디오만 받아요. 화면은 절대 저장하거나 전송하지 않아요
+- SubLive는 오디오만 받아요. 화면은 절대 저장하거나 전송하지 않아요
 
 ### Step 3: 닫고 오디오를 재생하세요
 
 대화상자 바깥을 눌러 닫고, Weverse로 전환해 라이브를 재생하세요. **“PiP”** 창에 **“Live Translation”** 아래 자막이 라이브 위에 떠요.
 
-* 일시 정지된 라이브에서는 자막이 나오지 않아요. 오디오가 없으니까요
-* 보호된(DRM) 콘텐츠는 오디오 공유를 막을 수 있어요
+- 일시 정지된 라이브에서는 자막이 나오지 않아요. 오디오가 없으니까요
+- 보호된(DRM) 콘텐츠는 오디오 공유를 막을 수 있어요
 
 > **알아두세요:** TikTok과 YouTube도 똑같은 방식이에요. 한 번만 익히면 어떤 앱의 오디오에도 쓸 수 있어요.
 
