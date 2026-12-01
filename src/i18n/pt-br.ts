@@ -84,14 +84,6 @@ export const dict = {
   demoPrevTgt: "Ouvir o mundo, entender uns aos outros.",
 
   // Stats strip.
-  stat1Value: "11→21",
-  stat1Label: "idiomas de origem reconhecidos → idiomas de destino",
-  stat2Value: "3 dias",
-  stat2Label: "de teste grátis do SubLive Pro",
-  stat3Value: "10 min + 5/dia",
-  stat3Label: "cota grátis — zera todo dia, nunca acumula",
-  stat4Value: "iOS 26.4+",
-  stat4Label: "Requer iOS 26.4 ou posterior",
 
   // How it works.
   howKicker: "Como funciona",
