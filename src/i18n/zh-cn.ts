@@ -142,7 +142,7 @@ export const dict = {
   fact2Label: "可以翻译成的目标语言",
   fact3Value: "20",
   fact3Label: "App 自身界面的语言",
-  recogLine: "可识别的源语言：中文 (zh_CN)、美式英语 (en_US)、英式英语 (en_GB)、日语 (ja_JP)、韩语 (ko_KR)、法语 (fr_FR)、德语 (de_DE)、西班牙语 (es_ES)、意大利语 (it_IT)、巴西葡萄牙语 (pt_BR)、印地语 (hi_IN)。",
+  recogLine: "可识别的源语言：中文、美式英语、英式英语、日语、韩语、法语、德语、西班牙语、意大利语、巴西葡萄牙语、印地语。",
   langCheck1: "你选的源语言必须和实际说的语言一致",
   langCheck2: "语言对必须是支持的组合",
   langCheck3: "开始之前，先为你的语言对下载好语音资源和语言包",
