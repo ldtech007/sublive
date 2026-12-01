@@ -17,29 +17,29 @@ updated: "2026-12-01"
 
 iOS 26.4에서는 시작할 때 한 단계를 더 거쳐요.
 
-* SubLive에서 **“Start Translation”**을 누르세요
-* 시스템 선택 화면에서 **SubLive**를 고르세요
-* **Start Broadcast**를 누르고 카운트다운을 기다리세요
-* 대화상자 바깥을 눌러 닫고, 앱을 전환한 뒤 오디오를 재생하세요
+- SubLive에서 <strong>“Start Translation”</strong>을 누르세요
+- 시스템 선택 화면에서 <strong>SubLive</strong>를 고르세요
+- <strong>Start Broadcast</strong>를 누르고 카운트다운을 기다리세요
+- 대화상자 바깥을 눌러 닫고, 앱을 전환한 뒤 오디오를 재생하세요
 
 ### Step 1: iOS 27+에서는 선택 화면에서 SubLive만 고르면 돼요
 
-iOS 27부터는 시작 단계가 더 간단해요. 시스템 선택 화면에서 **SubLive**를 고르기만 하면 돼요.
+iOS 27부터는 시작 단계가 더 간단해요. 시스템 선택 화면에서 <strong>SubLive</strong>를 고르기만 하면 돼요.
 
-* SubLive에서 **“Start Translation”**을 누르세요
-* 시스템 선택 화면에서 **SubLive**를 고르세요
-* 앱으로 전환해 영상이나 오디오를 재생하세요. 자막이 PiP에 떠요
+- SubLive에서 <strong>“Start Translation”</strong>을 누르세요
+- 시스템 선택 화면에서 <strong>SubLive</strong>를 고르세요
+- 앱으로 전환해 영상이나 오디오를 재생하세요. 자막이 PiP에 떠요
 
 ### Step 2: 두 버전에서 똑같이 유지되는 것
 
 그 외의 모든 것은 버전과 관계없이 동일해요.
 
-* Start가 활성화되려면 **“Download Speech”**와 **“Download Pack”**이 Ready 상태여야 해요
-* 가져오는 것은 **오디오뿐**이에요. 화면은 절대 저장하거나 전송하지 않아요
-* Microphone 모드는 두 버전 모두 **시스템 공유 대화상자가 필요 없어요**
-* 제한도 같아요. 일시 정지된 영상에서는 자막이 나오지 않고, DRM이 공유를 막을 수 있으며, 원본 언어가 일치해야 하고, 언어 쌍은 지원되는 조합이어야 해요
+- Start가 활성화되려면 <strong>“Download Speech”</strong>와 <strong>“Download Pack”</strong>이 Ready 상태여야 해요
+- 가져오는 것은 <strong>오디오뿐</strong>이에요. 화면은 절대 저장하거나 전송하지 않아요
+- Microphone 모드는 두 버전 모두 **시스템 공유 대화상자가 필요 없어요**
+- 제한도 같아요. 일시 정지된 영상에서는 자막이 나오지 않고, DRM이 공유를 막을 수 있으며, 원본 언어가 일치해야 하고, 언어 쌍은 지원되는 조합이어야 해요
 
-> **내 버전이 뭔지 모르겠다고요?** System Audio를 시작할 때 SubLive를 고른 뒤 **Start Broadcast**를 눌러야 하면 iOS 26.4 방식이에요. 고르기만 하고 바로 넘어가면 iOS 27+예요.
+> **내 버전이 뭔지 모르겠다고요?** System Audio를 시작할 때 SubLive를 고른 뒤 <strong>Start Broadcast</strong>를 눌러야 하면 iOS 26.4 방식이에요. 고르기만 하고 바로 넘어가면 iOS 27+예요.
 
 ## FAQ
 
