@@ -32,8 +32,8 @@ En SubLive, elige **“System Audio — Translate video and app audio”**, conf
 
 iOS muestra su diálogo de uso compartido del sistema. Confirma el uso compartido, toca **Start Broadcast** y espera a que termine la cuenta regresiva.
 
-* En iOS 26.4 es el selector ReplayKit Broadcast: elige **SubLive** en el selector
-* En iOS 27+, el flujo nativo ScreenCaptureKit se encarga de este paso
+* En iOS 26.4, elige **SubLive** en el selector del sistema y toca **Iniciar transmisión** (Start Broadcast)
+* En iOS 27 o posterior, este paso es directo: solo confirma el uso compartido en el diálogo del sistema
 * SubLive recibe solo audio: lo que ves en pantalla nunca se guarda ni se transmite
 
 ### Paso 3: Cierra y reproduce el audio
@@ -49,16 +49,16 @@ Toca fuera del diálogo para cerrarlo, cambia a Weverse y reproduce el en vivo. 
 
 ### ¿Funciona si el en vivo de Weverse no tiene subtítulos?
 
-Sí. SubLive traduce el audio por su cuenta con la voz y la traducción en el dispositivo de Apple, así que no depende de que Weverse ofrezca subtítulos.
+Sí. SubLive traduce el audio por su cuenta en tu teléfono, así que no depende de que Weverse ofrezca subtítulos.
 
 ### ¿Mi pantalla se graba o se sube a algún lado?
 
-No. System Audio capta solo audio: lo que ves en pantalla nunca se guarda ni se transmite. La inferencia de traducción funciona en el dispositivo después de la primera descarga de recursos; la app sí incluye Firebase Analytics.
+No. System Audio capta solo audio: lo que ves en pantalla nunca se guarda ni se transmite. La traducción se hace en tu teléfono, después de descargar los recursos la primera vez (esa descarga necesita internet).
 
 ### ¿Qué iPhone necesita?
 
-iOS 26.4 o posterior. En iOS 26.4, System Audio usa el flujo ReplayKit Broadcast; el flujo nativo ScreenCaptureKit requiere iOS 27 o posterior.
+iOS 26.4 o posterior. En iOS 26.4, elige SubLive en el selector del sistema y toca Iniciar transmisión; en iOS 27 o posterior, el inicio es directo.
 
 ### ¿Cuánto cuesta?
 
-SubLive Pro comienza con un 3-day free trial, luego $2.99/month o $24.99/year. El uso gratis es de 10 minutos en total, luego 5 minutos por día (se reinicia a diario, nunca se acumula).
+SubLive Pro comienza con una prueba gratis de 3 días, luego $2.99/month o $24.99/year. El uso gratis es de 10 minutos en total, luego 5 minutos por día (se reinicia a diario, nunca se acumula).
