@@ -3,7 +3,7 @@ title: "Ein Live-Meeting oder ein Gespräch von Angesicht zu Angesicht übersetz
 scenario: "Microphone-Modus"
 category: "everyday"
 pair: "Kein Freigabedialog"
-dek: "Für Menschen im selben Raum — ein Meeting, ein Kurs, ein Gespräch auf Reisen — nutzen Sie den Microphone-Modus. Er hört über das Mikrofon Ihres iPhones zu, daher gibt es keinen System-Freigabedialog und keinen Broadcast-Picker."
+dek: "Für Menschen im selben Raum — ein Meeting, ein Kurs, ein Gespräch auf Reisen — nutzen Sie den Microphone-Modus. Er hört über das Mikrofon Ihres iPhones zu, daher gibt es keinen System-Freigabedialog und keine zusätzliche Auswahl."
 meta:
   - "⏱ 2 Min. Lesezeit"
   - "3 Schritte"
@@ -26,13 +26,13 @@ Start wird aktiviert, sobald die Ressourcen für Ihr Paar installiert sind:
 Wählen Sie **„Microphone — Translate conversations around you“** und erlauben Sie den Mikrofonzugriff, wenn iOS danach fragt.
 
 * In diesem Modus erscheint kein System-Freigabedialog
-* Kein Broadcast-Picker, kein Countdown
+* Keine zusätzliche Auswahl, kein Countdown
 
 ### Schritt 2: Sprachen einstellen
 
 Stellen Sie die Ausgangssprache auf die Sprache ein, die die andere Person spricht, und die Zielsprache auf Ihre Sprache.
 
-* Die Quelle muss mit dem Gesprochenen übereinstimmen — die Apple-Engine erkennt sie nicht automatisch
+* Die Quelle muss mit dem Gesprochenen übereinstimmen — SubLive erkennt die Sprache nicht automatisch, Sie wählen sie
 * Wechseln Sie das Paar, wenn das Gespräch die Sprache der Sprecher wechselt
 
 ### Schritt 3: Auf Start Translation tippen und sprechen
@@ -48,7 +48,7 @@ Tippen Sie auf **„Start Translation“** und legen Sie das Telefon zwischen Si
 
 ### Worin unterscheidet sich das von System Audio?
 
-System Audio erfasst den Ton anderer Apps und braucht den iOS-Freigabe-/Broadcast-Schritt. Der Microphone-Modus erfasst den Ton um Sie herum über das Mikrofon und braucht überhaupt keinen Systemdialog.
+System Audio erfasst den Ton anderer Apps und braucht den zusätzlichen Freigabeschritt im iOS-Dialog. Der Microphone-Modus erfasst den Ton um Sie herum über das Mikrofon und braucht überhaupt keinen Systemdialog.
 
 ### Funktioniert es bei Telefonaten?
 
