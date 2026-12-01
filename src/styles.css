@@ -140,7 +140,7 @@ h2.title{font-size:clamp(32px,4.5vw,48px);font-weight:800;max-width:700px}
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
 @media(max-width:800px){ .modes{grid-template-columns:1fr} }
 .mode-card{border-radius:var(--radius);padding:26px;color:#fff;background:var(--grad);display:flex;flex-direction:column;justify-content:center}
-.mode-card.alt{background:var(--ink)}
+.mode-card.alt{background:#12161A;border:1px solid var(--line)}
 .mode-card h3{font-size:22px;margin-bottom:8px}
 .mode-card p{margin:0;font-size:15px;opacity:.92}
 .mode-card .ui{font-family:"DM Mono",monospace;font-size:12px;letter-spacing:.04em;background:rgba(6,10,18,.45);border:1px solid rgba(255,255,255,.28);border-radius:8px;padding:6px 10px;display:inline-block;margin-bottom:14px;align-self:flex-start}
