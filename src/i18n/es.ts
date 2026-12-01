@@ -83,7 +83,7 @@ export const dict = {
   stat3Value: "10 min, luego 5/día",
   stat3Label: "de uso gratis: se reinicia a diario, nunca se acumula",
   stat4Value: "iOS 26.4+",
-  stat4Label: "En iOS 26.4 eliges SubLive en el selector del sistema; en iOS 27+ el inicio es directo",
+  stat4Label: "Requiere iOS 26.4 o posterior",
 
   // How it works.
   howKicker: "Cómo funciona",
@@ -97,7 +97,7 @@ export const dict = {
   step3Text: "Elige un modo abajo, selecciona tus idiomas y toca <strong>“Start Translation”</strong>. Los subtítulos aparecen en la ventana flotante <strong>“PiP”</strong>, bajo <strong>“Live Translation”</strong>.",
   modeCardSystemUi: "System Audio — Traduce el audio de videos y apps",
   modeCardSystemTitle: "System Audio",
-  modeCardSystemText: "Capta el audio de otras apps — solo audio, nunca lo que ves en pantalla. En iOS 26.4, elige SubLive en el selector del sistema y toca Iniciar transmisión; en iOS 27+ el paso es directo. Los pasos exactos están en cada guía de video más abajo.",
+  modeCardSystemText: "Capta el audio de otras apps — solo audio, nunca lo que ves en pantalla. Elige SubLive en el selector del sistema y toca Iniciar transmisión. Los pasos exactos están en cada guía de video más abajo.",
   modeCardMicUi: "Microphone — Traduce las conversaciones a tu alrededor",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "Escucha a través del micrófono de tu iPhone en reuniones y conversaciones cara a cara. Sin diálogo de uso compartido del sistema ni selector de transmisión: solo permite el acceso al micrófono y empieza.",
@@ -113,7 +113,7 @@ export const dict = {
   // Guides section.
   guidesKicker: "Guías paso a paso",
   guidesTitle: "Guías para<br/>usarlo de verdad",
-  guidesSub: "Weverse, TikTok y YouTube usan el mismo flujo genérico de System Audio: SubLive no tiene integración propia con ninguna de estas apps. Las demás guías cubren el modo Microphone, el uso sin conexión, el estilo de los subtítulos, el historial, la solución de problemas y la diferencia entre iOS 26.4 y iOS 27.",
+  guidesSub: "Weverse, TikTok y YouTube usan el mismo flujo genérico de System Audio: SubLive no tiene integración propia con ninguna de estas apps. Las demás guías cubren el modo Microphone, el uso sin conexión, el estilo de los subtítulos, el historial y la solución de problemas.",
   filterAll: "Todas las guías",
   filterVideo: "Video y EN VIVO",
   filterEveryday: "Conversación y sin conexión",
