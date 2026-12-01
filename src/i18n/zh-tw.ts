@@ -16,7 +16,6 @@ export const dict = {
   navPricing: "價格",
   navGetApp: "下載 App",
   footerTagline: "SubLive - Live Video Subtitles • PiP 音訊與語音翻譯 • sublive.ldtiger.com",
-  footerLine2: "iOS 26.4+ • 11 種來源語言 → 21 種目標語言 • 3 天免費試用 • $2.99/month • $24.99/year",
   footerDownload: "在 App Store 下載",
 
   // App Store buttons (hero, pricing panel, guide CTA) share these two.
