@@ -17,27 +17,27 @@ updated: "2026-12-01"
 
 Sous iOS 26.4, le démarrage demande une étape de plus :
 
-* Touchez **“Start Translation”** dans SubLive
-* Dans le sélecteur système, choisissez **SubLive**
-* Touchez **Démarrer la diffusion** et attendez le compte à rebours
-* Touchez en dehors de la boîte de dialogue pour la fermer, changez d'app et lancez l'audio
+- Touchez **“Start Translation”** dans SubLive
+- Dans le sélecteur système, choisissez **SubLive**
+- Touchez **Démarrer la diffusion** et attendez le compte à rebours
+- Touchez en dehors de la boîte de dialogue pour la fermer, changez d'app et lancez l'audio
 
 ### Étape 1 : Sous iOS 27+ : confirmez simplement le partage
 
 Sous iOS 27, le démarrage est plus direct — pas de sélecteur à choisir :
 
-* Touchez **“Start Translation”** dans SubLive
-* Confirmez le partage dans la boîte de dialogue système
-* Basculez vers votre app et lancez la vidéo ou l'audio ; les sous-titres flottent en PiP
+- Touchez **“Start Translation”** dans SubLive
+- Confirmez le partage dans la boîte de dialogue système
+- Basculez vers votre app et lancez la vidéo ou l'audio ; les sous-titres flottent en PiP
 
 ### Étape 2 : Ce qui reste identique sur les deux versions
 
 Tout le reste est identique, quelle que soit la version :
 
-* **“Download Speech”** et **“Download Pack”** doivent afficher Ready avant que le bouton Démarrer soit activé
-* La capture est **audio uniquement** — l'image de l'écran n'est jamais enregistrée ni transmise
-* Le mode Microphone ne nécessite **aucune boîte de dialogue de partage système**, sur aucune des deux versions
-* Mêmes limites : une vidéo en pause ne donne aucun sous-titre, les contenus DRM peuvent bloquer le partage, la langue source doit correspondre, les paires doivent être disponibles
+- **“Download Speech”** et **“Download Pack”** doivent afficher Ready avant que le bouton Démarrer soit activé
+- La capture est **audio uniquement** — l'image de l'écran n'est jamais enregistrée ni transmise
+- Le mode Microphone ne nécessite **aucune boîte de dialogue de partage système**, sur aucune des deux versions
+- Mêmes limites : une vidéo en pause ne donne aucun sous-titre, les contenus DRM peuvent bloquer le partage, la langue source doit correspondre, les paires doivent être disponibles
 
 > **Vous ne savez pas quelle version vous avez ?** Si le lancement de System Audio affiche un sélecteur système, vous êtes sous iOS 26.4 — choisissez SubLive puis touchez « Démarrer la diffusion ». S'il passe directement à une confirmation, vous êtes sous iOS 27+.
 
