@@ -27,14 +27,14 @@ Faites-le en Wi-Fi avant la réunion — le premier téléchargement nécessite 
 
 Sélectionnez **"System Audio — Translate video and app audio"**. C'est le même mode que pour Weverse, TikTok et YouTube : il capte l'audio d'une autre app, l'audio uniquement, et n'enregistre ni ne transmet jamais votre écran.
 
-* Sous iOS 27+, choisissez SubLive dans le sélecteur système ScreenCaptureKit
-* Sous iOS 26.4, choisissez SubLive dans le sélecteur Broadcast de ReplayKit, puis touchez Démarrer la diffusion
+* Sous iOS 27+, confirmez simplement le partage dans la boîte de dialogue système
+* Sous iOS 26.4, choisissez SubLive dans le sélecteur système, puis touchez « Démarrer la diffusion »
 
 ### Étape 2 : Réglez les langues, puis rejoignez l'appel
 
 Réglez la langue source sur la langue parlée pendant la réunion et la langue cible sur la vôtre — par exemple English (US) → Chinese (Simplified). Ouvrez ensuite Zoom et rejoignez l'appel.
 
-* La langue source doit correspondre à ce qui est parlé — le moteur Apple ne la détecte pas automatiquement
+* La langue source doit correspondre à ce qui est parlé — SubLive ne détecte pas automatiquement la langue parlée
 * Si la réunion change de langue, changez la langue source en conséquence
 * Un intervenant en pause ou muet ne produit aucun sous-titre — les sous-titres ne suivent que l'audio en direct
 
