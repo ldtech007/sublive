@@ -158,6 +158,9 @@ export const dict = {
 
   // 가이드 페이지.
   guideBack: "← 전체 가이드",
+  wechatTipTitle: "Safari에서 열어 다운로드",
+  wechatTipText: "위챗에서는 App Store를 열 수 없습니다. 오른쪽 위의 ···를 탭한 뒤 “Safari에서 열기”를 선택하고 다운로드하세요.",
+  wechatTipClose: "확인",
   guideCtaTitle: "다음 라이브에서 바로 써 보세요",
   guideCtaText: "3일 무료 체험 시작 • Unlock SubLive Pro • iOS 26.4+",
   guideKeepReading: "계속 읽기",
