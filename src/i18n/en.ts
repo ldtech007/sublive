@@ -88,14 +88,6 @@ export const dict = {
   demoCaptionNote: "Recreated from SubLive's App Store preview screenshots: a developer keynote plays, bilingual subtitles appear in the floating PiP window, and the window drags to the top of the video — staying on screen over any app.",
 
   // Stats strip.
-  stat1Value: "11→21",
-  stat1Label: "source languages recognised → target languages",
-  stat2Value: "3 days",
-  stat2Label: "free trial of SubLive Pro",
-  stat3Value: "10 min + 5/day",
-  stat3Label: "free allowance — resets daily, never accumulates",
-  stat4Value: "iOS 26.4+",
-  stat4Label: "Needs iOS 26.4 or later",
 
   // How it works.
   howKicker: "How it works",
