@@ -17,20 +17,20 @@ updated: "2026-12-01"
 
 Después de una sesión, abre la vista de historial en SubLive para ver qué se tradujo, de lo más reciente a lo más antiguo.
 
-* El historial está limitado a los **500 elementos más recientes**: los más antiguos se van eliminando
-* Tanto las sesiones de System Audio como las de Microphone quedan guardadas aquí
+- El historial está limitado a los **500 elementos más recientes**: los más antiguos se van eliminando
+- Tanto las sesiones de System Audio como las de Microphone quedan guardadas aquí
 
 ### Paso 1: Copia lo que necesites
 
 Toca un elemento para copiar su texto: útil para guardar una frase, buscarla o pegarla en tus notas.
 
-* Copia el original, la traducción o ambos, según el elemento
+- Copia el original, la traducción o ambos, según el elemento
 
 ### Paso 2: Compártelo
 
 Usa la acción de compartir de un elemento para enviar una traducción a otra app o a otra persona: una cita de un en vivo, indicaciones de una conversación, una frase de una clase.
 
-* Compártelo antes de que pasen 500 elementos más nuevos si quieres conservarlo a largo plazo
+- Compártelo antes de que pasen 500 elementos más nuevos si quieres conservarlo a largo plazo
 
 > **Recuerda el límite:** 500 elementos suenan a mucho hasta que un en vivo largo los llena. Copia o comparte lo importante poco después de la sesión.
 
