@@ -80,14 +80,6 @@ export const dict = {
   demoPrevTgt: "世界の声を聞いて、互いに理解し合う。",
 
   // 統計ストリップ。
-  stat1Value: "11→21",
-  stat1Label: "認識できる音声言語 → 翻訳先言語",
-  stat2Value: "3日間",
-  stat2Label: "SubLive Proの無料トライアル",
-  stat3Value: "10分＋1日5分",
-  stat3Label: "無料枠 — 毎日リセット、繰り越しなし",
-  stat4Value: "iOS 26.4+",
-  stat4Label: "iOS 26.4以降が必要です",
   // 使い方。
   howKicker: "使い方",
   howTitle: "一度設定すれば、あとは再生するだけ。",
