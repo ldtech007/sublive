@@ -18,31 +18,31 @@ updated: "2026-12-01"
 
 在加入直播之前先设置好，别错过开场：
 
-* 点 **“Download Speech”** → 等待 **“Speech Ready”**
-* 点 **“Download Pack”**，语言对为主播的语言 → 你的语言 → 等待 **“Pack Ready”**
-* 两项都就绪之前，开始按钮一直是灰的
+- 点 **“Download Speech”** → 等待 **“Speech Ready”**
+- 点 <strong>“Download Pack”</strong>，语言对为主播的语言 → 你的语言 → 等待 **“Pack Ready”**
+- 两项都就绪之前，开始按钮一直是灰的
 
 ### Step 1: 选语言，开始
 
-选择 **“System Audio——翻译视频和 App 音频”**，把源语言设为主播说的语言，目标语言设为你的语言，然后点 **“Start Translation”**。
+选择 <strong>“System Audio——翻译视频和 App 音频”</strong>，把源语言设为主播说的语言，目标语言设为你的语言，然后点 **“Start Translation”**。
 
-* 源语言必须和实际说的语言一致——SubLive 不会自动识别
-* 语言对必须是支持的组合
+- 源语言必须和实际说的语言一致——SubLive 不会自动识别
+- 语言对必须是支持的组合
 
 ### Step 2: 在系统弹窗里确认
 
-在 iOS 弹窗里确认共享，点 **Start Broadcast**，等待倒计时。
+在 iOS 弹窗里确认共享，点 <strong>Start Broadcast</strong>，等待倒计时。
 
-* iOS 26.4：系统菜单里会出现一个选择列表——选 **SubLive**，再点「开始直播」
-* iOS 27+：在系统菜单里选 SubLive 就行，不用再多点一步
-* 只采集音频——你的画面从不保存或传输
+- iOS 26.4：系统菜单里会出现一个选择列表——选 <strong>SubLive</strong>，再点「开始直播」
+- iOS 27+：在系统菜单里选 SubLive 就行，不用再多点一步
+- 只采集音频——你的画面从不保存或传输
 
 ### Step 3: 关掉弹窗，播放音频
 
 点对话框外面把它关掉，切换到 TikTok，加入直播。字幕会悬浮在 **“PiP”** 窗口里，位于 **“Live Translation”** 下方。
 
-* 如果礼物和评论占满了底部，把 PiP 窗口放到顶部
-* 暂停或静音的直播不会出字幕
+- 如果礼物和评论占满了底部，把 PiP 窗口放到顶部
+- 暂停或静音的直播不会出字幕
 
 > **小提示：** 如果主播在直播中途换了语言，跟着在 SubLive 里换源语言——识别以你选的语言为准。
 
