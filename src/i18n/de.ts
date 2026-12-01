@@ -112,7 +112,7 @@ export const dict = {
   modeCardMicText: "Hört über das Mikrofon Ihres iPhones bei Meetings und Gesprächen von Angesicht zu Angesicht zu. Kein System-Freigabedialog, keine zusätzliche Auswahl — einfach Mikrofonzugriff erlauben und loslegen.",
 
   // System Audio note-box.
-  noteTitle: "Was System Audio kann — und was nicht, ganz offen",
+  noteTitle: "Was System Audio kann — und was nicht",
   noteBullet1: "Es erfasst <strong>nur den Ton anderer Apps</strong>. Nichts auf Ihrem Bildschirm wird gespeichert oder übertragen.",
   noteBullet2: "Ein <strong>pausiertes Video erzeugt keine Untertitel</strong> — es gibt keinen Ton zu übersetzen.",
   noteBullet3: "<strong>Geschützte (DRM-)Inhalte können die Tonfreigabe blockieren</strong>, sodass manche Apps und Videos keine Untertitel liefern.",
@@ -160,9 +160,6 @@ export const dict = {
   searchHint: "Suchen Sie im App Store nach „SubLive - Live Video Subtitles“ • sublive.ldtiger.com",
 
   // Offline note-box.
-  deviceTitle: "So läuft die Übersetzung — mit den ehrlichen Details",
-  deviceBullet1: "Apples Spracherkennung und Übersetzung laufen <strong>direkt auf Ihrem iPhone</strong> — aber erst, nachdem die Sprach- und Übersetzungsressourcen für die erste Nutzung heruntergeladen wurden, und <strong>dieser erste Download braucht Internet</strong>.",
-  deviceBullet2: "System Audio ist <strong>nur Ton</strong>: SubLive speichert oder überträgt niemals Ihren Bildschirm.",
 
   // Guide page.
   guideBack: "← Alle Anleitungen",
