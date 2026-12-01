@@ -16,7 +16,7 @@ updated: "2026-12-01"
 
 ### Étape 0 : Avant de démarrer : terminez les téléchargements
 
-“Start Translation” reste désactivé tant que les ressources sur l'appareil ne sont pas prêtes. Faites-le une fois, en Wi-Fi si possible :
+“Start Translation” reste désactivé tant que les ressources vocales et de traduction ne sont pas installées sur votre iPhone. Faites-le une fois, en Wi-Fi si possible :
 
 * Touchez **“Download Speech”** → attendez **“Speech Ready”**
 * Touchez **“Download Pack”** pour coréen → votre langue → attendez **“Pack Ready”**
@@ -26,14 +26,14 @@ updated: "2026-12-01"
 Dans SubLive, choisissez **“System Audio — Translate video and app audio”**, réglez la langue source sur le coréen et la langue cible sur la vôtre, puis touchez **“Start Translation”**.
 
 * La langue source doit correspondre à ce qui est réellement parlé — choisissez le coréen pour un live en coréen
-* La paire doit être prise en charge par Apple
+* La paire doit être disponible
 
 ### Étape 2 : Confirmez dans la boîte de dialogue système
 
 iOS affiche sa boîte de dialogue de partage système. Confirmez le partage, touchez **Démarrer la diffusion**, puis attendez la fin du compte à rebours.
 
-* Sous iOS 26.4, c'est le sélecteur Broadcast de ReplayKit — choisissez **SubLive** dans le sélecteur
-* Sous iOS 27+, le flux natif ScreenCaptureKit gère cette étape
+* Sous iOS 26.4, choisissez **SubLive** dans le sélecteur système, puis touchez **Démarrer la diffusion**
+* Sous iOS 27+, confirmez simplement le partage dans la boîte de dialogue système
 * SubLive ne reçoit que l'audio — l'image de votre écran n'est jamais enregistrée ni transmise
 
 ### Étape 3 : Fermez et lancez l'audio
@@ -49,15 +49,15 @@ Touchez en dehors de la boîte de dialogue pour la fermer, basculez vers Weverse
 
 ### Est-ce que ça fonctionne si le live Weverse n'a aucun sous-titre ?
 
-Oui. SubLive traduit l'audio lui-même grâce à la reconnaissance vocale et à la traduction sur l'appareil d'Apple : il ne dépend donc pas des sous-titres fournis par Weverse.
+Oui. SubLive traduit l'audio lui-même, directement sur votre iPhone : il ne dépend donc pas des sous-titres fournis par Weverse.
 
 ### Mon écran est-il enregistré ou envoyé ?
 
-Non. System Audio capte uniquement l'audio — l'image de l'écran n'est jamais enregistrée ni transmise. L'inférence de traduction s'exécute sur l'appareil après le premier téléchargement de ressources ; l'app inclut Firebase Analytics.
+Non. System Audio capte uniquement l'audio — l'image de l'écran n'est jamais enregistrée ni transmise. La reconnaissance vocale et la traduction se font directement sur votre iPhone, après le premier téléchargement des ressources, qui nécessite Internet.
 
 ### Quels iPhone faut-il ?
 
-iOS 26.4 ou version ultérieure. Sous iOS 26.4, System Audio utilise le flux Broadcast de ReplayKit ; le flux natif ScreenCaptureKit nécessite iOS 27 ou version ultérieure.
+iOS 26.4 ou version ultérieure. Sous iOS 26.4, choisissez SubLive dans le sélecteur système, puis touchez « Démarrer la diffusion » ; sous iOS 27 ou version ultérieure, confirmez simplement le partage dans la boîte de dialogue système.
 
 ### Combien ça coûte ?
 
