@@ -3,14 +3,14 @@ title: "Utiliser SubLive hors ligne après avoir téléchargé les packs de lang
 scenario: "Utilisation hors ligne"
 category: "everyday"
 pair: "Download Pack"
-dek: "La reconnaissance vocale et la traduction d'Apple s'exécutent sur votre iPhone — une fois leurs ressources téléchargées. Le premier téléchargement nécessite Internet ; traduire ensuite, non."
+dek: "La reconnaissance vocale et la traduction se font directement sur votre iPhone — une fois leurs ressources téléchargées. Le premier téléchargement nécessite Internet ; traduire ensuite, non."
 meta:
   - "⏱ 2 min de lecture"
   - "3 étapes"
   - "iOS 26.4+"
   - "Le premier téléchargement nécessite Internet"
 cardTitle: "Téléchargez les packs une fois. Traduisez hors ligne."
-cardDek: "Après le premier téléchargement, la reconnaissance vocale et la traduction d'Apple s'exécutent sur l'appareil — aucune connexion n'est nécessaire pendant la traduction."
+cardDek: "Après le premier téléchargement, la reconnaissance vocale et la traduction se font directement sur votre iPhone — aucune connexion n'est nécessaire pendant la traduction."
 updated: "2026-12-01"
 ---
 
@@ -33,7 +33,6 @@ Touchez **“Download Pack”** (Check Pack) pour chaque paire de langues que vo
 Activez le mode Avion ou perdez le signal — SubLive continue de traduire avec les packs déjà présents sur le téléphone, en mode System Audio comme en mode Microphone.
 
 * Les nouvelles langues ou paires ne peuvent pas être téléchargées tant que vous n'êtes pas de nouveau en ligne
-* Les modèles locaux Qwen optionnels sont à part : ils ne font pas partie du téléchargement de l'app et doivent être installés séparément (~680 Mo)
 
 > **Avant un vol ou un voyage :** ouvrez SubLive la veille au soir, lancez Download Speech et Download Pack pour vos paires, et vérifiez que les deux affichent Ready. C'est toute la préparation hors ligne.
 
@@ -41,11 +40,7 @@ Activez le mode Avion ou perdez le signal — SubLive continue de traduire avec 
 
 ### SubLive est-il entièrement hors ligne dès le premier lancement ?
 
-Non. Les ressources vocales et de traduction de la première utilisation doivent être téléchargées une fois, et cela nécessite Internet. Ensuite, la traduction s'exécute sur l'appareil, hors ligne.
-
-### Les modèles Qwen sont-ils inclus dans le téléchargement ?
-
-Non. Les modèles locaux Qwen ne font pas partie du téléchargement sur l'App Store — ils doivent être installés séparément et pèsent environ 680 Mo.
+Non. Les ressources vocales et de traduction de la première utilisation doivent être téléchargées une fois, et cela nécessite Internet. Ensuite, tout se passe sur votre iPhone, hors ligne.
 
 ### Combien ça coûte ?
 
