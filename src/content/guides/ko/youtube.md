@@ -30,7 +30,7 @@ updated: "2026-12-01"
 
 ### Step 2: 시스템 대화상자에서 확인하세요
 
-시스템 선택 화면이 나타나면 공유를 확인하세요. iOS 26.4에서는 화면에서 <strong>SubLive</strong>를 고르고 <strong>Start Broadcast</strong>를 누른 뒤 카운트다운을 기다리세요. iOS 27+에서는 화면에서 <strong>SubLive</strong>를 고르기만 하면 돼요.
+시스템 선택 화면이 나타나면 공유를 확인하세요. 시스템 선택 화면에서 <strong>SubLive</strong>를 고르고 <strong>Start Broadcast</strong>를 누른 뒤 카운트다운을 기다리세요.
 
 - 가져오는 것은 오디오뿐이에요. 화면은 절대 저장하거나 전송하지 않아요
 
