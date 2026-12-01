@@ -103,7 +103,7 @@ export const dict = {
   modeCardMicText: "회의나 대면 대화에서 iPhone 마이크로 소리를 들어요. 따로 선택하는 화면 없이, 마이크 접근만 허용하고 시작하면 돼요.",
 
   // System Audio 안내 박스.
-  noteTitle: "System Audio가 할 수 있는 일과 없는 일 — 솔직하게 정리했어요",
+  noteTitle: "System Audio가 할 수 있는 일과 없는 일",
   noteBullet1: "<strong>다른 앱의 오디오만</strong> 가져와요. 화면에 보이는 내용은 저장하거나 전송하지 않아요.",
   noteBullet2: "<strong>일시 정지된 영상에서는 자막이 나오지 않아요</strong> — 번역할 오디오가 없으니까요.",
   noteBullet3: "<strong>보호된(DRM) 콘텐츠는 오디오 공유를 막을 수 있어요</strong> — 그래서 일부 앱이나 영상에서는 자막이 나오지 않을 수 있어요.",
@@ -151,9 +151,6 @@ export const dict = {
   searchHint: "App Store에서 “SubLive - Live Video Subtitles” 검색 • sublive.ldtiger.com",
 
   // 휴대폰 안에서 처리되는 방식 안내 박스.
-  deviceTitle: "휴대폰 안에서 번역돼요",
-  deviceBullet1: "음성 인식과 번역은 <strong>휴대폰 안에서</strong> 이뤄져요. 다만 처음 사용하는 음성·번역 리소스를 다운로드한 뒤부터이고, <strong>그 첫 다운로드는 인터넷이 필요해요</strong>.",
-  deviceBullet2: "System Audio는 <strong>오디오만</strong> 가져와요. SubLive는 화면을 저장하거나 전송하지 않아요.",
 
   // 가이드 페이지.
   guideBack: "← 전체 가이드",
