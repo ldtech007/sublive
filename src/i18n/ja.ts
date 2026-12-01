@@ -105,7 +105,7 @@ export const dict = {
   modeCardMicText: "iPhoneのマイクで会議や対面の会話を聞き取ります。共有の確認画面は出ません。マイクへのアクセスを許可して開始するだけです。",
 
   // System Audio 注意ボックス。
-  noteTitle: "System Audioのできること・できないこと — ざっくり解説",
+  noteTitle: "System Audioのできること・できないこと",
   noteBullet1: "<strong>他のアプリの音声のみ</strong>を取得します。画面の内容が保存・送信されることはありません。",
   noteBullet2: "<strong>一時停止中の動画では字幕は出ません</strong> — 翻訳する音声がないからです。",
   noteBullet3: "<strong>保護された（DRM）コンテンツでは音声共有がブロックされる場合があります</strong>。そのため、一部のアプリや動画では字幕が出ません。",
@@ -152,9 +152,6 @@ export const dict = {
   searchHint: "App Storeで「SubLive - Live Video Subtitles」を検索 • sublive.ldtiger.com",
 
   // オフライン利用の注意ボックス。
-  deviceTitle: "オフラインで使える — 知っておきたいこと",
-  deviceBullet1: "音声認識と翻訳は<strong>スマホの中で</strong>行われます — ただし、初回使用時に音声と翻訳に必要なデータをダウンロードする必要があり、<strong>その初回ダウンロードにはインターネットが必要です</strong>。",
-  deviceBullet2: "System Audioは<strong>音声のみ</strong>です。SubLiveが画面の映像を保存・送信することはありません。",
 
   // ガイドページ。
   guideBack: "← すべてのガイド",
