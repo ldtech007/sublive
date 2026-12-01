@@ -82,14 +82,6 @@ export const dict = {
   demoPrevTgt: "听见世界，理解彼此。",
 
   // 数据条。
-  stat1Value: "11→21",
-  stat1Label: "可识别的源语言 → 可翻译成的目标语言",
-  stat2Value: "3 天",
-  stat2Label: "SubLive Pro 免费试用",
-  stat3Value: "10 分钟＋每日 5 分",
-  stat3Label: "免费额度——每天重置，不累计",
-  stat4Value: "iOS 26.4+",
-  stat4Label: "需要 iOS 26.4 或以上版本",
 
   // 使用方法。
   howKicker: "使用方法",
@@ -155,7 +147,6 @@ export const dict = {
   tryCheck1: "<strong>3 天免费试用</strong>：SubLive Pro 免费试用 3 天，之后 <span style='white-space:nowrap'><strong>$2.99/month</strong> 或 <strong>$24.99/year</strong></span>",
   tryCheck2: "免费额度：先给 <strong>10 分钟</strong>，之后<strong>每天 5 分钟</strong>",
   tryCheck3: "没用完的分钟<strong>不会留到第二天</strong>",
-  tryCheck4: "非 Pro 用户每次冷启动、以及 App 回到前台时，付费墙会<strong>再次弹出</strong>",
   tryCheck5: "随时可以在 iPhone 的订阅设置里取消",
   searchHint: "在 App Store 搜索 “SubLive - Live Video Subtitles” • sublive.ldtiger.com",
 

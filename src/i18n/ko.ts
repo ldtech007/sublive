@@ -77,14 +77,6 @@ export const dict = {
   demoPrevTgt: "세상을 듣고, 서로를 이해해요.",
 
   // 통계 스트립.
-  stat1Value: "11→21",
-  stat1Label: "인식하는 원본 언어 → 번역할 수 있는 언어",
-  stat2Value: "3일",
-  stat2Label: "SubLive Pro 무료 체험",
-  stat3Value: "10분＋하루 5분",
-  stat3Label: "무료 이용 시간 — 매일 초기화되며 누적되지 않아요",
-  stat4Value: "iOS 26.4+",
-  stat4Label: "iOS 26.4 이상 필요",
 
   // 사용 방법.
   howKicker: "사용 방법",
@@ -150,7 +142,6 @@ export const dict = {
   tryCheck1: "<strong>3일 무료 체험</strong> — 이후 <span style='white-space:nowrap'><strong>$2.99/month</strong> 또는 <strong>$24.99/year</strong></span>",
   tryCheck2: "무료 이용 시간: 처음 <strong>총 10분</strong>, 이후 <strong>하루 5분</strong>",
   tryCheck3: "쓰지 않은 시간은 <strong>다음 날로 이월되지 않아요</strong>",
-  tryCheck4: "Pro가 아닌 사용자는 앱을 <strong>처음 실행할 때와 포그라운드로 돌아올 때마다 페이월이 다시 나타나요</strong>",
   tryCheck5: "iPhone 구독 설정에서 언제든 취소할 수 있어요",
   searchHint: "App Store에서 “SubLive - Live Video Subtitles” 검색 • sublive.ldtiger.com",
 

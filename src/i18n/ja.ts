@@ -80,14 +80,6 @@ export const dict = {
   demoPrevTgt: "世界の声を聞いて、互いに理解し合う。",
 
   // 統計ストリップ。
-  stat1Value: "11→21",
-  stat1Label: "認識できる音声言語 → 翻訳先言語",
-  stat2Value: "3日間",
-  stat2Label: "SubLive Proの無料トライアル",
-  stat3Value: "10分＋1日5分",
-  stat3Label: "無料枠 — 毎日リセット、繰り越しなし",
-  stat4Value: "iOS 26.4+",
-  stat4Label: "iOS 26.4以降が必要です",
   // 使い方。
   howKicker: "使い方",
   howTitle: "一度設定すれば、あとは再生するだけ。",
@@ -151,7 +143,6 @@ export const dict = {
   tryCheck1: "SubLive Proの<strong>3日間無料トライアル</strong> — その後は<span style='white-space:nowrap'><strong>$2.99/month</strong>または<strong>$24.99/year</strong></span>",
   tryCheck2: "無料枠：最初は<strong>合計10分</strong>、その後は<strong>1日5分</strong>",
   tryCheck3: "使わなかった分は<strong>翌日に持ち越せません</strong>",
-  tryCheck4: "Pro以外のユーザーは、アプリを<strong>コールドスタートしたときやフォアグラウンドに戻ったときにペイウォールが再表示されます</strong>",
   tryCheck5: "iPhoneのサブスクリプション設定からいつでもキャンセルできます",
   searchHint: "App Storeで「SubLive - Live Video Subtitles」を検索 • sublive.ldtiger.com",
 

@@ -84,14 +84,6 @@ export const dict = {
   demoPrevTgt: "Ouvir o mundo, entender uns aos outros.",
 
   // Stats strip.
-  stat1Value: "11→21",
-  stat1Label: "idiomas de origem reconhecidos → idiomas de destino",
-  stat2Value: "3 dias",
-  stat2Label: "de teste grátis do SubLive Pro",
-  stat3Value: "10 min + 5/dia",
-  stat3Label: "cota grátis — zera todo dia, nunca acumula",
-  stat4Value: "iOS 26.4+",
-  stat4Label: "Requer iOS 26.4 ou posterior",
 
   // How it works.
   howKicker: "Como funciona",
@@ -157,7 +149,6 @@ export const dict = {
   tryCheck1: "<strong>Teste grátis de 3 dias</strong> do SubLive Pro — depois <span style='white-space:nowrap'><strong>$2.99/month</strong> ou <strong>$24.99/year</strong></span>",
   tryCheck2: "Cota grátis: <strong>10 minutos no total</strong> para começar, depois <strong>5 minutos por dia</strong>",
   tryCheck3: "Os minutos não usados <strong>não passam</strong> para o dia seguinte",
-  tryCheck4: "Para quem não é Pro, o paywall <strong>reaparece ao abrir o app e quando ele volta para o primeiro plano</strong>",
   tryCheck5: "Cancele quando quiser nas configurações de assinatura do iPhone",
   searchHint: "Busque “SubLive - Live Video Subtitles” na App Store • sublive.ldtiger.com",
 

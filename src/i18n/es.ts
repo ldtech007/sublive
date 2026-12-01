@@ -78,14 +78,6 @@ export const dict = {
   demoPrevTgt: "Escuchar el mundo, entendernos unos a otros.",
 
   // Stats strip.
-  stat1Value: "11→21",
-  stat1Label: "idiomas de origen reconocidos → idiomas de destino",
-  stat2Value: "3 días",
-  stat2Label: "de prueba gratis de SubLive Pro",
-  stat3Value: "10 min + 5/día",
-  stat3Label: "de uso gratis: se reinicia a diario, nunca se acumula",
-  stat4Value: "iOS 26.4+",
-  stat4Label: "Requiere iOS 26.4 o posterior",
 
   // How it works.
   howKicker: "Cómo funciona",
@@ -151,7 +143,6 @@ export const dict = {
   tryCheck1: "<strong>prueba gratis de 3 días</strong> de SubLive Pro, luego <span style='white-space:nowrap'><strong>$2.99/month</strong> o <strong>$24.99/year</strong></span>",
   tryCheck2: "Uso gratis: <strong>10 minutos en total</strong> para empezar, luego <strong>5 minutos por día</strong>",
   tryCheck3: "Los minutos no usados <strong>no se pasan</strong> al día siguiente",
-  tryCheck4: "Para quienes no tienen Pro, la pantalla de pago <strong>vuelve a aparecer al abrir la app en frío y cuando la app regresa a primer plano</strong>",
   tryCheck5: "Cancela cuando quieras en los ajustes de suscripción de tu iPhone",
   searchHint: "Busca “SubLive - Live Video Subtitles” en App Store • sublive.ldtiger.com",
 

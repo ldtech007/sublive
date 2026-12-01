@@ -47,7 +47,6 @@ Si los recursos de voz o traducción no están descargados, Start está desactiv
 El uso gratis es de 10 minutos en total, luego 5 minutos por día. Cuando se acaban los 5 minutos del día, los subtítulos se detienen hasta que la cuota se reinicie al día siguiente: los minutos sin usar nunca se acumulan, así que tampoco se pueden guardar.
 
 - SubLive Pro elimina el límite de minutos: toca **“Unlock SubLive Pro”** o **“Empezar prueba gratis de 3 días”**
-- Para quienes no tienen Pro, la pantalla de pago vuelve a aparecer al abrir la app en frío y cuando la app regresa a primer plano
 
 > **¿Todavía nada?** Reinicia la sesión: detén la traducción, confirma Speech Ready y Pack Ready, vuelve a elegir el par de idiomas, toca “Start Translation” y repite el paso del diálogo del sistema: elige SubLive en el selector y toca Iniciar transmisión (Start Broadcast).
 
