@@ -32,8 +32,7 @@ updated: "2026-12-01"
 
 在 iOS 對話框中確認分享，點按 <strong>Start Broadcast</strong>，等待倒數結束。
 
-- iOS 26.4：在系統選單中選擇 <strong>SubLive</strong>，再點「開始直播」
-- iOS 27+：在系統選單中選擇 **SubLive** 就好
+- 在系統選單裡選 <strong>SubLive</strong>，再點「開始直播」
 - 只擷取音訊——絕不會擷取你的畫面
 
 ### Step 3: 關閉對話框並播放音訊
