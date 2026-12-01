@@ -31,8 +31,8 @@ Les contenus protégés (DRM) peuvent bloquer le partage audio au niveau d'iOS. 
 La reconnaissance suit la langue source que vous avez sélectionnée. Des paroles en coréen avec la source réglée sur le japonais ne produiront rien d'utile.
 
 * Réglez la langue source sur la langue réellement parlée
-* Le moteur Apple ne détecte pas automatiquement la langue source — c'est vous qui la choisissez
-* Vérifiez que la paire est bien prise en charge par Apple
+* SubLive ne détecte pas automatiquement la langue source — c'est vous qui la choisissez
+* Vérifiez que la paire est bien disponible
 
 ### Étape 3 : Le pack est-il prêt ?
 
@@ -46,10 +46,10 @@ Si les ressources vocales ou de traduction ne sont pas téléchargées, le bouto
 
 L'utilisation gratuite est de 10 minutes au total, puis 5 minutes par jour. Quand les 5 minutes du jour sont écoulées, les sous-titres s'arrêtent jusqu'à la réinitialisation du quota le lendemain — les minutes non utilisées ne s'accumulent jamais, on ne peut donc pas les mettre de côté non plus.
 
-* SubLive Pro supprime la limite de minutes : touchez **“Unlock SubLive Pro”** ou **“Start 3-Day Free Trial”**
+* SubLive Pro supprime la limite de minutes : touchez **« Commencer l'essai gratuit de 3 jours »** ou **“Unlock SubLive Pro”**
 * Pour les utilisateurs non Pro, l'écran de paiement réapparaît au lancement à froid et quand l'app revient au premier plan
 
-> **Toujours rien ?** Redémarrez la session : arrêtez la traduction, vérifiez Speech Ready et Pack Ready, sélectionnez de nouveau la paire de langues, touchez “Start Translation”, puis refaites l'étape de la boîte de dialogue système — Démarrer la diffusion dans le sélecteur iOS 26.4 (choisissez SubLive), ou le flux natif sous iOS 27+.
+> **Toujours rien ?** Redémarrez la session : arrêtez la traduction, vérifiez Speech Ready et Pack Ready, sélectionnez de nouveau la paire de langues, touchez “Start Translation”, puis refaites l'étape de la boîte de dialogue système — sous iOS 26.4, choisissez SubLive dans le sélecteur système puis touchez « Démarrer la diffusion » ; sous iOS 27+, confirmez simplement le partage.
 
 ## FAQ
 
@@ -63,4 +63,4 @@ Les ressources de votre paire ne sont pas encore prêtes. Lancez “Download Spe
 
 ### Les sous-titres apparaissent, mais dans la mauvaise langue ou sous forme de charabia.
 
-La langue source sélectionnée ne correspond pas à ce qui est parlé. Changez-la pour la langue réellement parlée et vérifiez que la paire est prise en charge par Apple.
+La langue source sélectionnée ne correspond pas à ce qui est parlé. Changez-la pour la langue réellement parlée et vérifiez que la paire est disponible.
