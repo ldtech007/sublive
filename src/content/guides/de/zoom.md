@@ -27,14 +27,14 @@ Machen Sie das vor dem Meeting über WLAN — der erste Download braucht Interne
 
 Wählen Sie **"System Audio — Translate video and app audio"**. Das ist derselbe Modus wie bei Weverse, TikTok und YouTube: Er erfasst den Ton einer anderen App, nur Ton, und speichert oder überträgt niemals Ihren Bildschirm.
 
-* Unter iOS 27+ wählen Sie SubLive im System-ScreenCaptureKit-Picker
-* Unter iOS 26.4 wählen Sie SubLive im ReplayKit-Broadcast-Picker und tippen dann auf Start Broadcast
+* Unter iOS 26.4 wählen Sie SubLive in der Systemauswahl und tippen auf **„Übertragung starten“**
+* Ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog
 
 ### Schritt 2: Sprachen einstellen, dann dem Anruf beitreten
 
 Stellen Sie die Ausgangssprache auf die Sprache ein, die im Meeting gesprochen wird, und die Zielsprache auf Ihre Sprache — zum Beispiel Englisch (US) → Chinesisch (Vereinfacht). Öffnen Sie dann Zoom und treten Sie dem Anruf bei.
 
-* Die Quelle muss mit dem Gesprochenen übereinstimmen — die Apple-Engine erkennt sie nicht automatisch
+* Die Quelle muss mit dem Gesprochenen übereinstimmen — SubLive erkennt die Sprache nicht automatisch, Sie wählen sie
 * Wenn das Meeting die Sprache wechselt, wechseln Sie die Ausgangssprache entsprechend
 * Ein pausierter oder stummgeschalteter Sprecher erzeugt keine Untertitel — Untertitel folgen nur dem Live-Ton
 
