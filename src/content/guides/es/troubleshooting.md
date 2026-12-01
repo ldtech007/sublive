@@ -31,7 +31,7 @@ El contenido protegido (DRM) puede bloquear el uso compartido de audio a nivel d
 El reconocimiento sigue el idioma de origen que seleccionaste. Habla en coreano con el origen en japonés no producirá nada útil.
 
 * Configura el origen en el idioma que realmente se está hablando
-* El motor de Apple no detecta automáticamente el idioma de origen: lo eliges tú
+* SubLive no detecta automáticamente el idioma de origen: lo eliges tú
 * Verifica que el par sea compatible con Apple
 
 ### Paso 3: ¿El paquete está listo?
@@ -46,10 +46,10 @@ Si los recursos de voz o traducción no están descargados, Start está desactiv
 
 El uso gratis es de 10 minutos en total, luego 5 minutos por día. Cuando se acaban los 5 minutos del día, los subtítulos se detienen hasta que la cuota se reinicie al día siguiente: los minutos sin usar nunca se acumulan, así que tampoco se pueden guardar.
 
-* SubLive Pro elimina el límite de minutos: toca **“Unlock SubLive Pro”** o **“Start 3-Day Free Trial”**
+* SubLive Pro elimina el límite de minutos: toca **“Unlock SubLive Pro”** o **“Empezar prueba gratis de 3 días”**
 * Para quienes no tienen Pro, la pantalla de pago vuelve a aparecer al abrir la app en frío y cuando la app regresa a primer plano
 
-> **¿Todavía nada?** Reinicia la sesión: detén la traducción, confirma Speech Ready y Pack Ready, vuelve a elegir el par de idiomas, toca “Start Translation” y repite el paso del diálogo del sistema: Start Broadcast en el selector de iOS 26.4 (elige SubLive) o el flujo nativo en iOS 27+.
+> **¿Todavía nada?** Reinicia la sesión: detén la traducción, confirma Speech Ready y Pack Ready, vuelve a elegir el par de idiomas, toca “Start Translation” y repite el paso del diálogo del sistema: en iOS 26.4 elige SubLive en el selector y toca Iniciar transmisión (Start Broadcast); en iOS 27 o posterior, solo confirma el uso compartido.
 
 ## Preguntas frecuentes
 
