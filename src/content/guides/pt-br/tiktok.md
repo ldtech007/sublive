@@ -18,31 +18,31 @@ updated: "2026-12-01"
 
 Prepare tudo antes de entrar na LIVE para não perder o começo:
 
-* Toque em **“Download Speech”** → aguarde **“Speech Ready”**
-* Toque em **“Download Pack”** para o idioma do criador → o seu idioma → aguarde **“Pack Ready”**
-* O Start fica desativado até os dois estarem prontos
+- Toque em **“Download Speech”** → aguarde **“Speech Ready”**
+- Toque em **“Download Pack”** para o idioma do criador → o seu idioma → aguarde **“Pack Ready”**
+- O Start fica desativado até os dois estarem prontos
 
 ### Passo 1: Escolha os idiomas e dê Start
 
 Escolha **“System Audio — Translate video and app audio”**, ajuste o idioma de origem para o que o criador fala e o de destino para o seu idioma, depois toque em **“Start Translation”**.
 
-* O idioma de origem precisa ser o da fala — o SubLive não detecta isso automaticamente
-* O par precisa estar entre os suportados
+- O idioma de origem precisa ser o da fala — o SubLive não detecta isso automaticamente
+- O par precisa estar entre os suportados
 
 ### Passo 2: Confirme no diálogo do sistema
 
 Confirme o compartilhamento no diálogo do iOS e toque em **Iniciar transmissão**, depois aguarde a contagem regressiva.
 
-* No iOS 26.4, escolha **SubLive** no seletor do sistema
-* No iOS 27+, é só confirmar no diálogo do sistema
-* Só o áudio — sua tela nunca é salva nem transmitida
+- No iOS 26.4, escolha **SubLive** no seletor do sistema
+- No iOS 27+, é só confirmar no diálogo do sistema
+- Só o áudio — sua tela nunca é salva nem transmitida
 
 ### Passo 3: Feche e reproduza o áudio
 
 Toque fora do diálogo para fechá-lo, troque para o TikTok e entre na LIVE. As legendas flutuam na janela **“PiP”**, em **“Live Translation”**.
 
-* Coloque a janela PiP na parte de cima se os presentes e comentários tomarem a parte de baixo
-* Uma LIVE pausada ou silenciada não gera legendas
+- Coloque a janela PiP na parte de cima se os presentes e comentários tomarem a parte de baixo
+- Uma LIVE pausada ou silenciada não gera legendas
 
 > **Dica:** se o criador trocar de idioma no meio da LIVE, mude o idioma de origem no SubLive para acompanhar — o reconhecimento segue o idioma que você selecionou.
 
