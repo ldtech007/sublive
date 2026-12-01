@@ -31,7 +31,7 @@ Protected (DRM) content may block audio sharing at the iOS level. If one app or 
 Recognition follows the source language you selected. Korean speech with the source set to Japanese will produce nothing useful.
 
 * Set the source to the language actually being spoken
-* The Apple engine doesn't auto-detect the source language — you choose it
+* SubLive doesn't auto-detect the source language — you choose it
 * Check the pair is one Apple supports
 
 ### Step 3: Is the pack ready?
@@ -49,7 +49,7 @@ Free use is 10 minutes total, then 5 minutes per day. When the day's 5 minutes a
 * SubLive Pro removes the minute limit: tap **“Unlock SubLive Pro”** or **“Start 3-Day Free Trial”**
 * For non-Pro users the paywall reappears on cold start and when the app returns to the foreground
 
-> **Still nothing?** Restart the session: stop translation, confirm Speech Ready and Pack Ready, re-select the language pair, tap “Start Translation”, and redo the system dialog step — Start Broadcast on iOS 26.4's picker (choose SubLive), or the native flow on iOS 27+.
+> **Still nothing?** Restart the session: stop translation, confirm Speech Ready and Pack Ready, re-select the language pair, tap “Start Translation”, and redo the system dialog step — on iOS 26.4, pick SubLive in the system picker and tap Start Broadcast; on iOS 27+, pick SubLive in the system picker.
 
 ## FAQ
 
