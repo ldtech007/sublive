@@ -18,31 +18,31 @@ updated: "2026-12-01"
 
 只有在該語言組合的資源下載到手機上之後，「Start Translation」才會啟用：
 
-* 點按 **「Download Speech」** → 等待顯示 **「Speech Ready」**
-* 點按 **「Download Pack」** → 等待顯示 **「Pack Ready」**
+- 點按 **「Download Speech」** → 等待顯示 **「Speech Ready」**
+- 點按 **「Download Pack」** → 等待顯示 **「Pack Ready」**
 
 ### Step 1: 選擇語言並開始
 
-選擇 **「System Audio — Translate video and app audio」**，來源語言設為影片說的語言、目標語言設為你的語言，再點按 **「Start Translation」**。
+選擇 <strong>「System Audio — Translate video and app audio」</strong>，來源語言設為影片說的語言、目標語言設為你的語言，再點按 **「Start Translation」**。
 
-* 例如：韓文料理影片 → 韓文 → 英文
-* 來源語言必須與音訊相符，語言組合必須是 Apple 支援的組合
+- 例如：韓文料理影片 → 韓文 → 英文
+- 來源語言必須與音訊相符，語言組合必須是 Apple 支援的組合
 
 ### Step 2: 在系統對話框中確認
 
-在 iOS 對話框中確認分享，點按 **Start Broadcast**，等待倒數結束。
+在 iOS 對話框中確認分享，點按 <strong>Start Broadcast</strong>，等待倒數結束。
 
-* iOS 26.4：在系統選單中選擇 **SubLive**，再點「開始直播」
-* iOS 27+：在系統選單中選擇 **SubLive** 就好
-* 只擷取音訊——絕不會擷取你的畫面
+- iOS 26.4：在系統選單中選擇 <strong>SubLive</strong>，再點「開始直播」
+- iOS 27+：在系統選單中選擇 **SubLive** 就好
+- 只擷取音訊——絕不會擷取你的畫面
 
 ### Step 3: 關閉對話框並播放音訊
 
 點按對話框外側將其關閉，切換到 YouTube 播放影片。字幕會浮現在 **「PiP」** 視窗。
 
-* 影片暫停，字幕也會跟著停——沒有音訊就沒有字幕
-* 倒帶後，SubLive 會在該段落再次播放時重新翻譯
-* 受保護（DRM）的影片可能會完全阻擋音訊分享
+- 影片暫停，字幕也會跟著停——沒有音訊就沒有字幕
+- 倒帶後，SubLive 會在該段落再次播放時重新翻譯
+- 受保護（DRM）的影片可能會完全阻擋音訊分享
 
 > **為什麼自動翻譯不行、這個可以：** YouTube 翻譯的是字幕檔；SubLive 翻譯的是聲音本身，所以沒有 CC 字幕軌也沒關係。
 
