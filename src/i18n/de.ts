@@ -167,6 +167,9 @@ export const dict = {
 
   // Guide page.
   guideBack: "← Alle Anleitungen",
+  wechatTipTitle: "Zum Laden in Safari öffnen",
+  wechatTipText: "WeChat kann den App Store nicht öffnen. Tippe oben rechts auf ···, wähle „In Safari öffnen“ und tippe dann auf Laden.",
+  wechatTipClose: "Verstanden",
   guideCtaTitle: "Probieren Sie es beim nächsten Live aus",
   guideCtaText: "3-tägige kostenlose Testphase starten • Unlock SubLive Pro • iOS 26.4+",
   guideKeepReading: "Weiterlesen",
