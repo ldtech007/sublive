@@ -3,14 +3,14 @@ title: "Use SubLive offline after downloading language packs"
 scenario: "Offline use"
 category: "everyday"
 pair: "Download Pack"
-dek: "Apple's speech recognition and translation run on your iPhone — once their resources are downloaded. The first download needs internet; translating afterwards doesn't."
+dek: "Speech recognition and translation run on your iPhone — once their resources are downloaded. The first download needs internet; translating afterwards doesn't."
 meta:
   - "⏱ 2 min read"
   - "3 steps"
   - "iOS 26.4+"
   - "First download needs internet"
 cardTitle: "Download the packs once. Translate offline."
-cardDek: "After the first download, Apple's speech and translation run on-device — no connection needed while you translate."
+cardDek: "After the first download, speech and translation run on your iPhone — no connection needed while you translate."
 updated: "2026-12-01"
 ---
 
@@ -33,7 +33,6 @@ Tap **“Download Pack”** (Check Pack) for each language pair you'll use and w
 Turn on Airplane Mode or lose signal — SubLive keeps translating with the packs already on the phone, in both System Audio and Microphone modes.
 
 * New languages or pairs can't be downloaded until you're back online
-* Optional Qwen local models are separate: they're not in the app download and must be sideloaded (~680 MB)
 
 > **Before a flight or trip:** Open SubLive the night before, run Download Speech and Download Pack for your pairs, and confirm both say Ready. That's the whole offline setup.
 
@@ -42,10 +41,6 @@ Turn on Airplane Mode or lose signal — SubLive keeps translating with the pack
 ### Is SubLive fully offline from the first launch?
 
 No. The first-use speech and translation resources must be downloaded once, and that needs internet. After that, translation runs on-device offline.
-
-### Are the Qwen models included in the download?
-
-No. Qwen local models are not part of the App Store download — they must be sideloaded separately and take roughly 680 MB.
 
 ### How much does it cost?
 
