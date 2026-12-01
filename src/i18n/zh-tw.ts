@@ -132,7 +132,7 @@ export const dict = {
   fact2Label: "可以翻譯成的目標語言",
   fact3Value: "20",
   fact3Label: "App 本身介面的語言",
-  recogLine: "可辨識的來源語言：中文（zh_CN）、美式英文（en_US）、英式英文（en_GB）、日文（ja_JP）、韓文（ko_KR）、法文（fr_FR）、德文（de_DE）、西班牙文（es_ES）、義大利文（it_IT）、巴西葡萄牙文（pt_BR）、印地文（hi_IN）。",
+  recogLine: "可辨識的來源語言：中文、美式英文、英式英文、日文、韓文、法文、德文、西班牙文、義大利文、巴西葡萄牙文、印地文。",
   langCheck1: "你選的來源語言必須與說話內容相符",
   langCheck2: "語言組合必須是 Apple 支援的組合",
   langCheck3: "開始前，先下載該語言組合的語音資源與語言包",
