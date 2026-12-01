@@ -11,7 +11,7 @@
 
 export const dict = {
   // 페이지 기본값 (페이지가 제목을 넘기지 않을 때 Layout이 이 값을 사용해요).
-  defaultTitle: "SubLive - Live Video Subtitles",
+  defaultTitle: "SubLive - 실시간 비디오 자막",
   defaultDescription: "어떤 영상이나 음성도 실시간으로 자막과 번역을 제공합니다. 떠다니는 PiP(Picture-in-Picture) 창이 다른 앱으로 전환해도 계속 번역해 드려요!",
 
   // 헤더 내비게이션 + 푸터.
