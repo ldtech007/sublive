@@ -17,23 +17,23 @@ updated: "2026-12-01"
 
 Elige el modo de visualización de subtítulos en los ajustes de SubLive:
 
-* **Bilingüe**: la línea original y la traducción juntas; lo mejor para aprender idiomas
-* **Solo traducción**: solo tu idioma; la vista más limpia
-* **Solo original**: solo el texto original reconocido
+- **Bilingüe**: la línea original y la traducción juntas; lo mejor para aprender idiomas
+- **Solo traducción**: solo tu idioma; la vista más limpia
+- **Solo original**: solo el texto original reconocido
 
 ### Paso 1: Ajusta el tamaño del texto
 
 Aumenta el tamaño de los subtítulos para ventanas PiP pequeñas o para ver de lejos; redúcelo cuando la ventana comparte la pantalla con un video muy cargado.
 
-* Los cambios se aplican a la ventana flotante **“PiP”**
-* También puedes arrastrar la ventana PiP para moverla
+- Los cambios se aplican a la ventana flotante **“PiP”**
+- También puedes arrastrar la ventana PiP para moverla
 
 ### Paso 2: Ajusta los colores
 
 Elige colores de texto y de fondo que contrasten con lo que ves: texto claro sobre fondo oscuro para escenas brillantes, o al revés para escenas oscuras.
 
-* El contraste alto importa más que combinar con el video
-* Tus elecciones de estilo se mantienen entre sesiones
+- El contraste alto importa más que combinar con el video
+- Tus elecciones de estilo se mantienen entre sesiones
 
 > **¿Estás aprendiendo un idioma?** El modo bilingüe con un tamaño más grande convierte cada en vivo en un ejercicio de lectura: el original arriba, la traducción abajo.
 
