@@ -18,31 +18,31 @@ updated: "2026-12-01"
 
 在加入直播之前先設定好，以免錯過開場：
 
-* 點按 **「Download Speech」** → 等待顯示 **「Speech Ready」**
-* 點按 **「Download Pack」**，選擇創作者的語言 → 你的語言 → 等待顯示 **「Pack Ready」**
-* 兩者都就緒之前，開始按鈕會維持停用
+- 點按 **「Download Speech」** → 等待顯示 **「Speech Ready」**
+- 點按 <strong>「Download Pack」</strong>，選擇創作者的語言 → 你的語言 → 等待顯示 **「Pack Ready」**
+- 兩者都就緒之前，開始按鈕會維持停用
 
 ### Step 1: 選擇語言並開始
 
-選擇 **「System Audio — Translate video and app audio」**，來源語言設為創作者說的語言、目標語言設為你的語言，再點按 **「Start Translation」**。
+選擇 <strong>「System Audio — Translate video and app audio」</strong>，來源語言設為創作者說的語言、目標語言設為你的語言，再點按 **「Start Translation」**。
 
-* 來源語言必須與說話內容相符——SubLive 不會自動偵測
-* 語言組合必須是 Apple 支援的組合
+- 來源語言必須與說話內容相符——SubLive 不會自動偵測
+- 語言組合必須是 Apple 支援的組合
 
 ### Step 2: 在系統對話框中確認
 
-在 iOS 對話框中確認分享，再點按 **Start Broadcast**，等待倒數結束。
+在 iOS 對話框中確認分享，再點按 <strong>Start Broadcast</strong>，等待倒數結束。
 
-* iOS 26.4：在系統選單中選擇 **SubLive**，再點「開始直播」
-* iOS 27+：在系統選單中選擇 **SubLive** 就好
-* 僅限音訊——你的畫面絕不會被儲存或傳送
+- iOS 26.4：在系統選單中選擇 <strong>SubLive</strong>，再點「開始直播」
+- iOS 27+：在系統選單中選擇 **SubLive** 就好
+- 僅限音訊——你的畫面絕不會被儲存或傳送
 
 ### Step 3: 關閉對話框並播放音訊
 
 點按對話框外側將其關閉，切換到 TikTok 加入直播。字幕會浮現在 **「PiP」** 視窗的 **「Live Translation」** 下方。
 
-* 如果禮物與留言塞滿畫面下方，把 PiP 視窗移到上方
-* 暫停或靜音的直播不會產生字幕
+- 如果禮物與留言塞滿畫面下方，把 PiP 視窗移到上方
+- 暫停或靜音的直播不會產生字幕
 
 > **小提示：** 如果創作者在直播中途換語言，請在 SubLive 切換來源語言來配合——辨識會跟著你選的語言走。
 
