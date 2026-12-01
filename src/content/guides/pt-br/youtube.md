@@ -32,8 +32,7 @@ Escolha **“System Audio — Translate video and app audio”**, ajuste a orige
 
 Confirme o compartilhamento no diálogo do iOS, toque em **Iniciar transmissão** e aguarde a contagem regressiva.
 
-- iOS 26.4: escolha **SubLive** no seletor do sistema
-- iOS 27+: é só confirmar no diálogo do sistema
+- Escolha **SubLive** no seletor do sistema e toque em **«Iniciar transmissão»**
 - Só o áudio é capturado — nunca a imagem da sua tela
 
 ### Passo 3: Feche e reproduza o áudio
