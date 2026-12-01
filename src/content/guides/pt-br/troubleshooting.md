@@ -31,8 +31,8 @@ Conteúdo protegido (DRM) pode bloquear o compartilhamento de áudio no nível d
 O reconhecimento segue o idioma de origem que você selecionou. Fala em coreano com a origem ajustada para japonês não vai produzir nada útil.
 
 * Ajuste a origem para o idioma que está sendo falado de fato
-* O mecanismo da Apple não detecta o idioma de origem automaticamente — é você quem escolhe
-* Confira se o par é um dos suportados pela Apple
+* O SubLive não detecta o idioma de origem automaticamente — é você quem escolhe
+* Confira se o par está entre os suportados
 
 ### Passo 3: O pacote está pronto?
 
@@ -46,10 +46,10 @@ Se os recursos de fala ou tradução não foram baixados, o Start fica desativad
 
 O uso grátis é de 10 minutos no total, depois 5 minutos por dia. Quando os 5 minutos do dia acabam, as legendas param até a cota zerar no dia seguinte — os minutos não usados nunca acumulam, então também não dá para guardá-los.
 
-* O SubLive Pro tira o limite de minutos: toque em **“Unlock SubLive Pro”** ou **“Start 3-Day Free Trial”**
+* O SubLive Pro tira o limite de minutos: toque em **“Unlock SubLive Pro”** ou **“Começar o teste grátis de 3 dias”**
 * Para quem não é Pro, o paywall reaparece ao abrir o app e quando ele volta para o primeiro plano
 
-> **Ainda nada?** Reinicie a sessão: pare a tradução, confirme Speech Ready e Pack Ready, selecione o par de idiomas de novo, toque em “Start Translation” e refaça a etapa do diálogo do sistema — Start Broadcast no seletor do iOS 26.4 (escolha SubLive) ou o fluxo nativo no iOS 27+.
+> **Ainda nada?** Reinicie a sessão: pare a tradução, confirme Speech Ready e Pack Ready, selecione o par de idiomas de novo, toque em “Start Translation” e refaça a etapa do diálogo do sistema — no iOS 26.4, escolha SubLive no seletor e toque em Iniciar transmissão; no iOS 27+, é só confirmar no diálogo.
 
 ## FAQ
 
@@ -63,4 +63,4 @@ Os recursos do seu par ainda não estão prontos. Faça o “Download Speech” 
 
 ### As legendas aparecem, mas no idioma errado ou sem sentido.
 
-O idioma de origem selecionado não é o da fala. Mude para o idioma que está sendo falado de fato e confira se o par é suportado pela Apple.
+O idioma de origem selecionado não é o da fala. Mude para o idioma que está sendo falado de fato e confira se o par está entre os suportados.
