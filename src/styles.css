@@ -122,7 +122,7 @@ header.site{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:
 .stat:last-child{border-right:0}
 .stat b{font-family:"Bricolage Grotesque",sans-serif;font-size:24px;display:block;line-height:1.05;white-space:nowrap}
 .stat span{font-size:13px;color:var(--muted);font-weight:600;line-height:1.45}
-@media(max-width:800px){ .strip-grid{grid-template-columns:1fr 1fr} .stat b{white-space:normal;font-size:20px} .stat:nth-child(2){border-right:0} .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)} }
+@media(max-width:1024px){ .strip-grid{grid-template-columns:1fr 1fr} .stat b{white-space:normal;font-size:20px} .stat:nth-child(2){border-right:0} .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)} }
 
 section.block{padding:64px 0}
 #guides{padding-bottom:28px}
@@ -255,5 +255,14 @@ footer{border-top:1px solid var(--line);padding:28px 0 36px;color:var(--muted);f
   .lang-switcher .lang-label{display:none}
   .lang-switcher .lang-code{display:inline}
   .lang-switcher summary{padding:10px}
+}
+
+/* Dark mode: the border-color override at the top of this file is defeated
+   by the base `border` shorthand below it (same specificity, later wins),
+   so restore it here; and keep small white text on brand blue readable --
+   --brand lightens in dark mode, so pin .num/.new-badge to a darker blue. */
+@media (prefers-color-scheme: dark){
+  .btn-ghost,.filter,.chip{border-color:#3A465E}
+  .num,.new-badge{background:#1B5FD0}
 }
 
