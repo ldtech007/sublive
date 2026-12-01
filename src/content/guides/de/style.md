@@ -17,23 +17,23 @@ updated: "2026-12-01"
 
 Wählen Sie den Untertitel-Anzeigemodus in den Einstellungen von SubLive:
 
-* **Zweisprachig** — Ausgangszeile und Übersetzung zusammen; am besten zum Sprachenlernen
-* **Nur Übersetzung** — nur Ihre Sprache; die sauberste Ansicht
-* **Nur Quelle** — nur der erkannte Originaltext
+- **Zweisprachig** — Ausgangszeile und Übersetzung zusammen; am besten zum Sprachenlernen
+- **Nur Übersetzung** — nur Ihre Sprache; die sauberste Ansicht
+- **Nur Quelle** — nur der erkannte Originaltext
 
 ### Schritt 1: Textgröße einstellen
 
 Vergrößern Sie die Untertitel für kleine PiP-Fenster oder zum Anschauen aus der Ferne; verkleinern Sie sie, wenn das Fenster den Bildschirm mit einem unruhigen Video teilt.
 
-* Änderungen gelten für das schwebende **„PiP“**-Fenster
-* Sie können das PiP-Fenster auch selbst ziehen, um es neu zu positionieren
+- Änderungen gelten für das schwebende **„PiP“**-Fenster
+- Sie können das PiP-Fenster auch selbst ziehen, um es neu zu positionieren
 
 ### Schritt 2: Farben einstellen
 
 Wählen Sie Text- und Hintergrundfarben, die sich von dem abheben, was Sie ansehen — heller Text auf dunklem Hintergrund für helle Szenen oder umgekehrt für dunkle.
 
-* Hoher Kontrast ist wichtiger, als zum Video zu passen
-* Ihre Stilauswahl gilt über Sitzungen hinweg
+- Hoher Kontrast ist wichtiger, als zum Video zu passen
+- Ihre Stilauswahl gilt über Sitzungen hinweg
 
 > **Lernen Sie eine Sprache?** Der zweisprachige Modus mit größerer Schrift verwandelt jedes Live in eine Leseübung — Quelle oben, Übersetzung darunter.
 
