@@ -134,7 +134,7 @@ export const dict = {
   fact2Label: "langues cibles vers lesquelles vous pouvez traduire",
   fact3Value: "20",
   fact3Label: "langues de l'interface de l'app",
-  recogLine: "Langues sources reconnues : chinois (zh_CN), anglais américain (en_US), anglais britannique (en_GB), japonais (ja_JP), coréen (ko_KR), français (fr_FR), allemand (de_DE), espagnol (es_ES), italien (it_IT), portugais du Brésil (pt_BR), hindi (hi_IN).",
+  recogLine: "Langues sources reconnues : chinois, anglais américain, anglais britannique, japonais, coréen, français, allemand, espagnol, italien, portugais du Brésil, hindi.",
   langCheck1: "La langue source choisie doit correspondre à ce qui est parlé",
   langCheck2: "Les paires de langues doivent être disponibles",
   langCheck3: "Téléchargez les ressources vocales et le pack pour votre paire avant de commencer",
