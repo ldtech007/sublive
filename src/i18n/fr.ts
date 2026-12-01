@@ -74,14 +74,6 @@ export const dict = {
   demoPrevTgt: "Écouter le monde, se comprendre.",
 
   // Stats strip.
-  stat1Value: "11→21",
-  stat1Label: "langues sources reconnues → langues cibles",
-  stat2Value: "3 jours",
-  stat2Label: "d'essai gratuit de SubLive Pro",
-  stat3Value: "10 min + 5/jour",
-  stat3Label: "quota gratuit — se réinitialise chaque jour, ne s'accumule jamais",
-  stat4Value: "iOS 26.4+",
-  stat4Label: "Nécessite iOS 26.4 ou plus récent",
 
   // How it works.
   howKicker: "Fonctionnement",
