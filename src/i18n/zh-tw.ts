@@ -68,8 +68,8 @@ export const dict = {
   // Demo subtitle lines (Traditional Chinese subtitles shown under the demo video).
   demoSubLong: "語音辨識和翻譯都在你的手機上完成——離線也能用，音訊絕不會離開你的裝置。",
   demoSubLine2: "有了它，任何影片都能即時聽懂。",
-  demoPrevSrc: "離世界，再近一點。",
-  demoPrevTgt: "聽見世界,理解彼此。",
+  demoPrevSrc: "A little closer to the world.",
+  demoPrevTgt: "听见世界，理解彼此。",
 
   // Stats strip.
 
