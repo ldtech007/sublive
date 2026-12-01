@@ -27,8 +27,7 @@ updated: "2026-12-02"
 
 選擇 **"System Audio — Translate video and app audio"**。這與 Weverse、TikTok、YouTube 用的模式相同：擷取另一個 App 的音訊，僅限音訊，絕不會儲存或傳送你的畫面。
 
-- iOS 27+：在系統選單中選擇 SubLive
-- iOS 26.4：在系統選單中選擇 SubLive，再點「開始直播」
+- 在系統選單裡選 SubLive，再點「開始直播」
 
 ### Step 2: 設定語言，再加入通話
 
