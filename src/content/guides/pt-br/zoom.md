@@ -18,8 +18,8 @@ updated: "2026-12-02"
 
 O Start é liberado quando os recursos do seu par estão instalados:
 
-* Toque em **"Download Speech"** → aguarde **"Speech Ready"**
-* Toque em **"Download Pack"** → aguarde **"Pack Ready"**
+- Toque em **"Download Speech"** → aguarde **"Speech Ready"**
+- Toque em **"Download Pack"** → aguarde **"Pack Ready"**
 
 Faça isso no Wi-Fi antes da reunião — o primeiro download precisa de internet.
 
@@ -27,23 +27,23 @@ Faça isso no Wi-Fi antes da reunião — o primeiro download precisa de interne
 
 Selecione **"System Audio — Translate video and app audio"**. É o mesmo modo usado para Weverse, TikTok e YouTube: ele captura o áudio de outro app, só o áudio, e nunca salva nem transmite a sua tela.
 
-* No iOS 26.4, escolha SubLive no seletor do sistema e toque em Iniciar transmissão
-* No iOS 27+, é só confirmar no diálogo do sistema
+- No iOS 26.4, escolha SubLive no seletor do sistema e toque em Iniciar transmissão
+- No iOS 27+, é só confirmar no diálogo do sistema
 
 ### Passo 2: Ajuste os idiomas e entre na reunião
 
 Ajuste o idioma de origem para o idioma falado na reunião e o de destino para o seu — por exemplo, inglês (EUA) → chinês (simplificado). Depois abra o Zoom e entre na reunião.
 
-* A origem precisa ser a da fala — o SubLive não detecta isso automaticamente
-* Se a reunião trocar de idioma, troque o idioma de origem para acompanhar
-* Uma pessoa pausada ou silenciada não gera legendas — as legendas só acompanham o áudio ao vivo
+- A origem precisa ser a da fala — o SubLive não detecta isso automaticamente
+- Se a reunião trocar de idioma, troque o idioma de origem para acompanhar
+- Uma pessoa pausada ou silenciada não gera legendas — as legendas só acompanham o áudio ao vivo
 
 ### Passo 3: Toque em Start Translation e acompanhe
 
 Toque em **"Start Translation"**. As legendas aparecem em **"Live Translation"** e na janela flutuante **"PiP"**, que fica na tela quando você troca para Notas, Mail ou o calendário.
 
-* Arraste a janela PiP para onde quiser — ela não vai cobrir o vídeo de quem fala por muito tempo
-* O que foi dito fica no histórico de tradução (500 itens mais recentes), então você pode revisar a reunião depois
+- Arraste a janela PiP para onde quiser — ela não vai cobrir o vídeo de quem fala por muito tempo
+- O que foi dito fica no histórico de tradução (500 itens mais recentes), então você pode revisar a reunião depois
 
 > **Bom saber:** este guia trata de ouvir uma reunião no Zoom. Para falar em uma reunião você mesmo, ou para uma conversa presencial na mesma sala, use o modo Microphone — veja o guia de reuniões.
 
