@@ -3,6 +3,18 @@ const { lang, dict, guides } = Astro.props;
 const prefix = lang === 'en' ? '' : `/${lang}`;
 const guideHref = (slug) => `${prefix}/guides/${slug}`;
 const APP_STORE = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871';
+// The screen-sharing picker screenshot is localized per language; zh-cn
+// keeps the original Chinese shot, anything else falls back to it too.
+const pickerImg = {
+  'en': '/how-picker-en.jpg',
+  'zh-tw': '/how-picker-zh-tw.jpg',
+  'ja': '/how-picker-ja.jpg',
+  'ko': '/how-picker-ko.jpg',
+  'es': '/how-picker-es.jpg',
+  'de': '/how-picker-de.jpg',
+  'fr': '/how-picker-fr.jpg',
+  'pt-br': '/how-picker-pt-br.jpg',
+}[lang] ?? '/how-picker.jpg';
 ---
 
 <section class="hero">
@@ -135,7 +147,7 @@ const APP_STORE = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id
 <div class="how-shots">
 <h3>{dict.resultTitle}</h3>
 <div class="shots">
-<figure><img src="/how-picker.jpg" alt={dict.resultPickerCaption} loading="lazy"><figcaption>{dict.resultPickerCaption}</figcaption></figure>
+<figure><img src={pickerImg} alt={dict.resultPickerCaption} loading="lazy"><figcaption>{dict.resultPickerCaption}</figcaption></figure>
 <figure><img src="/how-live.jpg" alt={dict.resultLiveCaption} loading="lazy"><figcaption>{dict.resultLiveCaption}</figcaption></figure>
 </div>
 </div>
