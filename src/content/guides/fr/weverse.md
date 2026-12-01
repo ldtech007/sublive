@@ -18,30 +18,30 @@ updated: "2026-12-01"
 
 “Start Translation” reste désactivé tant que les ressources vocales et de traduction ne sont pas installées sur votre iPhone. Faites-le une fois, en Wi-Fi si possible :
 
-* Touchez **“Download Speech”** → attendez **“Speech Ready”**
-* Touchez **“Download Pack”** pour coréen → votre langue → attendez **“Pack Ready”**
+- Touchez **“Download Speech”** → attendez **“Speech Ready”**
+- Touchez **“Download Pack”** pour coréen → votre langue → attendez **“Pack Ready”**
 
 ### Étape 1 : Choisissez les langues et démarrez
 
 Dans SubLive, choisissez **“System Audio — Translate video and app audio”**, réglez la langue source sur le coréen et la langue cible sur la vôtre, puis touchez **“Start Translation”**.
 
-* La langue source doit correspondre à ce qui est réellement parlé — choisissez le coréen pour un live en coréen
-* La paire doit être disponible
+- La langue source doit correspondre à ce qui est réellement parlé — choisissez le coréen pour un live en coréen
+- La paire doit être disponible
 
 ### Étape 2 : Confirmez dans la boîte de dialogue système
 
 iOS affiche sa boîte de dialogue de partage système. Confirmez le partage, touchez **Démarrer la diffusion**, puis attendez la fin du compte à rebours.
 
-* Sous iOS 26.4, choisissez **SubLive** dans le sélecteur système, puis touchez **Démarrer la diffusion**
-* Sous iOS 27+, confirmez simplement le partage dans la boîte de dialogue système
-* SubLive ne reçoit que l'audio — l'image de votre écran n'est jamais enregistrée ni transmise
+- Sous iOS 26.4, choisissez **SubLive** dans le sélecteur système, puis touchez **Démarrer la diffusion**
+- Sous iOS 27+, confirmez simplement le partage dans la boîte de dialogue système
+- SubLive ne reçoit que l'audio — l'image de votre écran n'est jamais enregistrée ni transmise
 
 ### Étape 3 : Fermez et lancez l'audio
 
 Touchez en dehors de la boîte de dialogue pour la fermer, basculez vers Weverse et lancez le live. Les sous-titres flottent par-dessus dans la fenêtre **“PiP”**, sous **“Live Translation”**.
 
-* Un live en pause ne produit aucun sous-titre — il n'y a pas d'audio
-* Les contenus protégés (DRM) peuvent bloquer le partage audio
+- Un live en pause ne produit aucun sous-titre — il n'y a pas d'audio
+- Les contenus protégés (DRM) peuvent bloquer le partage audio
 
 > **Bon à savoir :** c'est exactement le même flux que pour TikTok et YouTube. Apprenez-le une fois, il fonctionne pour l'audio de n'importe quelle app.
 
