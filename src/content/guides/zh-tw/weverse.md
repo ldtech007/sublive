@@ -32,8 +32,7 @@ updated: "2026-12-01"
 
 iOS 會顯示系統分享對話框。確認分享，點按 <strong>Start Broadcast</strong>，等待倒數結束。
 
-- iOS 26.4：在系統選單中選擇 <strong>SubLive</strong>，再點「開始直播」
-- iOS 27+：在系統選單中選擇 **SubLive** 就好
+- 在系統選單裡選 <strong>SubLive</strong>，再點「開始直播」
 - SubLive 只接收音訊——你的畫面絕不會被儲存或傳送
 
 ### Step 3: 關閉對話框並播放音訊
@@ -57,7 +56,7 @@ iOS 會顯示系統分享對話框。確認分享，點按 <strong>Start Broadca
 
 ### 需要哪種 iPhone？
 
-iOS 26.4 或以上版本。iOS 26.4 開始時要在系統選單中選擇 SubLive，再點「開始直播」；iOS 27+ 的步驟更直接，在系統選單中選擇 SubLive 就好。
+iOS 26.4 或以上版本。開始 System Audio 的流程在所有版本上都一樣：在系統選單裡選 SubLive，再點「開始直播」，等倒數結束就能開始翻譯。
 
 ### 費用是多少？
 
