@@ -18,30 +18,30 @@ updated: "2026-12-01"
 
 “Start Translation” sigue desactivado hasta que los recursos en el dispositivo estén listos. Hazlo una vez, con Wi-Fi si puedes:
 
-* Toca **“Download Speech”** → espera a que aparezca **“Speech Ready”**
-* Toca **“Download Pack”** para coreano → tu idioma → espera a que aparezca **“Pack Ready”**
+- Toca **“Download Speech”** → espera a que aparezca **“Speech Ready”**
+- Toca **“Download Pack”** para coreano → tu idioma → espera a que aparezca **“Pack Ready”**
 
 ### Paso 1: Elige los idiomas y Start
 
 En SubLive, elige **“System Audio — Translate video and app audio”**, configura el idioma de origen en coreano y el de destino en tu idioma, luego toca **“Start Translation”**.
 
-* El idioma de origen debe coincidir con lo que realmente se habla: elige coreano para un en vivo en coreano
-* El par debe ser compatible con Apple
+- El idioma de origen debe coincidir con lo que realmente se habla: elige coreano para un en vivo en coreano
+- El par debe ser compatible con Apple
 
 ### Paso 2: Confirma en el diálogo del sistema
 
 iOS muestra su diálogo de uso compartido del sistema. Confirma el uso compartido, toca **Start Broadcast** y espera a que termine la cuenta regresiva.
 
-* En iOS 26.4, elige **SubLive** en el selector del sistema y toca **Iniciar transmisión** (Start Broadcast)
-* En iOS 27 o posterior, este paso es directo: solo confirma el uso compartido en el diálogo del sistema
-* SubLive recibe solo audio: lo que ves en pantalla nunca se guarda ni se transmite
+- En iOS 26.4, elige **SubLive** en el selector del sistema y toca **Iniciar transmisión** (Start Broadcast)
+- En iOS 27 o posterior, este paso es directo: solo confirma el uso compartido en el diálogo del sistema
+- SubLive recibe solo audio: lo que ves en pantalla nunca se guarda ni se transmite
 
 ### Paso 3: Cierra y reproduce el audio
 
 Toca fuera del diálogo para cerrarlo, cambia a Weverse y reproduce el en vivo. Los subtítulos flotan sobre él en la ventana **“PiP”**, bajo **“Live Translation”**.
 
-* Un en vivo en pausa no genera subtítulos: no hay audio
-* El contenido protegido (DRM) puede bloquear el uso compartido de audio
+- Un en vivo en pausa no genera subtítulos: no hay audio
+- El contenido protegido (DRM) puede bloquear el uso compartido de audio
 
 > **Conviene saberlo:** este es el mismo flujo que se usa para TikTok y YouTube. Apréndelo una vez y funciona con el audio de cualquier app.
 
