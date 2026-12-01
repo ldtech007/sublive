@@ -17,37 +17,37 @@ updated: "2026-12-01"
 
 SubLive traduit l'audio. Une vidéo en pause, un flux muet ou une scène silencieuse ne produit aucun sous-titre — il n'y a rien à traduire.
 
-* Appuyez sur lecture et montez le volume
-* Attendez qu'il y ait vraiment des paroles — les passages uniquement musicaux ne produisent rien
+- Appuyez sur lecture et montez le volume
+- Attendez qu'il y ait vraiment des paroles — les passages uniquement musicaux ne produisent rien
 
 ### Étape 1 : Le contenu est-il protégé par DRM ?
 
 Les contenus protégés (DRM) peuvent bloquer le partage audio au niveau d'iOS. Si une app ou une vidéo ne produit jamais de sous-titres alors que d'autres en produisent, c'est probablement la cause — et aucun réglage de SubLive ne peut la contourner.
 
-* Testez avec une vidéo non protégée pour confirmer que SubLive fonctionne
+- Testez avec une vidéo non protégée pour confirmer que SubLive fonctionne
 
 ### Étape 2 : La langue source correspond-elle ?
 
 La reconnaissance suit la langue source que vous avez sélectionnée. Des paroles en coréen avec la source réglée sur le japonais ne produiront rien d'utile.
 
-* Réglez la langue source sur la langue réellement parlée
-* SubLive ne détecte pas automatiquement la langue source — c'est vous qui la choisissez
-* Vérifiez que la paire est bien disponible
+- Réglez la langue source sur la langue réellement parlée
+- SubLive ne détecte pas automatiquement la langue source — c'est vous qui la choisissez
+- Vérifiez que la paire est bien disponible
 
 ### Étape 3 : Le pack est-il prêt ?
 
 Si les ressources vocales ou de traduction ne sont pas téléchargées, le bouton Démarrer est désactivé ou la paire ne peut pas fonctionner.
 
-* Vérifiez **“Speech Ready”** après **“Download Speech”**
-* Vérifiez **“Pack Ready”** après **“Download Pack”** / Check Pack
-* Le premier téléchargement nécessite Internet — reconnectez-vous et terminez-le
+- Vérifiez **“Speech Ready”** après **“Download Speech”**
+- Vérifiez **“Pack Ready”** après **“Download Pack”** / Check Pack
+- Le premier téléchargement nécessite Internet — reconnectez-vous et terminez-le
 
 ### Étape 4 : Votre quota gratuit est-il épuisé ?
 
 L'utilisation gratuite est de 10 minutes au total, puis 5 minutes par jour. Quand les 5 minutes du jour sont écoulées, les sous-titres s'arrêtent jusqu'à la réinitialisation du quota le lendemain — les minutes non utilisées ne s'accumulent jamais, on ne peut donc pas les mettre de côté non plus.
 
-* SubLive Pro supprime la limite de minutes : touchez **« Commencer l'essai gratuit de 3 jours »** ou **“Unlock SubLive Pro”**
-* Pour les utilisateurs non Pro, l'écran de paiement réapparaît au lancement à froid et quand l'app revient au premier plan
+- SubLive Pro supprime la limite de minutes : touchez **« Commencer l'essai gratuit de 3 jours »** ou **“Unlock SubLive Pro”**
+- Pour les utilisateurs non Pro, l'écran de paiement réapparaît au lancement à froid et quand l'app revient au premier plan
 
 > **Toujours rien ?** Redémarrez la session : arrêtez la traduction, vérifiez Speech Ready et Pack Ready, sélectionnez de nouveau la paire de langues, touchez “Start Translation”, puis refaites l'étape de la boîte de dialogue système — sous iOS 26.4, choisissez SubLive dans le sélecteur système puis touchez « Démarrer la diffusion » ; sous iOS 27+, confirmez simplement le partage.
 
