@@ -18,30 +18,30 @@ updated: "2026-12-01"
 
 O “Start Translation” fica desativado até os recursos no aparelho estarem prontos. Faça isso uma vez, no Wi-Fi se puder:
 
-* Toque em **“Download Speech”** → aguarde **“Speech Ready”**
-* Toque em **“Download Pack”** para coreano → o seu idioma → aguarde **“Pack Ready”**
+- Toque em **“Download Speech”** → aguarde **“Speech Ready”**
+- Toque em **“Download Pack”** para coreano → o seu idioma → aguarde **“Pack Ready”**
 
 ### Passo 1: Escolha os idiomas e dê Start
 
 No SubLive, escolha **“System Audio — Translate video and app audio”**, ajuste o idioma de origem para coreano e o de destino para o seu idioma, depois toque em **“Start Translation”**.
 
-* O idioma de origem precisa ser o que está sendo falado de fato — escolha coreano para uma live em coreano
-* O par precisa estar entre os suportados
+- O idioma de origem precisa ser o que está sendo falado de fato — escolha coreano para uma live em coreano
+- O par precisa estar entre os suportados
 
 ### Passo 2: Confirme no diálogo do sistema
 
 O iOS mostra o diálogo de compartilhamento do sistema. Confirme o compartilhamento, toque em **Iniciar transmissão** e aguarde a contagem regressiva terminar.
 
-* No iOS 26.4, escolha **SubLive** no seletor do sistema
-* No iOS 27+, é só confirmar no diálogo do sistema
-* O SubLive recebe só o áudio — a imagem da sua tela nunca é salva nem transmitida
+- No iOS 26.4, escolha **SubLive** no seletor do sistema
+- No iOS 27+, é só confirmar no diálogo do sistema
+- O SubLive recebe só o áudio — a imagem da sua tela nunca é salva nem transmitida
 
 ### Passo 3: Feche e reproduza o áudio
 
 Toque fora do diálogo para fechá-lo, troque para o Weverse e reproduza a live. As legendas flutuam sobre ela na janela **“PiP”**, em **“Live Translation”**.
 
-* Uma live pausada não gera legendas — não há áudio
-* Conteúdo protegido (DRM) pode bloquear o compartilhamento de áudio
+- Uma live pausada não gera legendas — não há áudio
+- Conteúdo protegido (DRM) pode bloquear o compartilhamento de áudio
 
 > **Bom saber:** este é o mesmo fluxo usado para TikTok e YouTube. Aprenda uma vez e ele funciona para o áudio de qualquer app.
 
