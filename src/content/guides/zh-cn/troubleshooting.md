@@ -49,7 +49,7 @@ SubLive 翻译的是音频。暂停的视频、静音的直播或无声的片段
 - SubLive Pro 没有分钟限制：点 **“Unlock SubLive Pro”** 或 **「开始 3 天免费试用」**
 - 非 Pro 用户每次冷启动、以及 App 回到前台时，付费墙会再次弹出
 
-> **还是没有？** 重新开始一次会话：停止翻译，确认 Speech Ready 和 Pack Ready，重新选语言对，点 “Start Translation”，再做一遍系统弹窗那步——iOS 26.4 在系统菜单里选 SubLive、再点「开始直播」，iOS 27+ 在系统菜单里选 SubLive 就行。
+> **还是没有？** 重新开始一次会话：停止翻译，确认 Speech Ready 和 Pack Ready，重新选语言对，点 “Start Translation”，再做一遍系统菜单那步——在系统菜单里选 SubLive、再点「开始直播」，等待倒计时结束。
 
 ## FAQ
 
