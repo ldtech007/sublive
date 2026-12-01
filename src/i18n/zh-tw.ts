@@ -6,7 +6,7 @@
 
 export const dict = {
   // Page defaults (Layout falls back to these when a page passes no title).
-  defaultTitle: "SubLive - Live Video Subtitles",
+  defaultTitle: "隨譯 SubLive - 即時影片字幕",
   defaultDescription: "任何影片或語音，即時字幕與翻譯。浮動子母畫面（PiP）視窗讓你切換到其他 App 時仍持續翻譯！",
 
   // Header nav + footer.
