@@ -1,0 +1,526 @@
+# SubLive
+
+> SubLive is an iPhone app that shows real-time bilingual subtitles for any video, live stream, meeting, or face-to-face conversation. Subtitles float in a movable Picture-in-Picture (PiP) window that keeps working while you switch to other apps.
+
+- Website: https://sublive.ldtiger.com/
+- App Store: https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871
+- Developer: Liudahu Technology (Shenzhen) Co., Ltd.
+- Category: Utilities. Age rating: 4+. Size: 27.9 MB. Current version: 1.3.
+
+## What it does
+
+- Transcribes spoken audio and translates it into live bilingual subtitles.
+- Works with videos, live streams, online courses, meetings, and live speech around you.
+- Subtitles appear in a floating PiP window you can move and resize.
+- View modes: bilingual, translation only, or original only. Adjustable font size and 6 colour themes.
+- Translation history keeps the most recent 500 items; you can copy or share them.
+- 11 source languages, 21 target languages.
+
+## Two modes
+
+- System Audio: captures audio playing in other apps (videos, live streams, online meetings). Pick SubLive in the system picker, tap "Start Broadcast", and wait for the countdown. The same flow works on every supported iOS version.
+- Microphone: translates live speech around you through the iPhone microphone — meetings, classes, face-to-face conversations. No share dialog.
+
+## Pricing
+
+- Free to download. SubLive Pro: $2.99/month or $24.99/year, with a 3-day free trial.
+- Free quota: 10 minutes to start, then 5 minutes every day. Unused free minutes do not carry over to the next day.
+
+## Requirements
+
+- iPhone or iPad with iOS 26.4 or later.
+- First use needs internet to download speech and translation resources. After that, translation works offline.
+- Source language must match the audio being translated.
+- Paused video produces no subtitles. DRM-protected content may block audio sharing.
+
+## Privacy
+
+- Speech recognition and translation run on the device. Audio, transcripts, and translations are processed locally and never uploaded to the developer's servers.
+- System Audio captures audio from other apps only. It does not save or transmit what is on screen.
+
+## Languages
+
+The site is available in 9 languages: English (https://sublive.ldtiger.com/), Japanese (/ja/), Korean (/ko/), Spanish (/es/), German (/de/), French (/fr/), Portuguese (/pt-br/), Traditional Chinese (/zh-tw/), Simplified Chinese (/zh-cn/). The app interface supports 20 languages. SubLive is not listed in the mainland China App Store.
+
+## Guides
+
+- Starting System Audio: https://sublive.ldtiger.com/guides/ios/
+- Live subtitles for a Zoom meeting: https://sublive.ldtiger.com/guides/zoom/
+- Translate a live meeting or face-to-face conversation: https://sublive.ldtiger.com/guides/meeting/
+- How to translate a TikTok LIVE on iPhone in real time: https://sublive.ldtiger.com/guides/tiktok/
+- How to translate a Weverse live on iPhone in real time: https://sublive.ldtiger.com/guides/weverse/
+- How to translate a YouTube video with no captions on iPhone: https://sublive.ldtiger.com/guides/youtube/
+- Use SubLive offline after downloading language packs: https://sublive.ldtiger.com/guides/offline/
+- Change subtitle style, size and colours: https://sublive.ldtiger.com/guides/style/
+- Review, copy and share your translation history: https://sublive.ldtiger.com/guides/history/
+- No subtitles appearing? Five checks, in order: https://sublive.ldtiger.com/guides/troubleshooting/
+
+## Full documentation
+
+- The full text of all guides: https://sublive.ldtiger.com/llms-full.txt
+
+
+---
+
+# Full guide texts
+
+
+## Review, copy and share your translation history
+
+https://sublive.ldtiger.com/guides/history/
+
+### Step 0: Open history
+
+After a session, open the history view in SubLive to see what was translated, newest first.
+
+- History is capped at the **most recent 500 items** — older items roll off
+- Both System Audio and Microphone sessions land here
+
+### Step 1: Copy what you need
+
+Tap an item to copy its text — handy for a phrase you want to save, look up, or paste into notes.
+
+- Copy the source, the translation, or both, depending on the item
+
+### Step 2: Share it
+
+Use the share action on an item to send a translation to another app or person — a quote from a live, directions from a conversation, a line from a lecture.
+
+- Share before you pass 500 newer items if you want to keep it long-term
+
+> **Remember the cap:** 500 items sounds like a lot until a long live fills it. Copy or share anything important soon after the session.
+
+## FAQ
+
+### How many translations are kept?
+
+The most recent 500 items. When the list fills, the oldest items are replaced by newer ones.
+
+### Can I export a whole session at once?
+
+History works item by item: open an item to copy or share it. For long sessions, share the items that matter before they roll off the 500-item cap.
+
+
+## Starting System Audio
+
+https://sublive.ldtiger.com/guides/ios/
+
+### How to start System Audio
+
+Do this once per session — the steps are the same on every supported version:
+
+- Tap **“Download Speech”** → wait for **“Speech Ready”**
+- Tap **“Download Pack”** for your language pair → wait for **“Pack Ready”**
+- Tap **“Start Translation”** in SubLive
+- In the system picker, pick **SubLive**
+- Tap **Start Broadcast** and wait for the countdown
+- Tap outside the dialog to dismiss it, switch apps, and play audio — subtitles float in the **“PiP”** window under **“Live Translation”**
+
+### What stays true
+
+- Capture is **audio-only** — screen visuals are never saved or transmitted
+- Microphone mode needs **no system dialog** — just allow microphone access and start
+- A paused video gives no subtitles — there is no audio to translate
+- Protected (DRM) content may block audio sharing
+- The source language must match what is actually being spoken
+- The language pair must be one Apple supports
+
+## FAQ
+
+### Do I need a newer iOS version to use SubLive?
+
+No. SubLive needs iOS 26.4 or later, and the steps to start System Audio are the same on every supported version.
+
+### Does starting System Audio capture my screen?
+
+No. SubLive uses System Audio for audio only. Screen visuals are never saved or transmitted by SubLive.
+
+### How much does it cost?
+
+SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates).
+
+
+## Translate a live meeting or face-to-face conversation
+
+https://sublive.ldtiger.com/guides/meeting/
+
+### Step 0: Before Start: finish the downloads
+
+Start is enabled once the resources for your pair are installed:
+
+- Tap **“Download Speech”** → wait for **“Speech Ready”**
+- Tap **“Download Pack”** → wait for **“Pack Ready”**
+
+### Step 1: Choose Microphone mode
+
+Select **“Microphone — Translate conversations around you”** and allow microphone access when iOS asks.
+
+- No system share dialog appears in this mode
+- No extra picker step, no countdown
+
+### Step 2: Set the languages
+
+Set the source language to what the other person speaks and the target to your language.
+
+- The source must match the speech — SubLive doesn't detect it automatically
+- Switch the pair when the conversation switches speakers' languages
+
+### Step 3: Tap Start Translation and talk
+
+Tap **“Start Translation”** and put the phone between you. Translations appear under **“Live Translation”** and in the **“PiP”** window if you switch apps.
+
+- Closer to the speaker = cleaner recognition
+- What was said is kept in translation history (most recent 500 items)
+
+> **Good to know:** SubLive doesn't label who is speaking — there are no speaker labels. If two languages alternate, change the source language when the speaker changes.
+
+## FAQ
+
+### How is this different from System Audio?
+
+System Audio captures other apps' audio and needs the iOS share step. Microphone mode captures sound around you through the mic and needs no system dialog at all.
+
+### Does it work for phone calls?
+
+This guide covers in-person conversation through the microphone. For audio playing in another app, use System Audio instead.
+
+### How much does it cost?
+
+SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates).
+
+
+## Use SubLive offline after downloading language packs
+
+https://sublive.ldtiger.com/guides/offline/
+
+### Step 0: While online: Download Speech
+
+On a connection, tap **“Download Speech”** for each source language you'll need and wait for **“Speech Ready”**.
+
+- Do this for every source language, not just one
+- Large downloads are faster on Wi-Fi
+
+### Step 1: While online: Download Pack
+
+Tap **“Download Pack”** (Check Pack) for each language pair you'll use and wait for **“Pack Ready”**.
+
+- A pack covers one direction of one pair — download both directions if you'll swap
+- “Start Translation” stays disabled for pairs whose pack isn't ready
+
+### Step 2: Go offline and translate
+
+Turn on Airplane Mode or lose signal — SubLive keeps translating with the packs already on the phone, in both System Audio and Microphone modes.
+
+- New languages or pairs can't be downloaded until you're back online
+
+> **Before a flight or trip:** Open SubLive the night before, run Download Speech and Download Pack for your pairs, and confirm both say Ready. That's the whole offline setup.
+
+## FAQ
+
+### Is SubLive fully offline from the first launch?
+
+No. The first-use speech and translation resources must be downloaded once, and that needs internet. After that, translation runs on-device offline.
+
+### How much does it cost?
+
+SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates).
+
+
+## Change subtitle style, size and colours
+
+https://sublive.ldtiger.com/guides/style/
+
+### Step 0: Pick what the window shows
+
+Choose the subtitle display mode in SubLive's settings:
+
+- **Bilingual** — source line and translation together; best for language learning
+- **Translation-only** — just your language; the cleanest view
+- **Source-only** — just the recognised original text
+
+### Step 1: Set the text size
+
+Increase the subtitle size for small PiP windows or viewing at a distance; decrease it when the window shares the screen with a busy video.
+
+- Changes apply to the floating **“PiP”** window
+- You can also drag the PiP window itself to reposition it
+
+### Step 2: Set the colours
+
+Pick text and background colours that contrast with what you watch — light text on a dark backing for bright scenes, or the reverse for dark ones.
+
+- High contrast matters more than matching the video
+- Your style choices carry across sessions
+
+> **Learning a language?** Bilingual mode with a larger size turns every live into a reading exercise — source on top, translation underneath.
+
+## FAQ
+
+### Can I show only the translation?
+
+Yes — choose Translation-only. Bilingual and Source-only are the other two modes.
+
+### Do style settings affect history?
+
+No. History stores the translations themselves; style only changes how the PiP window displays them.
+
+
+## How to translate a TikTok LIVE on iPhone in real time
+
+https://sublive.ldtiger.com/guides/tiktok/
+
+### Step 0: Before Start: finish the downloads
+
+Set up before you join the LIVE so you don't miss the start:
+
+- Tap **“Download Speech”** → wait for **“Speech Ready”**
+- Tap **“Download Pack”** for the creator's language → your language → wait for **“Pack Ready”**
+- Start stays disabled until both are ready
+
+### Step 1: Choose Languages & Start
+
+Choose **“System Audio — Translate video and app audio”** , set the source language to what the creator speaks and the target to your language, then tap **“Start Translation”**.
+
+- The source language must match the speech — SubLive doesn't auto-detect it
+- The pair must be supported by Apple
+
+### Step 2: Confirm in System Dialog
+
+Confirm sharing in the iOS dialog.
+
+- Pick **SubLive** in the system picker, then tap **Start Broadcast**
+- Audio only — your screen is never saved or transmitted
+
+### Step 3: Dismiss & Play Audio
+
+Tap outside the dialog to dismiss it, switch to TikTok, and join the LIVE. Subtitles float in the **“PiP”** window under **“Live Translation”**.
+
+- Place the PiP window at the top if gifts and comments fill the bottom
+- A paused or muted LIVE produces no subtitles
+
+> **Tip:** If the creator switches languages mid-LIVE, change the source language in SubLive to match — recognition follows the language you selected.
+
+## FAQ
+
+### Will other people in the LIVE know I'm using it?
+
+No. SubLive runs only on your iPhone. It doesn't post anything or change what the creator or other viewers see.
+
+### Does it work on every LIVE?
+
+It works on any LIVE whose audio iOS shares. Protected (DRM) content may block audio sharing, and a paused or silent stream produces no subtitles.
+
+### How much does it cost?
+
+SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates). Requires iOS 26.4 or later.
+
+
+## No subtitles appearing? Five checks, in order
+
+https://sublive.ldtiger.com/guides/troubleshooting/
+
+### Step 0: Is the video actually playing?
+
+SubLive translates audio. A paused video, a muted stream, or a silent scene produces no subtitles — there's nothing to translate.
+
+- Press play and turn the volume up
+- Wait for actual speech — music-only stretches produce nothing
+
+### Step 1: Is the content DRM-protected?
+
+Protected (DRM) content may block audio sharing at the iOS level. If one app or video never produces subtitles while others do, this is the likely cause — and no setting in SubLive can override it.
+
+- Test with an unprotected video to confirm SubLive itself works
+
+### Step 2: Does the source language match?
+
+Recognition follows the source language you selected. Korean speech with the source set to Japanese will produce nothing useful.
+
+- Set the source to the language actually being spoken
+- SubLive doesn't auto-detect the source language — you choose it
+- Check the pair is one Apple supports
+
+### Step 3: Is the pack ready?
+
+If speech or translation resources aren't downloaded, Start is disabled or the pair can't run.
+
+- Confirm **“Speech Ready”** after **“Download Speech”**
+- Confirm **“Pack Ready”** after **“Download Pack”** / Check Pack
+- The first download needs internet — reconnect and finish it
+
+### Step 4: Is your free quota used up?
+
+Free use is 10 minutes total, then 5 minutes per day. When the day's 5 minutes are gone, subtitles stop until the quota resets the next day — unused minutes never accumulate, so they can't be saved up either.
+
+- SubLive Pro removes the minute limit: tap **“Unlock SubLive Pro”** or **“Start 3-Day Free Trial”**
+- For non-Pro users the paywall reappears on cold start and when the app returns to the foreground
+
+> **Still nothing?** Restart the session: stop translation, confirm Speech Ready and Pack Ready, re-select the language pair, tap “Start Translation”, and redo the system dialog step — pick SubLive in the system picker, then tap Start Broadcast and wait for the countdown.
+
+## FAQ
+
+### Subtitles worked yesterday in the same app but not today. Why?
+
+Most likely the daily free quota ran out (5 minutes per day after the first 10 minutes total), or today's content is DRM-protected while yesterday's wasn't. Check quota first.
+
+### The Start button is greyed out.
+
+The resources for your pair aren't ready yet. Run “Download Speech” and “Download Pack” and wait for “Speech Ready” and “Pack Ready”.
+
+### Subtitles appear but in the wrong language or as nonsense.
+
+The selected source language doesn't match the speech. Change it to the language actually being spoken and make sure the pair is Apple-supported.
+
+
+## How to translate a Weverse live on iPhone in real time
+
+https://sublive.ldtiger.com/guides/weverse/
+
+### Step 0: Before Start: finish the downloads
+
+“Start Translation” stays disabled until the on-device resources are ready. Do this once, on Wi-Fi if you can:
+
+- Tap **“Download Speech”** → wait for **“Speech Ready”**
+- Tap **“Download Pack”** for Korean → your language → wait for **“Pack Ready”**
+
+### Step 1: Choose Languages & Start
+
+In SubLive, choose **“System Audio — Translate video and app audio”** , set the source language to Korean and the target to your language, then tap **“Start Translation”**.
+
+- The source language must match what's actually spoken — pick Korean for a Korean live
+- The pair must be supported by Apple
+
+### Step 2: Confirm in System Dialog
+
+iOS shows its system sharing dialog. Confirm sharing, tap **Start Broadcast** , and wait for the countdown to finish.
+
+- Pick **SubLive** in the system picker, then tap **Start Broadcast**
+- SubLive receives audio only — your screen visuals are never saved or transmitted
+
+### Step 3: Dismiss & Play Audio
+
+Tap outside the dialog to dismiss it, switch to Weverse, and play the live. Subtitles float over it in the **“PiP”** window under **“Live Translation”**.
+
+- A paused live produces no subtitles — there's no audio
+- Protected (DRM) content may block audio sharing
+
+> **Good to know:** This is the identical flow used for TikTok and YouTube. Learn it once and it works for any app's audio.
+
+## FAQ
+
+### Does this work if the Weverse live has no subtitles at all?
+
+Yes. SubLive translates the audio itself with speech recognition and translation on your iPhone, so it doesn't depend on Weverse providing captions.
+
+### Is my screen recorded or uploaded?
+
+No. System Audio captures audio only — screen visuals are never saved or transmitted. Translation runs on your iPhone after the first-use resources are downloaded (that first download needs internet).
+
+### Which iPhones does it need?
+
+iOS 26.4 or later. To start System Audio, pick SubLive in the system picker, then tap Start Broadcast and wait for the countdown — the same steps on every supported version.
+
+### How much does it cost?
+
+SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates).
+
+
+## How to translate a YouTube video with no captions on iPhone
+
+https://sublive.ldtiger.com/guides/youtube/
+
+### Step 0: Before Start: finish the downloads
+
+“Start Translation” is enabled only after the resources for your pair are on the phone:
+
+- Tap **“Download Speech”** → wait for **“Speech Ready”**
+- Tap **“Download Pack”** → wait for **“Pack Ready”**
+
+### Step 1: Choose Languages & Start
+
+Choose **“System Audio — Translate video and app audio”** , set the source to the video's spoken language and the target to yours, then tap **“Start Translation”**.
+
+- Example: a Korean cooking video → Korean → English
+- The source language must match the audio, and the pair must be Apple-supported
+
+### Step 2: Confirm in System Dialog
+
+Confirm sharing in the iOS dialog.
+
+- Pick **SubLive** in the system picker, then tap **Start Broadcast**
+- Only audio is captured — never your screen visuals
+
+### Step 3: Dismiss & Play Audio
+
+Tap outside the dialog to dismiss it, switch to YouTube, and play the video. Subtitles float in the **“PiP”** window.
+
+- Pause the video and subtitles pause too — no audio, no subtitles
+- Rewind and SubLive re-translates that part as it plays again
+- Protected (DRM) videos may block audio sharing entirely
+
+> **Why this works when auto-translate doesn't:** YouTube translates caption files; SubLive translates the sound itself, so a missing CC track doesn't matter.
+
+## FAQ
+
+### Does it work on live streams and Shorts too?
+
+Yes, as long as iOS shares the audio. The same System Audio steps apply — premieres, live streams, Shorts and regular videos all play audio the same way. DRM-protected content may block sharing.
+
+### Is anything sent to a server to translate?
+
+No. Translation runs on your iPhone, after the first-use speech and translation resources are downloaded (that download needs internet).
+
+### How much does it cost?
+
+SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates). Requires iOS 26.4 or later.
+
+
+## Live subtitles for a Zoom meeting
+
+https://sublive.ldtiger.com/guides/zoom/
+
+### Step 0: Before Start: finish the downloads
+
+Start is enabled once the resources for your pair are installed:
+
+- Tap **"Download Speech"** → wait for **"Speech Ready"**
+- Tap **"Download Pack"** → wait for **"Pack Ready"**
+
+Do this on Wi-Fi before the meeting — the first download needs internet.
+
+### Step 1: Choose System Audio mode
+
+Select **"System Audio — Translate video and app audio"**. This is the same mode used for Weverse, TikTok and YouTube: it captures another app's audio, audio only, and never saves or transmits your screen.
+
+- Pick SubLive in the system picker, then tap Start Broadcast
+
+### Step 2: Set the languages, then join the call
+
+Set the source language to the language spoken in the meeting and the target to yours — for example English (US) → Chinese (Simplified). Then open Zoom and join the call.
+
+- The source must match the speech — SubLive doesn't detect it automatically
+- If the meeting switches language, switch the source language to match
+- A paused or muted speaker produces no subtitles — subtitles follow live audio only
+
+### Step 3: Tap Start Translation and follow along
+
+Tap **"Start Translation"**. Subtitles appear under **"Live Translation"** and in the floating **"PiP"** window, which stays on screen when you switch to Notes, Mail or your calendar.
+
+- Drag the PiP window anywhere — it won't cover the speaker's video for long
+- What was said is kept in translation history (most recent 500 items), so you can review the meeting afterwards
+
+> **Good to know:** this guide covers listening to a Zoom call. For speaking in a meeting yourself, or for a face-to-face conversation in the same room, use Microphone mode instead — see the meeting guide.
+
+## FAQ
+
+### Does it work with other meeting apps?
+
+The same System Audio flow works for any app whose audio SubLive can capture — Teams, Google Meet, Webex and similar. The steps are identical; only the app you join changes.
+
+### Can it translate what I say back to the other side?
+
+No — SubLive subtitles what you hear. It doesn't speak for you or send translated audio into the call.
+
+### How much does it cost?
+
+SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates). A 30-minute meeting will use more than the free daily quota — start the trial before a long call.
