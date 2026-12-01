@@ -49,7 +49,7 @@ Die kostenlose Nutzung beträgt insgesamt 10 Minuten, danach 5 Minuten pro Tag. 
 - SubLive Pro hebt die Minutenbegrenzung auf: Tippen Sie auf **„Unlock SubLive Pro“** oder **„3-tägige kostenlose Testphase starten“**
 - Für Nutzer ohne Pro erscheint die Bezahlseite bei jedem Kaltstart und wenn die App wieder in den Vordergrund kommt erneut
 
-> **Immer noch nichts?** Starten Sie die Sitzung neu: Stoppen Sie die Übersetzung, bestätigen Sie Speech Ready und Pack Ready, wählen Sie das Sprachenpaar erneut, tippen Sie auf „Start Translation“ und wiederholen Sie den Systemdialog-Schritt — unter iOS 26.4 SubLive in der Systemauswahl wählen und auf „Übertragung starten“ tippen, ab iOS 27 die Freigabe direkt im Systemdialog bestätigen.
+> **Immer noch nichts?** Starten Sie die Sitzung neu: Stoppen Sie die Übersetzung, bestätigen Sie Speech Ready und Pack Ready, wählen Sie das Sprachenpaar erneut, tippen Sie auf „Start Translation“ und wiederholen Sie den Systemdialog-Schritt — SubLive in der Systemauswahl wählen und auf „Übertragung starten“ tippen, dann den Countdown abwarten.
 
 ## FAQ
 
