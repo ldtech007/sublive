@@ -32,8 +32,7 @@ Elige **“System Audio — Translate video and app audio”**, configura el ori
 
 Confirma el uso compartido en el diálogo de iOS, toca **Start Broadcast** y espera la cuenta regresiva.
 
-- iOS 26.4: elige **SubLive** en el selector del sistema y toca **Iniciar transmisión** (Start Broadcast)
-- iOS 27 o posterior: este paso es directo, solo confirma el uso compartido en el diálogo del sistema
+- En el selector del sistema, elige **SubLive** y toca **Iniciar transmisión** (Start Broadcast)
 - Solo se capta audio, nunca lo que ves en pantalla
 
 ### Paso 3: Cierra y reproduce el audio
