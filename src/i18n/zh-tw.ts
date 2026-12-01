@@ -153,6 +153,9 @@ export const dict = {
 
   // Guide page.
   guideBack: "← 全部指南",
+  wechatTipTitle: "請在 Safari 中開啟下載",
+  wechatTipText: "微信裡打不開 App Store。點右上角 ···，選「在 Safari 中開啟」，再點下載。",
+  wechatTipClose: "知道了",
   guideCtaTitle: "下一場直播就來試試",
   guideCtaText: "開始 3 天免費試用 • Unlock SubLive Pro • iOS 26.4+",
   guideKeepReading: "繼續閱讀",

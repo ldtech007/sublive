@@ -159,6 +159,9 @@ export const dict = {
 
   // ガイドページ。
   guideBack: "← すべてのガイド",
+  wechatTipTitle: "Safari で開いてダウンロード",
+  wechatTipText: "WeChat 内では App Store を開けません。右上の ··· をタップし、「Safari で開く」を選んでからダウンロードしてください。",
+  wechatTipClose: "了解",
   guideCtaTitle: "次のライブで試してみましょう",
   guideCtaText: "3日間無料トライアルを開始 • Unlock SubLive Pro • iOS 26.4+",
   guideKeepReading: "続きを読む",
