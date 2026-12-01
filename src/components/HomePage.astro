@@ -162,7 +162,7 @@ const APP_STORE = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id
 </div>
 <div class="guides">
   {guides.map((g) => (
-    <a class="guide-card" href={guideHref(g.slug)} data-cat={g.data.category}>
+    <a class="guide-card" id={`guide-${g.slug}`} href={guideHref(g.slug)} data-cat={g.data.category}>
       <span class={`guide-cover cover-${g.slug}`}>
         <span class="plat">{g.data.scenario}</span>
         <span class="big">{g.data.cardTitle}</span>
@@ -325,4 +325,32 @@ window.toggleDemo = toggleDemo;
 window.filterGuides = filterGuides;
 window.showMoreGuides = showMoreGuides;
 applyGuides();
+
+// Return from a guide page: land back on the guide card that was opened,
+// even if it sits behind "Show more" or a filter. The card click and the
+// guide page's back link both store the slug in sessionStorage first.
+var RETURN_KEY = 'sublive-return-guide';
+document.querySelectorAll('.guide-card').forEach(function(card){
+  card.addEventListener('click', function(){
+    try{ sessionStorage.setItem(RETURN_KEY, card.id.replace('guide-', '')); }catch(e){}
+  });
+});
+function restoreGuidePosition(){
+  var slug;
+  try{ slug = sessionStorage.getItem(RETURN_KEY); sessionStorage.removeItem(RETURN_KEY); }catch(e){}
+  if(!slug) return;
+  var card = document.getElementById('guide-' + slug);
+  if(!card) return;
+  guideFilter = 'all';
+  guideVisible = 999;
+  document.querySelectorAll('.filter').forEach(function(f){ f.classList.remove('active'); });
+  var allBtn = document.querySelector('.filter');
+  if(allBtn) allBtn.classList.add('active');
+  applyGuides();
+  var y = card.getBoundingClientRect().top + window.pageYOffset - 76;
+  window.scrollTo({top: y < 0 ? 0 : y, behavior: 'instant'});
+  card.classList.add('return-flash');
+  setTimeout(function(){ card.classList.remove('return-flash'); }, 2000);
+}
+window.addEventListener('pageshow', function(){ setTimeout(restoreGuidePosition, 80); });
 </script>
