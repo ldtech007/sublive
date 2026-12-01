@@ -18,29 +18,29 @@ updated: "2026-12-01"
 
 Le bouton Démarrer est activé une fois les ressources de votre paire installées :
 
-* Touchez **“Download Speech”** → attendez **“Speech Ready”**
-* Touchez **“Download Pack”** → attendez **“Pack Ready”**
+- Touchez **“Download Speech”** → attendez **“Speech Ready”**
+- Touchez **“Download Pack”** → attendez **“Pack Ready”**
 
 ### Étape 1 : Choisissez le mode Microphone
 
 Sélectionnez **“Microphone — Translate conversations around you”** et autorisez l'accès au microphone quand iOS vous le demande.
 
-* Aucune boîte de dialogue de partage système n'apparaît dans ce mode
-* Aucune étape de partage, aucun compte à rebours
+- Aucune boîte de dialogue de partage système n'apparaît dans ce mode
+- Aucune étape de partage, aucun compte à rebours
 
 ### Étape 2 : Réglez les langues
 
 Réglez la langue source sur celle que parle votre interlocuteur, et la langue cible sur la vôtre.
 
-* La langue source doit correspondre à ce qui est parlé — SubLive ne détecte pas automatiquement la langue parlée
-* Changez de paire quand la conversation change de langue
+- La langue source doit correspondre à ce qui est parlé — SubLive ne détecte pas automatiquement la langue parlée
+- Changez de paire quand la conversation change de langue
 
 ### Étape 3 : Touchez Start Translation et parlez
 
 Touchez **“Start Translation”** et placez le téléphone entre vous. Les traductions apparaissent sous **“Live Translation”** et dans la fenêtre **“PiP”** si vous changez d'app.
 
-* Plus vous êtes proche de la personne qui parle, plus la reconnaissance est propre
-* Ce qui a été dit est conservé dans l'historique de traduction (500 derniers éléments)
+- Plus vous êtes proche de la personne qui parle, plus la reconnaissance est propre
+- Ce qui a été dit est conservé dans l'historique de traduction (500 derniers éléments)
 
 > **Bon à savoir :** SubLive n'indique pas qui parle — il n'y a pas d'étiquettes de locuteur. Si deux langues alternent, changez la langue source quand le locuteur change.
 
