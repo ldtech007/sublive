@@ -18,31 +18,31 @@ updated: "2026-12-01"
 
 O “Start Translation” só é liberado depois que os recursos do seu par estão no celular:
 
-* Toque em **“Download Speech”** → aguarde **“Speech Ready”**
-* Toque em **“Download Pack”** → aguarde **“Pack Ready”**
+- Toque em **“Download Speech”** → aguarde **“Speech Ready”**
+- Toque em **“Download Pack”** → aguarde **“Pack Ready”**
 
 ### Passo 1: Escolha os idiomas e dê Start
 
 Escolha **“System Audio — Translate video and app audio”**, ajuste a origem para o idioma falado no vídeo e o destino para o seu, depois toque em **“Start Translation”**.
 
-* Exemplo: um vídeo de culinária em coreano → coreano → inglês
-* O idioma de origem precisa ser o do áudio, e o par precisa estar entre os suportados
+- Exemplo: um vídeo de culinária em coreano → coreano → inglês
+- O idioma de origem precisa ser o do áudio, e o par precisa estar entre os suportados
 
 ### Passo 2: Confirme no diálogo do sistema
 
 Confirme o compartilhamento no diálogo do iOS, toque em **Iniciar transmissão** e aguarde a contagem regressiva.
 
-* iOS 26.4: escolha **SubLive** no seletor do sistema
-* iOS 27+: é só confirmar no diálogo do sistema
-* Só o áudio é capturado — nunca a imagem da sua tela
+- iOS 26.4: escolha **SubLive** no seletor do sistema
+- iOS 27+: é só confirmar no diálogo do sistema
+- Só o áudio é capturado — nunca a imagem da sua tela
 
 ### Passo 3: Feche e reproduza o áudio
 
 Toque fora do diálogo para fechá-lo, troque para o YouTube e reproduza o vídeo. As legendas flutuam na janela **“PiP”**.
 
-* Pause o vídeo e as legendas pausam junto — sem áudio, sem legendas
-* Volte o vídeo e o SubLive traduz aquele trecho de novo enquanto ele toca
-* Vídeos protegidos (DRM) podem bloquear o compartilhamento de áudio por completo
+- Pause o vídeo e as legendas pausam junto — sem áudio, sem legendas
+- Volte o vídeo e o SubLive traduz aquele trecho de novo enquanto ele toca
+- Vídeos protegidos (DRM) podem bloquear o compartilhamento de áudio por completo
 
 > **Por que funciona quando a tradução automática não funciona:** o YouTube traduz arquivos de legendas; o SubLive traduz o próprio som, então uma faixa de CC ausente não faz diferença.
 
