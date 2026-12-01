@@ -32,8 +32,7 @@ Wählen Sie in SubLive **„System Audio — Translate video and app audio“**,
 
 iOS zeigt seinen System-Freigabedialog. Bestätigen Sie die Freigabe.
 
-- Unter iOS 26.4 wählen Sie **SubLive** in der Systemauswahl und tippen dann auf **„Übertragung starten“** — warten Sie danach den Countdown ab
-- Ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog, ohne den zusätzlichen Auswahlschritt
+- Wählen Sie **SubLive** in der Systemauswahl und tippen Sie dann auf **„Übertragung starten“** — warten Sie danach den Countdown ab
 - SubLive empfängt nur Ton — Ihre Bildschirmbilder werden niemals gespeichert oder übertragen
 
 ### Schritt 3: Schließen & Ton abspielen
@@ -57,7 +56,7 @@ Nein. System Audio erfasst nur Ton — Bildschirmbilder werden niemals gespeiche
 
 ### Welche iPhones braucht es?
 
-iOS 26.4 oder neuer. Unter iOS 26.4 wählen Sie SubLive zusätzlich in der Systemauswahl; ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog.
+iOS 26.4 oder neuer. Der Ablauf ist auf jeder Version derselbe: SubLive in der Systemauswahl wählen, auf „Übertragung starten“ tippen und den Countdown abwarten.
 
 ### Was kostet es?
 
