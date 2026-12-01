@@ -17,27 +17,27 @@ updated: "2026-12-01"
 
 No iOS 26.4, antes de começar, o sistema mostra um seletor para você escolher de onde vem o áudio:
 
-* Toque em **“Start Translation”** no SubLive
-* No seletor do sistema, escolha **SubLive**
-* Toque em **Iniciar transmissão** e aguarde a contagem regressiva
-* Toque fora do diálogo para fechá-lo, troque de app e reproduza o áudio
+- Toque em **“Start Translation”** no SubLive
+- No seletor do sistema, escolha **SubLive**
+- Toque em **Iniciar transmissão** e aguarde a contagem regressiva
+- Toque fora do diálogo para fechá-lo, troque de app e reproduza o áudio
 
 ### Passo 1: No iOS 27+: confirme no diálogo do sistema
 
 No iOS 27, o próprio sistema resolve essa etapa dentro do diálogo — sem precisar escolher no seletor:
 
-* Toque em **“Start Translation”** no SubLive
-* Confirme o compartilhamento no diálogo do sistema
-* Troque para o seu app e reproduza o vídeo ou o áudio; as legendas flutuam no PiP
+- Toque em **“Start Translation”** no SubLive
+- Confirme o compartilhamento no diálogo do sistema
+- Troque para o seu app e reproduza o vídeo ou o áudio; as legendas flutuam no PiP
 
 ### Passo 2: O que continua igual nos dois
 
 Todo o resto é idêntico nas duas versões:
 
-* **“Download Speech”** e **“Download Pack”** precisam estar prontos (Ready) antes de o Start ser liberado
-* A captura é **só de áudio** — a imagem da tela nunca é salva nem transmitida
-* O modo Microphone **não precisa de diálogo de compartilhamento** do sistema em nenhuma das versões
-* Os mesmos limites: vídeo pausado não gera legendas, DRM pode bloquear o compartilhamento, o idioma de origem precisa ser o da fala, e os pares precisam estar entre os suportados
+- **“Download Speech”** e **“Download Pack”** precisam estar prontos (Ready) antes de o Start ser liberado
+- A captura é **só de áudio** — a imagem da tela nunca é salva nem transmitida
+- O modo Microphone **não precisa de diálogo de compartilhamento** do sistema em nenhuma das versões
+- Os mesmos limites: vídeo pausado não gera legendas, DRM pode bloquear o compartilhamento, o idioma de origem precisa ser o da fala, e os pares precisam estar entre os suportados
 
 > **Não sabe qual é o seu?** Se ao iniciar o System Audio aparecer um seletor, você está no iOS 26.4 — escolha SubLive e toque em Iniciar transmissão. Se for direto para uma confirmação do sistema, você está no iOS 27+.
 
