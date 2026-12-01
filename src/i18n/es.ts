@@ -151,7 +151,6 @@ export const dict = {
   tryCheck1: "<strong>prueba gratis de 3 días</strong> de SubLive Pro, luego <span style='white-space:nowrap'><strong>$2.99/month</strong> o <strong>$24.99/year</strong></span>",
   tryCheck2: "Uso gratis: <strong>10 minutos en total</strong> para empezar, luego <strong>5 minutos por día</strong>",
   tryCheck3: "Los minutos no usados <strong>no se pasan</strong> al día siguiente",
-  tryCheck4: "Para quienes no tienen Pro, la pantalla de pago <strong>vuelve a aparecer al abrir la app en frío y cuando la app regresa a primer plano</strong>",
   tryCheck5: "Cancela cuando quieras en los ajustes de suscripción de tu iPhone",
   searchHint: "Busca “SubLive - Live Video Subtitles” en App Store • sublive.ldtiger.com",
 
