@@ -82,7 +82,7 @@ export const dict = {
   stat3Value: "10분, 이후 하루 5분",
   stat3Label: "무료 이용 시간 — 매일 초기화되며 누적되지 않아요",
   stat4Value: "iOS 26.4+",
-  stat4Label: "버전마다 시작하는 방법이 조금 달라요",
+  stat4Label: "iOS 26.4 이상 필요",
 
   // 사용 방법.
   howKicker: "사용 방법",
@@ -96,7 +96,7 @@ export const dict = {
   step3Text: "아래에서 모드를 고르고 언어를 선택한 뒤 <strong>“Start Translation”</strong>을 누르세요. 떠다니는 <strong>“PiP”</strong> 창에 <strong>“Live Translation”</strong> 아래 자막이 나타나요.",
   modeCardSystemUi: "System Audio — 영상과 앱 오디오를 번역해요",
   modeCardSystemTitle: "System Audio",
-  modeCardSystemText: "다른 앱의 오디오를 가져와요. 오디오만 가져오고 화면은 절대 저장하거나 전송하지 않아요. iOS 26.4에서는 시스템 선택 화면에서 SubLive를 고르고 '브로드캐스트 시작'을 눌러야 하고, iOS 27+에서는 시스템 선택 화면에서 SubLive를 고르기만 하면 돼요. 정확한 단계는 아래 영상 가이드마다 나와 있어요.",
+  modeCardSystemText: "다른 앱의 오디오를 가져와요. 오디오만 가져오고 화면은 절대 저장하거나 전송하지 않아요. 시스템 선택 화면에서 SubLive를 고르고 「브로드캐스트 시작」을 누른 뒤 카운트다운을 기다리면 돼요. 정확한 단계는 아래 영상 가이드마다 나와 있어요.",
   modeCardMicUi: "Microphone — 주변 대화를 번역해요",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "회의나 대면 대화에서 iPhone 마이크로 소리를 들어요. 따로 선택하는 화면 없이, 마이크 접근만 허용하고 시작하면 돼요.",
@@ -112,7 +112,7 @@ export const dict = {
   // 가이드 섹션.
   guidesKicker: "사용 가이드",
   guidesTitle: "실제 사용 방식에 맞는<br/>가이드",
-  guidesSub: "Weverse, TikTok, YouTube 모두 같은 일반적인 System Audio 방식을 사용해요. SubLive에는 앱별 연동 기능이 없어요. 다른 가이드에서는 Microphone 모드, 오프라인 사용, 자막 스타일, 기록, 문제 해결, iOS 26.4와 iOS 27의 차이를 다뤄요.",
+  guidesSub: "Weverse, TikTok, YouTube 모두 같은 일반적인 System Audio 방식을 사용해요. SubLive에는 앱별 연동 기능이 없어요. 다른 가이드에서는 Microphone 모드, 오프라인 사용, 자막 스타일, 기록, 문제 해결을 다뤄요.",
   filterAll: "전체 가이드",
   filterVideo: "영상 & LIVE",
   filterEveryday: "대화 & 오프라인",
