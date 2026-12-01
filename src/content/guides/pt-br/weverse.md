@@ -26,14 +26,14 @@ O “Start Translation” fica desativado até os recursos no aparelho estarem p
 No SubLive, escolha **“System Audio — Translate video and app audio”**, ajuste o idioma de origem para coreano e o de destino para o seu idioma, depois toque em **“Start Translation”**.
 
 * O idioma de origem precisa ser o que está sendo falado de fato — escolha coreano para uma live em coreano
-* O par precisa ser suportado pela Apple
+* O par precisa estar entre os suportados
 
 ### Passo 2: Confirme no diálogo do sistema
 
-O iOS mostra o diálogo de compartilhamento do sistema. Confirme o compartilhamento, toque em **Start Broadcast** e aguarde a contagem regressiva terminar.
+O iOS mostra o diálogo de compartilhamento do sistema. Confirme o compartilhamento, toque em **Iniciar transmissão** e aguarde a contagem regressiva terminar.
 
-* No iOS 26.4, este é o seletor Broadcast do ReplayKit — escolha **SubLive** no seletor
-* No iOS 27+, o fluxo nativo do ScreenCaptureKit resolve essa etapa
+* No iOS 26.4, escolha **SubLive** no seletor do sistema
+* No iOS 27+, é só confirmar no diálogo do sistema
 * O SubLive recebe só o áudio — a imagem da sua tela nunca é salva nem transmitida
 
 ### Passo 3: Feche e reproduza o áudio
@@ -49,15 +49,15 @@ Toque fora do diálogo para fechá-lo, troque para o Weverse e reproduza a live.
 
 ### Funciona se a live do Weverse não tiver nenhuma legenda?
 
-Sim. O SubLive traduz o próprio áudio com a fala e a tradução no aparelho da Apple, então não depende de o Weverse fornecer legendas.
+Sim. O SubLive traduz o próprio áudio com a fala e a tradução rodando no aparelho, então não depende de o Weverse fornecer legendas.
 
 ### Minha tela é gravada ou enviada para algum lugar?
 
-Não. O System Audio captura só o áudio — a imagem da tela nunca é salva nem transmitida. A inferência da tradução roda no aparelho depois do primeiro download de recursos; o app inclui Firebase Analytics.
+Não. O System Audio captura só o áudio — a imagem da tela nunca é salva nem transmitida. A tradução roda no aparelho depois do primeiro download de recursos — esse primeiro download precisa de internet; depois, funciona offline.
 
 ### De quais iPhones ele precisa?
 
-iOS 26.4 ou posterior. No iOS 26.4, o System Audio usa o fluxo Broadcast do ReplayKit; o fluxo nativo do ScreenCaptureKit precisa do iOS 27 ou posterior.
+iOS 26.4 ou posterior. No iOS 26.4, você escolhe o SubLive no seletor do sistema e toca em Iniciar transmissão; no iOS 27 ou posterior, é só confirmar no diálogo do sistema.
 
 ### Quanto custa?
 
