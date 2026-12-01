@@ -17,37 +17,37 @@ updated: "2026-12-01"
 
 SubLive übersetzt Ton. Ein pausiertes Video, ein stummgeschalteter Stream oder eine stille Szene erzeugt keine Untertitel — es gibt nichts zu übersetzen.
 
-* Drücken Sie auf Play und drehen Sie die Lautstärke hoch
-* Warten Sie auf echte Sprache — reine Musikpassagen erzeugen nichts
+- Drücken Sie auf Play und drehen Sie die Lautstärke hoch
+- Warten Sie auf echte Sprache — reine Musikpassagen erzeugen nichts
 
 ### Schritt 1: Ist der Inhalt DRM-geschützt?
 
 Geschützte (DRM-)Inhalte können die Tonfreigabe auf iOS-Ebene blockieren. Wenn eine App oder ein Video nie Untertitel liefert, während andere es tun, ist das die wahrscheinliche Ursache — und keine Einstellung in SubLive kann das umgehen.
 
-* Testen Sie mit einem ungeschützten Video, um zu bestätigen, dass SubLive selbst funktioniert
+- Testen Sie mit einem ungeschützten Video, um zu bestätigen, dass SubLive selbst funktioniert
 
 ### Schritt 2: Stimmt die Ausgangssprache?
 
 Die Erkennung folgt der Ausgangssprache, die Sie ausgewählt haben. Koreanische Sprache bei auf Japanisch eingestellter Quelle ergibt nichts Brauchbares.
 
-* Stellen Sie die Quelle auf die Sprache ein, die tatsächlich gesprochen wird
-* SubLive erkennt die Ausgangssprache nicht automatisch — Sie wählen sie
-* Prüfen Sie, ob das Paar eines ist, das Apple unterstützt
+- Stellen Sie die Quelle auf die Sprache ein, die tatsächlich gesprochen wird
+- SubLive erkennt die Ausgangssprache nicht automatisch — Sie wählen sie
+- Prüfen Sie, ob das Paar eines ist, das Apple unterstützt
 
 ### Schritt 3: Ist das Paket bereit?
 
 Wenn Sprach- oder Übersetzungsressourcen nicht heruntergeladen sind, ist Start deaktiviert oder das Paar kann nicht laufen.
 
-* Bestätigen Sie **„Speech Ready“** nach **„Download Speech“**
-* Bestätigen Sie **„Pack Ready“** nach **„Download Pack“** / Check Pack
-* Der erste Download braucht Internet — verbinden Sie sich erneut und schließen Sie ihn ab
+- Bestätigen Sie **„Speech Ready“** nach **„Download Speech“**
+- Bestätigen Sie **„Pack Ready“** nach **„Download Pack“** / Check Pack
+- Der erste Download braucht Internet — verbinden Sie sich erneut und schließen Sie ihn ab
 
 ### Schritt 4: Ist Ihr kostenloses Kontingent aufgebraucht?
 
 Die kostenlose Nutzung beträgt insgesamt 10 Minuten, danach 5 Minuten pro Tag. Wenn die 5 Minuten des Tages verbraucht sind, stoppen die Untertitel, bis das Kontingent am nächsten Tag zurückgesetzt wird — ungenutzte Minuten werden nie angesammelt, sie lassen sich also auch nicht aufsparen.
 
-* SubLive Pro hebt die Minutenbegrenzung auf: Tippen Sie auf **„Unlock SubLive Pro“** oder **„3-tägige kostenlose Testphase starten“**
-* Für Nutzer ohne Pro erscheint die Bezahlseite bei jedem Kaltstart und wenn die App wieder in den Vordergrund kommt erneut
+- SubLive Pro hebt die Minutenbegrenzung auf: Tippen Sie auf **„Unlock SubLive Pro“** oder **„3-tägige kostenlose Testphase starten“**
+- Für Nutzer ohne Pro erscheint die Bezahlseite bei jedem Kaltstart und wenn die App wieder in den Vordergrund kommt erneut
 
 > **Immer noch nichts?** Starten Sie die Sitzung neu: Stoppen Sie die Übersetzung, bestätigen Sie Speech Ready und Pack Ready, wählen Sie das Sprachenpaar erneut, tippen Sie auf „Start Translation“ und wiederholen Sie den Systemdialog-Schritt — unter iOS 26.4 SubLive in der Systemauswahl wählen und auf „Übertragung starten“ tippen, ab iOS 27 die Freigabe direkt im Systemdialog bestätigen.
 
