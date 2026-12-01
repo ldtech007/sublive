@@ -30,7 +30,6 @@ export const dict = {
   navPricing: "Preise",
   navGetApp: "App laden",
   footerTagline: "SubLive - Live Video Subtitles • PiP Audio & Speech Translator • sublive.ldtiger.com",
-  footerLine2: "iOS 26.4+ • 11 Ausgangssprachen → 21 Zielsprachen • 3-tägige kostenlose Testphase • $2.99/month • $24.99/year",
   footerDownload: "Im App Store laden",
 
   // App Store buttons (hero, pricing panel, guide CTA) share these two.
