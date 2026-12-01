@@ -85,7 +85,7 @@ export const dict = {
   stat3Value: "10分、その後1日5分",
   stat3Label: "無料枠 — 毎日リセット、繰り越しなし",
   stat4Value: "iOS 26.4+",
-  stat4Label: "iOS 26.4では開始時にひと手間あり • iOS 27+ではよりシンプルに",
+  stat4Label: "iOS 26.4以降が必要です",
   // 使い方。
   howKicker: "使い方",
   howTitle: "一度設定すれば、<br/>あとは再生するだけ。",
@@ -98,7 +98,7 @@ export const dict = {
   step3Text: "下のモードを選び、言語を設定して<strong>“Start Translation”</strong>をタップします。字幕はフローティング<strong>“PiP”</strong>ウィンドウの<strong>“Live Translation”</strong>に表示されます。",
   modeCardSystemUi: "System Audio — 動画やアプリの音声を翻訳",
   modeCardSystemTitle: "System Audio",
-  modeCardSystemText: "他のアプリの音声を取得します — 音声のみで、画面の映像が保存・送信されることはありません。iOS 26.4ではシステムの選択画面でSubLiveを選んで「ブロードキャストを開始」をタップします。iOS 27+ではシステムの選択画面でSubLiveを選ぶだけです。詳しい手順は下の各動画ガイドにあります。",
+  modeCardSystemText: "他のアプリの音声を取得します — 音声のみで、画面の映像が保存・送信されることはありません。システムの選択画面でSubLiveを選び、「ブロードキャストを開始」をタップして、カウントダウンを待ちます。詳しい手順は下の各動画ガイドにあります。",
   modeCardMicUi: "Microphone — 周りの会話を翻訳",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "iPhoneのマイクで会議や対面の会話を聞き取ります。共有の確認画面は出ません。マイクへのアクセスを許可して開始するだけです。",
@@ -114,7 +114,7 @@ export const dict = {
   // ガイドセクション。
   guidesKicker: "使い方ガイド",
   guidesTitle: "実際の使い方に<br/>合わせたガイド",
-  guidesSub: "Weverse、TikTok、YouTubeはすべて同じ汎用のSystem Audioフローを使います。SubLiveにアプリごとの連携はありません。その他のガイドでは、Microphoneモード、オフライン利用、字幕のスタイル、履歴、トラブルシューティング、iOS 26.4とiOS 27の違いを解説します。",
+  guidesSub: "Weverse、TikTok、YouTubeはすべて同じ汎用のSystem Audioフローを使います。SubLiveにアプリごとの連携はありません。その他のガイドでは、Microphoneモード、オフライン利用、字幕のスタイル、履歴、トラブルシューティングを解説します。",
   filterAll: "すべてのガイド",
   filterVideo: "動画・LIVE",
   filterEveryday: "会話・オフライン",
