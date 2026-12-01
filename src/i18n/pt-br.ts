@@ -89,7 +89,7 @@ export const dict = {
   stat3Value: "10 min, depois 5/dia",
   stat3Label: "cota grátis — zera todo dia, nunca acumula",
   stat4Value: "iOS 26.4+",
-  stat4Label: "No iOS 26.4, um passo a mais para começar • no iOS 27+, direto",
+  stat4Label: "Requer iOS 26.4 ou posterior",
 
   // How it works.
   howKicker: "Como funciona",
@@ -103,7 +103,7 @@ export const dict = {
   step3Text: "Escolha um modo abaixo, selecione os idiomas e toque em <strong>“Start Translation”</strong>. As legendas aparecem na janela flutuante <strong>“PiP”</strong>, em <strong>“Live Translation”</strong>.",
   modeCardSystemUi: "System Audio — Traduzir áudio de vídeos e apps",
   modeCardSystemTitle: "System Audio",
-  modeCardSystemText: "Captura o áudio de outros apps — só o áudio, nunca a imagem da sua tela. No iOS 26.4, você escolhe o SubLive no seletor do sistema e toca em Iniciar transmissão; no iOS 27+, é só confirmar no diálogo do sistema. Os passos exatos estão em cada guia de vídeo abaixo.",
+  modeCardSystemText: "Captura o áudio de outros apps — só o áudio, nunca a imagem da sua tela. Para começar, escolha o SubLive no seletor do sistema e toque em «Iniciar transmissão». Os passos exatos estão em cada guia de vídeo abaixo.",
   modeCardMicUi: "Microphone — Traduzir conversas ao seu redor",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "Escuta pelo microfone do iPhone para reuniões e conversas presenciais. Sem diálogo de compartilhamento do sistema, sem seletor de transmissão — basta permitir o acesso ao microfone e começar.",
@@ -119,7 +119,7 @@ export const dict = {
   // Guides section.
   guidesKicker: "Guias práticos",
   guidesTitle: "Guias para o jeito<br/>que você realmente usa",
-  guidesSub: "Weverse, TikTok e YouTube usam o mesmo fluxo genérico de System Audio — o SubLive não tem integração própria com nenhum deles. Os outros guias tratam do modo Microphone, do uso offline, da personalização das legendas, do histórico, da solução de problemas e da diferença entre iOS 26.4 e iOS 27.",
+  guidesSub: "Weverse, TikTok e YouTube usam o mesmo fluxo genérico de System Audio — o SubLive não tem integração própria com nenhum deles. Os outros guias tratam do modo Microphone, do uso offline, da personalização das legendas, do histórico e da solução de problemas.",
   filterAll: "Todos os guias",
   filterVideo: "Vídeo e AO VIVO",
   filterEveryday: "Conversa e offline",
