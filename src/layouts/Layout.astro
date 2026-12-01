@@ -115,5 +115,25 @@ const jsonLd = {
 <span><a href="https://www.ldtiger.com/subtitle_privacy-policy.html" rel="noopener" style="font-weight:600;color:var(--muted)" target="_blank">{dict.footerPrivacy}</a> · <a href="https://www.ldtiger.com/subtitle_terms-of-service.html" rel="noopener" style="font-weight:600;color:var(--muted)" target="_blank">{dict.footerTerms}</a> · <a href="https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871" rel="noopener" style="font-weight:700;color:var(--brand)" target="_blank">{dict.footerDownload}</a></span>
 </div>
 </footer>
+<div class="wechat-tip" id="wechatTip" role="dialog" aria-modal="true">
+  <div class="wechat-tip-card">
+    <h3>{dict.wechatTipTitle}</h3>
+    <p>{dict.wechatTipText}</p>
+    <button class="btn btn-dark" type="button" data-close>{dict.wechatTipClose}</button>
+  </div>
+</div>
+<script is:inline>
+(function(){
+  if(!/MicroMessenger/i.test(navigator.userAgent)) return;
+  var tip = document.getElementById('wechatTip');
+  if(!tip) return;
+  document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function(a){
+    a.addEventListener('click', function(e){ e.preventDefault(); tip.classList.add('open'); });
+  });
+  tip.addEventListener('click', function(e){
+    if(e.target === tip || e.target.closest('[data-close]')) tip.classList.remove('open');
+  });
+})();
+</script>
 </body>
 </html>
