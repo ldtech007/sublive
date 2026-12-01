@@ -33,8 +33,7 @@ Choose **“System Audio — Translate video and app audio”** , set the source
 
 Confirm sharing in the iOS dialog.
 
-- On iOS 26.4, pick **SubLive** in the system picker, then tap **Start Broadcast**
-- On iOS 27+, pick **SubLive** in the system picker
+- Pick **SubLive** in the system picker, then tap **Start Broadcast**
 - Audio only — your screen is never saved or transmitted
 
 ### Step 3: Dismiss & Play Audio
