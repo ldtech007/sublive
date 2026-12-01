@@ -26,14 +26,14 @@ O “Start Translation” só é liberado depois que os recursos do seu par est�
 Escolha **“System Audio — Translate video and app audio”**, ajuste a origem para o idioma falado no vídeo e o destino para o seu, depois toque em **“Start Translation”**.
 
 * Exemplo: um vídeo de culinária em coreano → coreano → inglês
-* O idioma de origem precisa ser o do áudio, e o par precisa ser suportado pela Apple
+* O idioma de origem precisa ser o do áudio, e o par precisa estar entre os suportados
 
 ### Passo 2: Confirme no diálogo do sistema
 
-Confirme o compartilhamento no diálogo do iOS, toque em **Start Broadcast** e aguarde a contagem regressiva.
+Confirme o compartilhamento no diálogo do iOS, toque em **Iniciar transmissão** e aguarde a contagem regressiva.
 
-* iOS 26.4: escolha **SubLive** no seletor Broadcast do ReplayKit
-* iOS 27+: o fluxo nativo do ScreenCaptureKit resolve isso
+* iOS 26.4: escolha **SubLive** no seletor do sistema
+* iOS 27+: é só confirmar no diálogo do sistema
 * Só o áudio é capturado — nunca a imagem da sua tela
 
 ### Passo 3: Feche e reproduza o áudio
@@ -54,7 +54,7 @@ Sim, desde que o iOS compartilhe o áudio. Os mesmos passos de System Audio vale
 
 ### Alguma coisa é enviada para um servidor para traduzir?
 
-A inferência da tradução é no aparelho, depois que os recursos de fala e tradução do primeiro uso são baixados (esse download precisa de internet). O app inclui Firebase Analytics.
+Não. A tradução roda no aparelho, depois que os recursos de fala e tradução do primeiro uso são baixados — esse download precisa de internet; depois disso, funciona offline.
 
 ### Quanto custa?
 
