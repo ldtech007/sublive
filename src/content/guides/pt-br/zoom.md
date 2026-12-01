@@ -27,8 +27,7 @@ Faça isso no Wi-Fi antes da reunião — o primeiro download precisa de interne
 
 Selecione **"System Audio — Translate video and app audio"**. É o mesmo modo usado para Weverse, TikTok e YouTube: ele captura o áudio de outro app, só o áudio, e nunca salva nem transmite a sua tela.
 
-- No iOS 26.4, escolha SubLive no seletor do sistema e toque em Iniciar transmissão
-- No iOS 27+, é só confirmar no diálogo do sistema
+- Escolha **SubLive** no seletor do sistema e toque em **«Iniciar transmissão»**
 
 ### Passo 2: Ajuste os idiomas e entre na reunião
 
