@@ -32,7 +32,7 @@ Selecciona **“Microphone — Translate conversations around you”** y permite
 
 Configura el idioma de origen según lo que habla la otra persona y el de destino según tu idioma.
 
-* El idioma de origen debe coincidir con lo que se habla: el motor de Apple no lo detecta automáticamente
+* El idioma de origen debe coincidir con lo que se habla: SubLive no detecta el idioma automáticamente
 * Cambia el par cuando la conversación cambie de idioma
 
 ### Paso 3: Toca Start Translation y habla
@@ -56,4 +56,4 @@ Esta guía cubre la conversación en persona a través del micrófono. Para el a
 
 ### ¿Cuánto cuesta?
 
-SubLive Pro comienza con un 3-day free trial, luego $2.99/month o $24.99/year. El uso gratis es de 10 minutos en total, luego 5 minutos por día (se reinicia a diario, nunca se acumula).
+SubLive Pro comienza con una prueba gratis de 3 días, luego $2.99/month o $24.99/year. El uso gratis es de 10 minutos en total, luego 5 minutos por día (se reinicia a diario, nunca se acumula).
