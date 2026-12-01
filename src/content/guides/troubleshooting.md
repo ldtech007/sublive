@@ -17,39 +17,39 @@ updated: "2026-12-01"
 
 SubLive translates audio. A paused video, a muted stream, or a silent scene produces no subtitles — there's nothing to translate.
 
-* Press play and turn the volume up
-* Wait for actual speech — music-only stretches produce nothing
+- Press play and turn the volume up
+- Wait for actual speech — music-only stretches produce nothing
 
 ### Step 1: Is the content DRM-protected?
 
 Protected (DRM) content may block audio sharing at the iOS level. If one app or video never produces subtitles while others do, this is the likely cause — and no setting in SubLive can override it.
 
-* Test with an unprotected video to confirm SubLive itself works
+- Test with an unprotected video to confirm SubLive itself works
 
 ### Step 2: Does the source language match?
 
 Recognition follows the source language you selected. Korean speech with the source set to Japanese will produce nothing useful.
 
-* Set the source to the language actually being spoken
-* The Apple engine doesn't auto-detect the source language — you choose it
-* Check the pair is one Apple supports
+- Set the source to the language actually being spoken
+- SubLive doesn't auto-detect the source language — you choose it
+- Check the pair is one Apple supports
 
 ### Step 3: Is the pack ready?
 
 If speech or translation resources aren't downloaded, Start is disabled or the pair can't run.
 
-* Confirm **“Speech Ready”** after **“Download Speech”**
-* Confirm **“Pack Ready”** after **“Download Pack”** / Check Pack
-* The first download needs internet — reconnect and finish it
+- Confirm **“Speech Ready”** after **“Download Speech”**
+- Confirm **“Pack Ready”** after **“Download Pack”** / Check Pack
+- The first download needs internet — reconnect and finish it
 
 ### Step 4: Is your free quota used up?
 
 Free use is 10 minutes total, then 5 minutes per day. When the day's 5 minutes are gone, subtitles stop until the quota resets the next day — unused minutes never accumulate, so they can't be saved up either.
 
-* SubLive Pro removes the minute limit: tap **“Unlock SubLive Pro”** or **“Start 3-Day Free Trial”**
-* For non-Pro users the paywall reappears on cold start and when the app returns to the foreground
+- SubLive Pro removes the minute limit: tap **“Unlock SubLive Pro”** or **“Start 3-Day Free Trial”**
+- For non-Pro users the paywall reappears on cold start and when the app returns to the foreground
 
-> **Still nothing?** Restart the session: stop translation, confirm Speech Ready and Pack Ready, re-select the language pair, tap “Start Translation”, and redo the system dialog step — Start Broadcast on iOS 26.4's picker (choose SubLive), or the native flow on iOS 27+.
+> **Still nothing?** Restart the session: stop translation, confirm Speech Ready and Pack Ready, re-select the language pair, tap “Start Translation”, and redo the system dialog step — pick SubLive in the system picker, then tap Start Broadcast and wait for the countdown.
 
 ## FAQ
 

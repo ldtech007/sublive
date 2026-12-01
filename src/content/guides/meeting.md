@@ -3,7 +3,7 @@ title: "Translate a live meeting or face-to-face conversation"
 scenario: "Microphone mode"
 category: "everyday"
 pair: "No share dialog"
-dek: "For people in the same room — a meeting, a class, a conversation while travelling — use Microphone mode. It listens through your iPhone's microphone, so there is no system share dialog and no broadcast picker."
+dek: "For people in the same room — a meeting, a class, a conversation while travelling — use Microphone mode. It listens through your iPhone's microphone, so there is no system share dialog."
 meta:
   - "⏱ 2 min read"
   - "3 steps"
@@ -18,29 +18,29 @@ updated: "2026-12-01"
 
 Start is enabled once the resources for your pair are installed:
 
-* Tap **“Download Speech”** → wait for **“Speech Ready”**
-* Tap **“Download Pack”** → wait for **“Pack Ready”**
+- Tap **“Download Speech”** → wait for **“Speech Ready”**
+- Tap **“Download Pack”** → wait for **“Pack Ready”**
 
 ### Step 1: Choose Microphone mode
 
 Select **“Microphone — Translate conversations around you”** and allow microphone access when iOS asks.
 
-* No system share dialog appears in this mode
-* No broadcast picker, no countdown
+- No system share dialog appears in this mode
+- No extra picker step, no countdown
 
 ### Step 2: Set the languages
 
 Set the source language to what the other person speaks and the target to your language.
 
-* The source must match the speech — the Apple engine doesn't detect it automatically
-* Switch the pair when the conversation switches speakers' languages
+- The source must match the speech — SubLive doesn't detect it automatically
+- Switch the pair when the conversation switches speakers' languages
 
 ### Step 3: Tap Start Translation and talk
 
 Tap **“Start Translation”** and put the phone between you. Translations appear under **“Live Translation”** and in the **“PiP”** window if you switch apps.
 
-* Closer to the speaker = cleaner recognition
-* What was said is kept in translation history (most recent 500 items)
+- Closer to the speaker = cleaner recognition
+- What was said is kept in translation history (most recent 500 items)
 
 > **Good to know:** SubLive doesn't label who is speaking — there are no speaker labels. If two languages alternate, change the source language when the speaker changes.
 
@@ -48,7 +48,7 @@ Tap **“Start Translation”** and put the phone between you. Translations appe
 
 ### How is this different from System Audio?
 
-System Audio captures other apps' audio and needs the iOS share/broadcast step. Microphone mode captures sound around you through the mic and needs no system dialog at all.
+System Audio captures other apps' audio and needs the iOS share step. Microphone mode captures sound around you through the mic and needs no system dialog at all.
 
 ### Does it work for phone calls?
 

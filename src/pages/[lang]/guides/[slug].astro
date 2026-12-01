@@ -1,0 +1,35 @@
+---
+import GuidePage from '../../../components/GuidePage.astro';
+import { getCollection } from 'astro:content';
+import { getDict } from '../../../i18n/index.ts';
+import { NON_EN_LANGS } from '../../../i18n/langs.ts';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  const paths = [];
+  for (const l of NON_EN_LANGS) {
+    for (const g of guides.filter((g) => g.slug.startsWith(l.code + '/'))) {
+      paths.push({ params: { lang: l.code, slug: g.slug.slice(l.code.length + 1) }, props: { guide: g } });
+    }
+  }
+  return paths;
+}
+
+const { lang } = Astro.params;
+const { guide } = Astro.props;
+const all = await getCollection('guides');
+const sameLang = all.filter((g) => g.slug.startsWith(lang + '/') && g.slug !== guide.slug);
+const enGuides = all.filter((g) => !g.slug.includes('/') && g.slug !== guide.slug);
+// Same-language guides first (same category, then the rest); fall back to
+// English guides if fewer than 3 exist in this language.
+const ordered = [...sameLang.filter((g) => g.data.category === guide.data.category),
+  ...sameLang.filter((g) => g.data.category !== guide.data.category),
+  ...enGuides.filter((g) => g.data.category === guide.data.category),
+  ...enGuides.filter((g) => g.data.category !== guide.data.category)];
+const related = ordered.slice(0, 3).map((g) => ({
+  slug: g.slug.includes('/') ? g.slug.slice(lang.length + 1) : g.slug,
+  data: g.data,
+}));
+const dict = getDict(lang);
+---
+<GuidePage lang={lang} dict={dict} guide={guide} related={related} />

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sublive.ldtiger.com/sitemap-index.xml

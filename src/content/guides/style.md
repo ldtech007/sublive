@@ -17,23 +17,23 @@ updated: "2026-12-01"
 
 Choose the subtitle display mode in SubLive's settings:
 
-* **Bilingual** — source line and translation together; best for language learning
-* **Translation-only** — just your language; the cleanest view
-* **Source-only** — just the recognised original text
+- **Bilingual** — source line and translation together; best for language learning
+- **Translation-only** — just your language; the cleanest view
+- **Source-only** — just the recognised original text
 
 ### Step 1: Set the text size
 
 Increase the subtitle size for small PiP windows or viewing at a distance; decrease it when the window shares the screen with a busy video.
 
-* Changes apply to the floating **“PiP”** window
-* You can also drag the PiP window itself to reposition it
+- Changes apply to the floating **“PiP”** window
+- You can also drag the PiP window itself to reposition it
 
 ### Step 2: Set the colours
 
 Pick text and background colours that contrast with what you watch — light text on a dark backing for bright scenes, or the reverse for dark ones.
 
-* High contrast matters more than matching the video
-* Your style choices carry across sessions
+- High contrast matters more than matching the video
+- Your style choices carry across sessions
 
 > **Learning a language?** Bilingual mode with a larger size turns every live into a reading exercise — source on top, translation underneath.
 
