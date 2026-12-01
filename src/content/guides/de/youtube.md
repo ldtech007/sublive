@@ -18,31 +18,31 @@ updated: "2026-12-01"
 
 „Start Translation“ wird erst aktiviert, wenn die Ressourcen für Ihr Paar auf dem Telefon sind:
 
-* Tippen Sie auf **„Download Speech“** → warten Sie auf **„Speech Ready“**
-* Tippen Sie auf **„Download Pack“** → warten Sie auf **„Pack Ready“**
+- Tippen Sie auf **„Download Speech“** → warten Sie auf **„Speech Ready“**
+- Tippen Sie auf **„Download Pack“** → warten Sie auf **„Pack Ready“**
 
 ### Schritt 1: Sprachen wählen & starten
 
 Wählen Sie **„System Audio — Translate video and app audio“**, stellen Sie die Quelle auf die gesprochene Sprache des Videos und das Ziel auf Ihre Sprache ein und tippen Sie dann auf **„Start Translation“**.
 
-* Beispiel: ein koreanisches Kochvideo → Koreanisch → Englisch
-* Die Ausgangssprache muss mit dem Ton übereinstimmen, und das Paar muss von Apple unterstützt werden
+- Beispiel: ein koreanisches Kochvideo → Koreanisch → Englisch
+- Die Ausgangssprache muss mit dem Ton übereinstimmen, und das Paar muss von Apple unterstützt werden
 
 ### Schritt 2: Im Systemdialog bestätigen
 
 Bestätigen Sie die Freigabe im iOS-Dialog.
 
-* iOS 26.4: Wählen Sie **SubLive** in der Systemauswahl und tippen Sie auf **„Übertragung starten“** — warten Sie dann den Countdown ab
-* iOS 27+: Bestätigen Sie die Freigabe direkt im Systemdialog
-* Es wird nur Ton erfasst — niemals Ihre Bildschirmbilder
+- iOS 26.4: Wählen Sie **SubLive** in der Systemauswahl und tippen Sie auf **„Übertragung starten“** — warten Sie dann den Countdown ab
+- iOS 27+: Bestätigen Sie die Freigabe direkt im Systemdialog
+- Es wird nur Ton erfasst — niemals Ihre Bildschirmbilder
 
 ### Schritt 3: Schließen & Ton abspielen
 
 Tippen Sie außerhalb des Dialogs, um ihn zu schließen, wechseln Sie zu YouTube und spielen Sie das Video ab. Die Untertitel schweben im **„PiP“**-Fenster.
 
-* Pausieren Sie das Video, pausieren auch die Untertitel — kein Ton, keine Untertitel
-* Spulen Sie zurück, und SubLive übersetzt den Teil beim erneuten Abspielen neu
-* Geschützte (DRM-)Videos können die Tonfreigabe vollständig blockieren
+- Pausieren Sie das Video, pausieren auch die Untertitel — kein Ton, keine Untertitel
+- Spulen Sie zurück, und SubLive übersetzt den Teil beim erneuten Abspielen neu
+- Geschützte (DRM-)Videos können die Tonfreigabe vollständig blockieren
 
 > **Warum das funktioniert, wenn die automatische Übersetzung es nicht tut:** YouTube übersetzt Untertiteldateien; SubLive übersetzt den Ton selbst, daher spielt eine fehlende CC-Spur keine Rolle.
 
