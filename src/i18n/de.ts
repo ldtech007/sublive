@@ -16,8 +16,9 @@
 // The demo subtitle lines ARE in this dict now (demoSubLong, demoSubLine2,
 // demoPrevSrc, demoPrevTgt) — shown under the English demo video and on the
 // preview card, and wired into HomePage.astro. The two preview-card slogans
-// (demoPrevSrc / demoPrevTgt) are fixed Chinese originals
-// ("离世界更近一点。" / "听见世界，理解彼此。") and are never localized.
+// (demoPrevSrc / demoPrevTgt) are fixed exactly as in the original app
+// screenshot — top line English ("A little closer to the world.") and
+// bottom line Chinese ("听见世界，理解彼此。") — and are never localized.
 
 export const dict = {
   // Page defaults (Layout falls back to these when a page passes no title).
@@ -83,7 +84,7 @@ export const dict = {
   // Demo subtitle lines (German lines shown under the English demo video).
   demoSubLong: "Spracherkennung und Übersetzung laufen direkt auf Ihrem iPhone — sie funktionieren auch offline, und Ihr Ton verlässt Ihr Gerät nie.",
   demoSubLine2: "Mit dieser Funktion verstehen Sie jedes Video in Echtzeit.",
-  demoPrevSrc: "离世界更近一点。",
+  demoPrevSrc: "A little closer to the world.",
   demoPrevTgt: "听见世界，理解彼此。",
 
   // Stats strip.
