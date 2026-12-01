@@ -3,7 +3,7 @@ title: "Traduire une réunion en direct ou une conversation en face à face"
 scenario: "Mode Microphone"
 category: "everyday"
 pair: "Aucune boîte de dialogue de partage"
-dek: "Pour les personnes dans la même pièce — une réunion, un cours, une conversation en voyage — utilisez le mode Microphone. Il écoute via le microphone de votre iPhone : aucune boîte de dialogue de partage système, aucun sélecteur de diffusion."
+dek: "Pour les personnes dans la même pièce — une réunion, un cours, une conversation en voyage — utilisez le mode Microphone. Il écoute via le microphone de votre iPhone : aucune boîte de dialogue de partage système, aucune étape de partage supplémentaire."
 meta:
   - "⏱ 2 min de lecture"
   - "3 étapes"
@@ -26,13 +26,13 @@ Le bouton Démarrer est activé une fois les ressources de votre paire installé
 Sélectionnez **“Microphone — Translate conversations around you”** et autorisez l'accès au microphone quand iOS vous le demande.
 
 * Aucune boîte de dialogue de partage système n'apparaît dans ce mode
-* Aucun sélecteur de diffusion, aucun compte à rebours
+* Aucune étape de partage, aucun compte à rebours
 
 ### Étape 2 : Réglez les langues
 
 Réglez la langue source sur celle que parle votre interlocuteur, et la langue cible sur la vôtre.
 
-* La langue source doit correspondre à ce qui est parlé — le moteur Apple ne la détecte pas automatiquement
+* La langue source doit correspondre à ce qui est parlé — SubLive ne détecte pas automatiquement la langue parlée
 * Changez de paire quand la conversation change de langue
 
 ### Étape 3 : Touchez Start Translation et parlez
