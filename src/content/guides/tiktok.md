@@ -18,31 +18,31 @@ updated: "2026-12-01"
 
 Set up before you join the LIVE so you don't miss the start:
 
-* Tap **“Download Speech”** → wait for **“Speech Ready”**
-* Tap **“Download Pack”** for the creator's language → your language → wait for **“Pack Ready”**
-* Start stays disabled until both are ready
+- Tap **“Download Speech”** → wait for **“Speech Ready”**
+- Tap **“Download Pack”** for the creator's language → your language → wait for **“Pack Ready”**
+- Start stays disabled until both are ready
 
 ### Step 1: Choose Languages & Start
 
 Choose **“System Audio — Translate video and app audio”** , set the source language to what the creator speaks and the target to your language, then tap **“Start Translation”**.
 
-* The source language must match the speech — SubLive doesn't auto-detect it
-* The pair must be supported by Apple
+- The source language must match the speech — SubLive doesn't auto-detect it
+- The pair must be supported by Apple
 
 ### Step 2: Confirm in System Dialog
 
 Confirm sharing in the iOS dialog.
 
-* On iOS 26.4, pick **SubLive** in the system picker, then tap **Start Broadcast**
-* On iOS 27+, pick **SubLive** in the system picker
-* Audio only — your screen is never saved or transmitted
+- On iOS 26.4, pick **SubLive** in the system picker, then tap **Start Broadcast**
+- On iOS 27+, pick **SubLive** in the system picker
+- Audio only — your screen is never saved or transmitted
 
 ### Step 3: Dismiss & Play Audio
 
 Tap outside the dialog to dismiss it, switch to TikTok, and join the LIVE. Subtitles float in the **“PiP”** window under **“Live Translation”**.
 
-* Place the PiP window at the top if gifts and comments fill the bottom
-* A paused or muted LIVE produces no subtitles
+- Place the PiP window at the top if gifts and comments fill the bottom
+- A paused or muted LIVE produces no subtitles
 
 > **Tip:** If the creator switches languages mid-LIVE, change the source language in SubLive to match — recognition follows the language you selected.
 
