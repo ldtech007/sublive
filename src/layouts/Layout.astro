@@ -13,6 +13,27 @@ const SITE_URL = 'https://sublive.ldtiger.com';
 // Canonical = this page's own URL; x-default points at the English version.
 const currentHref = alternates.find((a) => a.lang === lang)?.href ?? (prefix ? `${prefix}/` : '/');
 const enHref = alternates.find((a) => a.lang === 'en')?.href ?? '/';
+const canonicalUrl = `${SITE_URL}${currentHref}`;
+const ogImage = `${SITE_URL}/og-image.png`;
+const APP_STORE_URL = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871';
+const OG_LOCALES: Record<string, string> = {
+  en: 'en_US', ja: 'ja_JP', ko: 'ko_KR', es: 'es_ES', de: 'de_DE',
+  fr: 'fr_FR', 'pt-br': 'pt_BR', 'zh-tw': 'zh_TW', 'zh-cn': 'zh_CN',
+};
+const ogLocale = OG_LOCALES[lang] ?? 'en_US';
+const ogLocaleAlternates = LANGS.filter((l) => l.code !== lang).map((l) => OG_LOCALES[l.code]);
+// JSON-LD: no aggregateRating — SubLive has 0 ratings so far; rating must never be invented.
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'SubLive',
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'iOS 26.4 or later',
+  url: canonicalUrl,
+  downloadUrl: APP_STORE_URL,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  description: pageDescription,
+};
 ---
 <!doctype html>
 <html lang={info.htmlLang}>
@@ -22,11 +43,25 @@ const enHref = alternates.find((a) => a.lang === 'en')?.href ?? '/';
 <title>{pageTitle}</title>
 <meta name="description" content={pageDescription} />
 <link rel="icon" type="image/png" href="/app-icon.png" />
-<link rel="canonical" href={`${SITE_URL}${currentHref}`} />
+<link rel="canonical" href={canonicalUrl} />
 <link rel="alternate" hreflang="x-default" href={`${SITE_URL}${enHref}`} />
 {alternates.map((a) => (
   <link rel="alternate" hreflang={langByCode(a.lang).hreflang} href={`${SITE_URL}${a.href}`} />
 ))}
+<meta property="og:title" content={pageTitle} />
+<meta property="og:description" content={pageDescription} />
+<meta property="og:type" content="website" />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:image" content={ogImage} />
+<meta property="og:locale" content={ogLocale} />
+{ogLocaleAlternates.map((loc) => (
+  <meta property="og:locale:alternate" content={loc} />
+))}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={pageTitle} />
+<meta name="twitter:description" content={pageDescription} />
+<meta name="twitter:image" content={ogImage} />
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 <script is:inline>
 (function(){try{
   // First visit only: a stored choice always wins, and this never runs again.
