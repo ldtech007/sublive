@@ -27,14 +27,14 @@ Hazlo con Wi-Fi antes de la reunión: la primera descarga necesita internet.
 
 Selecciona **"System Audio — Translate video and app audio"**. Es el mismo modo que se usa para Weverse, TikTok y YouTube: capta el audio de otra app, solo audio, y nunca guarda ni transmite tu pantalla.
 
-* En iOS 27+, elige SubLive en el selector ScreenCaptureKit del sistema
-* En iOS 26.4, elige SubLive en el selector ReplayKit Broadcast y luego toca Start Broadcast
+* En iOS 27 o posterior, elige SubLive en el selector del sistema
+* En iOS 26.4, elige SubLive en el selector del sistema y luego toca Iniciar transmisión (Start Broadcast)
 
 ### Paso 2: Configura los idiomas y entra a la llamada
 
 Configura el idioma de origen según el idioma que se habla en la reunión y el de destino según el tuyo; por ejemplo, inglés (EE. UU.) → chino (simplificado). Luego abre Zoom y entra a la llamada.
 
-* El idioma de origen debe coincidir con lo que se habla: el motor de Apple no lo detecta automáticamente
+* El idioma de origen debe coincidir con lo que se habla: SubLive no detecta el idioma automáticamente
 * Si la reunión cambia de idioma, cambia el idioma de origen para que coincida
 * Un hablante en pausa o silenciado no genera subtítulos: los subtítulos solo siguen el audio en vivo
 
@@ -59,4 +59,4 @@ No: SubLive subtitula lo que escuchas. No habla por ti ni envía audio traducido
 
 ### ¿Cuánto cuesta?
 
-SubLive Pro comienza con un 3-day free trial, luego $2.99/month o $24.99/year. El uso gratis es de 10 minutos en total, luego 5 minutos por día (se reinicia a diario, nunca se acumula). Una reunión de 30 minutos consume más que la cuota gratis diaria: inicia la prueba antes de una llamada larga.
+SubLive Pro comienza con una prueba gratis de 3 días, luego $2.99/month o $24.99/year. El uso gratis es de 10 minutos en total, luego 5 minutos por día (se reinicia a diario, nunca se acumula). Una reunión de 30 minutos consume más que la cuota gratis diaria: inicia la prueba antes de una llamada larga.
