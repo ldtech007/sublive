@@ -17,20 +17,20 @@ updated: "2026-12-01"
 
 After a session, open the history view in SubLive to see what was translated, newest first.
 
-* History is capped at the **most recent 500 items** — older items roll off
-* Both System Audio and Microphone sessions land here
+- History is capped at the **most recent 500 items** — older items roll off
+- Both System Audio and Microphone sessions land here
 
 ### Step 1: Copy what you need
 
 Tap an item to copy its text — handy for a phrase you want to save, look up, or paste into notes.
 
-* Copy the source, the translation, or both, depending on the item
+- Copy the source, the translation, or both, depending on the item
 
 ### Step 2: Share it
 
 Use the share action on an item to send a translation to another app or person — a quote from a live, directions from a conversation, a line from a lecture.
 
-* Share before you pass 500 newer items if you want to keep it long-term
+- Share before you pass 500 newer items if you want to keep it long-term
 
 > **Remember the cap:** 500 items sounds like a lot until a long live fills it. Copy or share anything important soon after the session.
 
