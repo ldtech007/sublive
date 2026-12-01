@@ -30,7 +30,7 @@ SubLive에서 <strong>“System Audio — Translate video and app audio”</stro
 
 ### Step 2: 시스템 대화상자에서 확인하세요
 
-시스템 선택 화면이 나타나요. iOS 26.4에서는 화면에서 <strong>SubLive</strong>를 고르고 <strong>Start Broadcast</strong>를 누른 뒤 카운트다운이 끝날 때까지 기다리세요. iOS 27+에서는 화면에서 <strong>SubLive</strong>를 고르기만 하면 돼요.
+시스템 선택 화면이 나타나요. 시스템 선택 화면에서 <strong>SubLive</strong>를 고르고 <strong>Start Broadcast</strong>를 누른 뒤 카운트다운이 끝날 때까지 기다리세요.
 
 - SubLive는 오디오만 받아요. 화면은 절대 저장하거나 전송하지 않아요
 
@@ -55,7 +55,7 @@ SubLive에서 <strong>“System Audio — Translate video and app audio”</stro
 
 ### 어떤 iPhone이 필요한가요?
 
-iOS 26.4 이상이에요. iOS 26.4에서는 시스템 선택 화면에서 SubLive를 고르고 '브로드캐스트 시작'을 눌러야 하고, iOS 27+에서는 시스템 선택 화면에서 SubLive를 고르기만 하면 돼요.
+iOS 26.4 이상이에요. 시작 단계는 모든 버전에서 똑같아요. 시스템 선택 화면에서 SubLive를 고르고 「브로드캐스트 시작」을 누른 뒤 카운트다운을 기다리면 돼요.
 
 ### 요금은 얼마인가요?
 
