@@ -1,0 +1,53 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getCollection, getEntry } from 'astro:content';
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  return guides.map((g) => ({ params: { slug: g.slug }, props: { guide: g } }));
+}
+const { guide } = Astro.props;
+const { Content } = await guide.render();
+const all = await getCollection('guides');
+const related = [...all.filter((g) => g.slug !== guide.slug && g.data.category === guide.data.category),
+  ...all.filter((g) => g.slug !== guide.slug && g.data.category !== guide.data.category)].slice(0, 3);
+const APP_STORE = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871';
+---
+<Layout title={`${guide.data.title} — SubLive`} description={guide.data.dek}>
+<div class="view article article-page">
+<div class="wrap">
+<div class="crumb"><a class="back-btn" href="/#guides">← All guides</a></div>
+<div class="art-hero">
+<span class="pill">{guide.data.scenario}</span>
+<h1 style="margin-top:16px">{guide.data.title}</h1>
+<p class="dek">{guide.data.dek}</p>
+<div class="art-meta">{guide.data.meta.map((m) => <span class="tag">{m}</span>)}</div>
+</div>
+<Content />
+<div class="cta-card">
+<div>
+<h3>Try it on the next live</h3>
+<p>Start 3-Day Free Trial • Unlock SubLive Pro • iOS 26.4+</p>
+</div>
+<a class="btn btn-apple" href={APP_STORE} target="_blank" rel="noopener" style="background:#fff;color:#000">
+<span><small>Download on the</small><strong>App Store</strong></span>
+</a>
+</div>
+<h2 style="margin-top:28px">Keep reading</h2>
+<div class="guides" style="margin-top:14px">
+{related.map((g) => (
+<a class="guide-card" href={`/guides/${g.slug}`}>
+<span class={`guide-cover cover-${g.slug}`}>
+<span class="plat">{g.data.scenario}</span>
+<span class="big">{g.data.cardTitle}</span>
+</span>
+<span class="guide-body">
+<span class="meta-row">{g.data.meta.map((m, i) => (<><span>{m}</span>{i < g.data.meta.length - 1 && <span>•</span>}</>))}</span>
+<p>{g.data.cardDek}</p>
+<span class="read-link">Read the guide →</span>
+</span>
+</a>
+))}
+</div>
+</div>
+</div>
+</Layout>
