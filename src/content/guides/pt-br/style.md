@@ -17,23 +17,23 @@ updated: "2026-12-01"
 
 Escolha o modo de exibição das legendas nas configurações do SubLive:
 
-* **Bilíngue** — a frase original e a tradução juntas; o melhor para aprender idiomas
-* **Só tradução** — só o seu idioma; a visão mais limpa
-* **Só original** — só o texto original reconhecido
+- **Bilíngue** — a frase original e a tradução juntas; o melhor para aprender idiomas
+- **Só tradução** — só o seu idioma; a visão mais limpa
+- **Só original** — só o texto original reconhecido
 
 ### Passo 1: Ajuste o tamanho do texto
 
 Aumente o tamanho das legendas para janelas PiP pequenas ou para ver de longe; diminua quando a janela divide a tela com um vídeo cheio de detalhes.
 
-* As mudanças valem para a janela flutuante **“PiP”**
-* Você também pode arrastar a própria janela PiP para reposicioná-la
+- As mudanças valem para a janela flutuante **“PiP”**
+- Você também pode arrastar a própria janela PiP para reposicioná-la
 
 ### Passo 2: Ajuste as cores
 
 Escolha cores de texto e de fundo que contrastem com o que você assiste — texto claro sobre fundo escuro para cenas claras, ou o inverso para cenas escuras.
 
-* Alto contraste importa mais do que combinar com o vídeo
-* Suas escolhas de estilo valem para as próximas sessões
+- Alto contraste importa mais do que combinar com o vídeo
+- Suas escolhas de estilo valem para as próximas sessões
 
 > **Aprendendo um idioma?** O modo bilíngue com um tamanho maior transforma cada live em um exercício de leitura — original em cima, tradução embaixo.
 
