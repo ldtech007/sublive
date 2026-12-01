@@ -17,27 +17,27 @@ updated: "2026-12-01"
 
 在 iOS 26.4 上，開始 System Audio 要多一個步驟：
 
-* 在 SubLive 點按 **「Start Translation」**
-* 在系統選單中選擇 **SubLive**
-* 點按 **Start Broadcast**，等待倒數結束
-* 點按對話框外側將其關閉，切換 App 並播放音訊
+- 在 SubLive 點按 **「Start Translation」**
+- 在系統選單中選擇 **SubLive**
+- 點按 <strong>Start Broadcast</strong>，等待倒數結束
+- 點按對話框外側將其關閉，切換 App 並播放音訊
 
 ### Step 1: iOS 27+：步驟更直接
 
 在 iOS 27+ 上，開始的步驟更直接，不用再多選一次：
 
-* 在 SubLive 點按 **「Start Translation」**
-* 在系統選單中選擇 **SubLive**
-* 切換到你的 App 並播放影片或音訊，字幕會浮現在 PiP 視窗
+- 在 SubLive 點按 **「Start Translation」**
+- 在系統選單中選擇 **SubLive**
+- 切換到你的 App 並播放影片或音訊，字幕會浮現在 PiP 視窗
 
 ### Step 2: 兩個版本相同的地方
 
 其他部分在兩個版本上完全一樣：
 
-* 開始之前，**「Download Speech」** 與 **「Download Pack」** 都必須顯示 Ready
-* 擷取內容**僅限音訊**——畫面絕不會被儲存或傳送
-* 麥克風模式在兩個版本上都**不需要系統分享對話框**
-* 限制也相同：暫停的影片不會產生字幕、DRM 可能阻擋分享、來源語言必須相符、語言組合必須是 Apple 支援的組合
+- 開始之前，<strong>「Download Speech」</strong> 與 **「Download Pack」** 都必須顯示 Ready
+- 擷取內容<strong>僅限音訊</strong>——畫面絕不會被儲存或傳送
+- 麥克風模式在兩個版本上都<strong>不需要系統分享對話框</strong>
+- 限制也相同：暫停的影片不會產生字幕、DRM 可能阻擋分享、來源語言必須相符、語言組合必須是 Apple 支援的組合
 
 > **不確定自己是哪個版本？** 如果啟動 System Audio 時，系統選單要你先選擇 SubLive、再點「開始直播」，你走的是 iOS 26.4 的流程。如果直接確認就能開始，你就是 iOS 27+。
 
