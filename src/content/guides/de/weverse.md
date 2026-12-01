@@ -18,30 +18,30 @@ updated: "2026-12-01"
 
 „Start Translation“ bleibt deaktiviert, bis die Sprachressourcen bereit sind. Machen Sie das einmal, wenn möglich über WLAN:
 
-* Tippen Sie auf **„Download Speech“** → warten Sie auf **„Speech Ready“**
-* Tippen Sie auf **„Download Pack“** für Koreanisch → Ihre Sprache → warten Sie auf **„Pack Ready“**
+- Tippen Sie auf **„Download Speech“** → warten Sie auf **„Speech Ready“**
+- Tippen Sie auf **„Download Pack“** für Koreanisch → Ihre Sprache → warten Sie auf **„Pack Ready“**
 
 ### Schritt 1: Sprachen wählen & starten
 
 Wählen Sie in SubLive **„System Audio — Translate video and app audio“**, stellen Sie die Ausgangssprache auf Koreanisch und die Zielsprache auf Ihre Sprache ein und tippen Sie dann auf **„Start Translation“**.
 
-* Die Ausgangssprache muss mit dem übereinstimmen, was tatsächlich gesprochen wird — wählen Sie Koreanisch für ein koreanisches Live
-* Das Paar muss von Apple unterstützt werden
+- Die Ausgangssprache muss mit dem übereinstimmen, was tatsächlich gesprochen wird — wählen Sie Koreanisch für ein koreanisches Live
+- Das Paar muss von Apple unterstützt werden
 
 ### Schritt 2: Im Systemdialog bestätigen
 
 iOS zeigt seinen System-Freigabedialog. Bestätigen Sie die Freigabe.
 
-* Unter iOS 26.4 wählen Sie **SubLive** in der Systemauswahl und tippen dann auf **„Übertragung starten“** — warten Sie danach den Countdown ab
-* Ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog, ohne den zusätzlichen Auswahlschritt
-* SubLive empfängt nur Ton — Ihre Bildschirmbilder werden niemals gespeichert oder übertragen
+- Unter iOS 26.4 wählen Sie **SubLive** in der Systemauswahl und tippen dann auf **„Übertragung starten“** — warten Sie danach den Countdown ab
+- Ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog, ohne den zusätzlichen Auswahlschritt
+- SubLive empfängt nur Ton — Ihre Bildschirmbilder werden niemals gespeichert oder übertragen
 
 ### Schritt 3: Schließen & Ton abspielen
 
 Tippen Sie außerhalb des Dialogs, um ihn zu schließen, wechseln Sie zu Weverse und spielen Sie das Live ab. Die Untertitel schweben darüber im **„PiP“**-Fenster unter **„Live Translation“**.
 
-* Ein pausiertes Live erzeugt keine Untertitel — es gibt keinen Ton
-* Geschützte (DRM-)Inhalte können die Tonfreigabe blockieren
+- Ein pausiertes Live erzeugt keine Untertitel — es gibt keinen Ton
+- Geschützte (DRM-)Inhalte können die Tonfreigabe blockieren
 
 > **Gut zu wissen:** Das ist derselbe Ablauf wie bei TikTok und YouTube. Lernen Sie ihn einmal, und er funktioniert für den Ton jeder App.
 
