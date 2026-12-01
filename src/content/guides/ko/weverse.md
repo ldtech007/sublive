@@ -16,7 +16,7 @@ updated: "2026-12-01"
 
 ### Step 0: 시작하기 전에 다운로드를 끝내세요
 
-온디바이스 리소스가 준비되기 전에는 “Start Translation”이 비활성화돼 있어요. 한 번만 하면 되고, 가능하면 Wi-Fi에서 하세요.
+음성·번역 리소스가 준비되기 전에는 “Start Translation”이 비활성화돼 있어요. 한 번만 하면 되고, 가능하면 Wi-Fi에서 하세요.
 
 * **“Download Speech”**를 누르고 **“Speech Ready”**가 될 때까지 기다리세요
 * 한국어 → 내 언어 순서로 **“Download Pack”**을 누르고 **“Pack Ready”**가 될 때까지 기다리세요
@@ -26,14 +26,12 @@ updated: "2026-12-01"
 SubLive에서 **“System Audio — Translate video and app audio”**를 고르고, 원본 언어는 한국어, 대상 언어는 내 언어로 설정한 뒤 **“Start Translation”**을 누르세요.
 
 * 원본 언어가 실제로 말하는 언어와 일치해야 해요. 한국어 라이브라면 한국어를 고르세요
-* 언어 쌍은 Apple이 지원해야 해요
+* 언어 쌍은 지원되는 조합이어야 해요
 
 ### Step 2: 시스템 대화상자에서 확인하세요
 
-iOS 시스템 공유 대화상자가 나타나요. 공유를 확인하고 **Start Broadcast**를 누른 뒤 카운트다운이 끝날 때까지 기다리세요.
+시스템 선택 화면이 나타나요. iOS 26.4에서는 화면에서 **SubLive**를 고르고 **Start Broadcast**를 누른 뒤 카운트다운이 끝날 때까지 기다리세요. iOS 27+에서는 화면에서 **SubLive**를 고르기만 하면 돼요.
 
-* iOS 26.4에서는 ReplayKit Broadcast 선택 화면이에요. 선택 화면에서 **SubLive**를 고르세요
-* iOS 27+에서는 네이티브 ScreenCaptureKit 방식이 이 단계를 처리해요
 * SubLive는 오디오만 받아요. 화면은 절대 저장하거나 전송하지 않아요
 
 ### Step 3: 닫고 오디오를 재생하세요
@@ -49,16 +47,16 @@ iOS 시스템 공유 대화상자가 나타나요. 공유를 확인하고 **Star
 
 ### Weverse 라이브에 자막이 전혀 없어도 동작하나요?
 
-네. SubLive는 Apple의 온디바이스 음성·번역으로 오디오 자체를 번역하기 때문에 Weverse가 자막을 제공하는지 여부와 무관해요.
+네. SubLive는 오디오 자체를 듣고 번역하기 때문에 Weverse가 자막을 제공하는지 여부와 무관해요.
 
 ### 제 화면이 녹화되거나 업로드되나요?
 
-아니요. System Audio는 오디오만 가져와요. 화면은 절대 저장하거나 전송하지 않아요. 번역 추론은 첫 리소스 다운로드 이후 온디바이스에서 동작해요. 앱에는 Firebase Analytics가 포함되어 있어요.
+아니요. System Audio는 오디오만 가져와요. 화면은 절대 저장하거나 전송하지 않아요.
 
 ### 어떤 iPhone이 필요한가요?
 
-iOS 26.4 이상이에요. iOS 26.4에서는 System Audio가 ReplayKit Broadcast 방식을 쓰고, 네이티브 ScreenCaptureKit 방식은 iOS 27 이상이 필요해요.
+iOS 26.4 이상이에요. iOS 26.4에서는 시스템 선택 화면에서 SubLive를 고르고 '브로드캐스트 시작'을 눌러야 하고, iOS 27+에서는 시스템 선택 화면에서 SubLive를 고르기만 하면 돼요.
 
 ### 요금은 얼마인가요?
 
-SubLive Pro는 3-day free trial로 시작하고, 이후 $2.99/month 또는 $24.99/year예요. 무료 이용은 총 10분, 이후 하루 5분이에요(매일 초기화되며 누적되지 않아요).
+SubLive Pro는 3일 무료 체험으로 시작하고, 이후 $2.99/month 또는 $24.99/year예요. 무료 이용은 총 10분, 이후 하루 5분이에요(매일 초기화되며 누적되지 않아요).
