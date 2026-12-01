@@ -16,23 +16,23 @@ updated: "2026-12-01"
 
 ### Step 0: 온라인일 때 Download Speech를 하세요
 
-연결된 상태에서 필요할 원본 언어마다 **“Download Speech”**를 누르고 **“Speech Ready”**가 될 때까지 기다리세요.
+연결된 상태에서 필요할 원본 언어마다 <strong>“Download Speech”</strong>를 누르고 <strong>“Speech Ready”</strong>가 될 때까지 기다리세요.
 
-* 한 언어만 하지 말고, 필요한 원본 언어마다 해 주세요
-* 큰 다운로드는 Wi-Fi에서 더 빨라요
+- 한 언어만 하지 말고, 필요한 원본 언어마다 해 주세요
+- 큰 다운로드는 Wi-Fi에서 더 빨라요
 
 ### Step 1: 온라인일 때 Download Pack을 하세요
 
-사용할 언어 쌍마다 **“Download Pack”**(Check Pack)을 누르고 **“Pack Ready”**가 될 때까지 기다리세요.
+사용할 언어 쌍마다 **“Download Pack”**(Check Pack)을 누르고 <strong>“Pack Ready”</strong>가 될 때까지 기다리세요.
 
-* 팩 하나는 한 쌍의 한 방향만 커버해요. 양방향으로 바꿔 쓸 거면 두 방향 다 다운로드하세요
-* 팩이 준비되지 않은 쌍은 “Start Translation”이 비활성화된 채로 있어요
+- 팩 하나는 한 쌍의 한 방향만 커버해요. 양방향으로 바꿔 쓸 거면 두 방향 다 다운로드하세요
+- 팩이 준비되지 않은 쌍은 “Start Translation”이 비활성화된 채로 있어요
 
 ### Step 2: 오프라인으로 전환하고 번역하세요
 
 비행기 모드를 켜거나 신호가 끊겨도, SubLive는 이미 휴대폰에 있는 팩으로 계속 번역해요. System Audio 모드와 Microphone 모드 둘 다요.
 
-* 새 언어나 쌍은 다시 온라인이 되기 전에는 다운로드할 수 없어요
+- 새 언어나 쌍은 다시 온라인이 되기 전에는 다운로드할 수 없어요
 
 > **비행이나 여행 전날:** 전날 밤 SubLive를 열고, 사용할 쌍의 Download Speech와 Download Pack을 실행한 뒤 둘 다 Ready라고 표시되는지 확인하세요. 오프라인 준비는 그게 전부예요.
 
