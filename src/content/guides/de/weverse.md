@@ -16,7 +16,7 @@ updated: "2026-12-01"
 
 ### Schritt 0: Vor dem Start: Downloads abschließen
 
-„Start Translation“ bleibt deaktiviert, bis die On-Device-Ressourcen bereit sind. Machen Sie das einmal, wenn möglich über WLAN:
+„Start Translation“ bleibt deaktiviert, bis die Sprachressourcen bereit sind. Machen Sie das einmal, wenn möglich über WLAN:
 
 * Tippen Sie auf **„Download Speech“** → warten Sie auf **„Speech Ready“**
 * Tippen Sie auf **„Download Pack“** für Koreanisch → Ihre Sprache → warten Sie auf **„Pack Ready“**
@@ -30,10 +30,10 @@ Wählen Sie in SubLive **„System Audio — Translate video and app audio“**,
 
 ### Schritt 2: Im Systemdialog bestätigen
 
-iOS zeigt seinen System-Freigabedialog. Bestätigen Sie die Freigabe, tippen Sie auf **Start Broadcast** und warten Sie, bis der Countdown abgelaufen ist.
+iOS zeigt seinen System-Freigabedialog. Bestätigen Sie die Freigabe.
 
-* Unter iOS 26.4 ist das der ReplayKit-Broadcast-Picker — wählen Sie **SubLive** im Picker
-* Unter iOS 27+ übernimmt der native ScreenCaptureKit-Ablauf diesen Schritt
+* Unter iOS 26.4 wählen Sie **SubLive** in der Systemauswahl und tippen dann auf **„Übertragung starten“** — warten Sie danach den Countdown ab
+* Ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog, ohne den zusätzlichen Auswahlschritt
 * SubLive empfängt nur Ton — Ihre Bildschirmbilder werden niemals gespeichert oder übertragen
 
 ### Schritt 3: Schließen & Ton abspielen
@@ -49,15 +49,15 @@ Tippen Sie außerhalb des Dialogs, um ihn zu schließen, wechseln Sie zu Weverse
 
 ### Funktioniert das, wenn das Weverse-Live überhaupt keine Untertitel hat?
 
-Ja. SubLive übersetzt den Ton selbst mit Apples On-Device-Spracherkennung und -Übersetzung, es hängt also nicht davon ab, dass Weverse Untertitel bereitstellt.
+Ja. SubLive übersetzt den Ton selbst mit der Spracherkennung und Übersetzung auf Ihrem iPhone, es hängt also nicht davon ab, dass Weverse Untertitel bereitstellt.
 
 ### Wird mein Bildschirm aufgezeichnet oder hochgeladen?
 
-Nein. System Audio erfasst nur Ton — Bildschirmbilder werden niemals gespeichert oder übertragen. Die Übersetzungsberechnung läuft nach dem ersten Ressourcendownload auf dem Gerät; die App enthält allerdings Firebase Analytics.
+Nein. System Audio erfasst nur Ton — Bildschirmbilder werden niemals gespeichert oder übertragen. Die Übersetzung läuft nach dem ersten Download der Sprachressourcen direkt auf Ihrem iPhone.
 
 ### Welche iPhones braucht es?
 
-iOS 26.4 oder neuer. Unter iOS 26.4 nutzt System Audio den ReplayKit-Broadcast-Ablauf; der native ScreenCaptureKit-Ablauf braucht iOS 27 oder neuer.
+iOS 26.4 oder neuer. Unter iOS 26.4 wählen Sie SubLive zusätzlich in der Systemauswahl; ab iOS 27 bestätigen Sie die Freigabe direkt im Systemdialog.
 
 ### Was kostet es?
 
