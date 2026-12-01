@@ -18,21 +18,21 @@ updated: "2026-12-01"
 
 Quand vous êtes connecté, touchez **“Download Speech”** pour chaque langue source dont vous aurez besoin, et attendez **“Speech Ready”**.
 
-* Faites-le pour chaque langue source, pas seulement pour une seule
-* Les gros téléchargements sont plus rapides en Wi-Fi
+- Faites-le pour chaque langue source, pas seulement pour une seule
+- Les gros téléchargements sont plus rapides en Wi-Fi
 
 ### Étape 1 : En ligne : Download Pack
 
 Touchez **“Download Pack”** (Check Pack) pour chaque paire de langues que vous utiliserez, et attendez **“Pack Ready”**.
 
-* Un pack couvre un sens d'une paire — téléchargez les deux sens si vous comptez inverser
-* “Start Translation” reste désactivé pour les paires dont le pack n'est pas prêt
+- Un pack couvre un sens d'une paire — téléchargez les deux sens si vous comptez inverser
+- “Start Translation” reste désactivé pour les paires dont le pack n'est pas prêt
 
 ### Étape 2 : Passez hors ligne et traduisez
 
 Activez le mode Avion ou perdez le signal — SubLive continue de traduire avec les packs déjà présents sur le téléphone, en mode System Audio comme en mode Microphone.
 
-* Les nouvelles langues ou paires ne peuvent pas être téléchargées tant que vous n'êtes pas de nouveau en ligne
+- Les nouvelles langues ou paires ne peuvent pas être téléchargées tant que vous n'êtes pas de nouveau en ligne
 
 > **Avant un vol ou un voyage :** ouvrez SubLive la veille au soir, lancez Download Speech et Download Pack pour vos paires, et vérifiez que les deux affichent Ready. C'est toute la préparation hors ligne.
 
