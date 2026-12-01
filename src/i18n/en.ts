@@ -33,6 +33,8 @@ export const dict = {
   navGetApp: "Get the app",
   footerTagline: "SubLive - Live Video Subtitles • PiP Audio & Speech Translator • sublive.ldtiger.com",
   footerDownload: "Download on the App Store",
+  footerPrivacy: "Privacy Policy",
+  footerTerms: "Terms of Service",
 
   // App Store buttons (hero, pricing panel, guide CTA) share these two.
   appStoreAria: "Download SubLive on the App Store",
@@ -86,18 +88,18 @@ export const dict = {
   demoCaptionNote: "Recreated from SubLive's App Store preview screenshots: a developer keynote plays, bilingual subtitles appear in the floating PiP window, and the window drags to the top of the video — staying on screen over any app.",
 
   // Stats strip.
-  stat1Value: "11 → 21",
+  stat1Value: "11→21",
   stat1Label: "source languages recognised → target languages",
   stat2Value: "3 days",
   stat2Label: "free trial of SubLive Pro",
-  stat3Value: "10 min, then 5/day",
+  stat3Value: "10 min + 5/day",
   stat3Label: "free allowance — resets daily, never accumulates",
   stat4Value: "iOS 26.4+",
   stat4Label: "Needs iOS 26.4 or later",
 
   // How it works.
   howKicker: "How it works",
-  howTitle: "Set up once.<br/>Then press play.",
+  howTitle: "Set up once. Then press play.",
   howSub: "Before “Start Translation” is enabled, SubLive needs the speech and translation resources on your iPhone. Complete both downloads first — they need internet the first time, then work offline.",
   step1Title: "Download Speech",
   step1Text: "Tap <strong>“Download Speech”</strong> in SubLive and wait until it shows <strong>“Speech Ready”</strong>. This installs the speech-recognition resources for your source language.",
@@ -122,7 +124,7 @@ export const dict = {
 
   // Guides section.
   guidesKicker: "How-to guides",
-  guidesTitle: "Guides for how<br/>you actually use it",
+  guidesTitle: "Guides for how you actually use it",
   guidesSub: "Weverse, TikTok and YouTube all use the same generic System Audio flow — SubLive has no per-app integration with any of them. The other guides cover Microphone mode, offline use, subtitle styling, history, and troubleshooting.",
   filterAll: "All guides",
   filterVideo: "Video & LIVE",
@@ -138,7 +140,7 @@ export const dict = {
 
   // Pricing section.
   pricingKicker: "Languages, trial & pricing",
-  pricingTitle: "What the numbers<br/>actually mean",
+  pricingTitle: "What the numbers actually mean",
   langPanelTitle: "Languages, stated precisely",
   langPanelText: "“20 languages” is the app's interface language list — not the translation count. Speech recognition and translation have their own numbers:",
   fact1Value: "11",
@@ -153,9 +155,9 @@ export const dict = {
   langCheck3: "Download the speech resources and pack for your pair before starting",
   tryPanelTitle: "Try SubLive Pro",
   tryPanelText: "Requires iOS 26.4 or later. Tap <strong>“Start 3-Day Free Trial”</strong> on the paywall to begin, or <strong>“Unlock SubLive Pro”</strong> to subscribe.",
-  tryCheck1: "<strong>3-day free trial</strong> of SubLive Pro — then <strong>$2.99/month</strong> or <strong>$24.99/year</strong>",
+  tryCheck1: "<strong>3-day free trial</strong> of SubLive Pro — then <span style='white-space:nowrap'><strong>$2.99/month</strong> or <strong>$24.99/year</strong></span>",
   tryCheck2: "Free allowance: <strong>10 minutes total</strong> to start, then <strong>5 minutes per day</strong>",
-  tryCheck3: "The daily 5 minutes <strong>resets each day and never accumulates</strong> — unused minutes don't roll over",
+  tryCheck3: "Unused minutes <strong>don't carry over</strong> to the next day",
   tryCheck4: "For non-Pro users, the paywall <strong>reappears on cold start and when the app returns to the foreground</strong>",
   tryCheck5: "Cancel anytime in your iPhone's subscription settings",
   searchHint: "Search “SubLive - Live Video Subtitles” on the App Store • sublive.ldtiger.com",
