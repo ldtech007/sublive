@@ -144,7 +144,7 @@ export const dict = {
   fact2Label: "idiomas de destino para os quais você pode traduzir",
   fact3Value: "20",
   fact3Label: "idiomas da interface do próprio app",
-  recogLine: "Idiomas de origem reconhecidos: chinês (zh_CN), inglês EUA (en_US), inglês Reino Unido (en_GB), japonês (ja_JP), coreano (ko_KR), francês (fr_FR), alemão (de_DE), espanhol (es_ES), italiano (it_IT), português do Brasil (pt_BR), hindi (hi_IN).",
+  recogLine: "Idiomas de origem reconhecidos: chinês, inglês EUA, inglês Reino Unido, japonês, coreano, francês, alemão, espanhol, italiano, português do Brasil, hindi.",
   langCheck1: "O idioma de origem escolhido precisa ser o da fala",
   langCheck2: "Os pares de idiomas precisam estar entre os suportados",
   langCheck3: "Baixe os recursos de fala e o pacote do seu par antes de começar",
