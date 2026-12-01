@@ -32,8 +32,8 @@ Elige **“System Audio — Translate video and app audio”**, configura el ori
 
 Confirma el uso compartido en el diálogo de iOS, toca **Start Broadcast** y espera la cuenta regresiva.
 
-* iOS 26.4: elige **SubLive** en el selector ReplayKit Broadcast
-* iOS 27+: el flujo nativo ScreenCaptureKit se encarga
+* iOS 26.4: elige **SubLive** en el selector del sistema y toca **Iniciar transmisión** (Start Broadcast)
+* iOS 27 o posterior: este paso es directo, solo confirma el uso compartido en el diálogo del sistema
 * Solo se capta audio, nunca lo que ves en pantalla
 
 ### Paso 3: Cierra y reproduce el audio
@@ -54,8 +54,8 @@ Sí, siempre que iOS comparta el audio. Se aplican los mismos pasos de System Au
 
 ### ¿Se envía algo a un servidor para traducir?
 
-La inferencia de traducción es en el dispositivo, después de descargar los recursos de voz y traducción de primer uso (esa descarga necesita internet). La app incluye Firebase Analytics.
+No. La traducción se hace en tu teléfono, después de descargar los recursos de voz y traducción la primera vez (esa descarga necesita internet).
 
 ### ¿Cuánto cuesta?
 
-SubLive Pro comienza con un 3-day free trial, luego $2.99/month o $24.99/year. El uso gratis es de 10 minutos en total, luego 5 minutos por día (se reinicia a diario, nunca se acumula). Requiere iOS 26.4 o posterior.
+SubLive Pro comienza con una prueba gratis de 3 días, luego $2.99/month o $24.99/year. El uso gratis es de 10 minutos en total, luego 5 minutos por día (se reinicia a diario, nunca se acumula). Requiere iOS 26.4 o posterior.
