@@ -31,8 +31,8 @@ export const dict = {
 
   // App Store 按钮（首屏、价格区、指南 CTA 共用这两项）。
   appStoreAria: "在 App Store 下载 SubLive",
-  ctaDownloadSmall: "在",
-  ctaDownloadStrong: "App Store",
+  ctaDownloadSmall: "在 App Store",
+  ctaDownloadStrong: "下载",
 
   // 首屏。
   heroIconAlt: "SubLive App 图标——蓝紫渐变，带白色声波条和麦克风",
@@ -108,7 +108,7 @@ export const dict = {
   modeCardMicText: "通过 iPhone 麦克风收听会议和面对面交谈。不需要系统共享弹窗，也不用在系统菜单里选——允许麦克风权限后直接开始。",
 
   // System Audio 说明框。
-  noteTitle: "System Audio 能做什么、不能做什么——说清楚",
+  noteTitle: "System Audio 能做什么、不能做什么",
   noteBullet1: "它只采集<strong>其他 App 的音频</strong>。屏幕上的内容不会被保存或传输。",
   noteBullet2: "<strong>暂停的视频不会出字幕</strong>——没有音频，就没东西可翻译。",
   noteBullet3: "<strong>受保护（DRM）的内容可能会阻止音频共享</strong>，所以有些 App 和视频出不了字幕。",
@@ -156,9 +156,6 @@ export const dict = {
   searchHint: "在 App Store 搜索 “SubLive - Live Video Subtitles” • sublive.ldtiger.com",
 
   // 在手机上运行的说明框。
-  deviceTitle: "在手机上运行，但有几点要说清楚",
-  deviceBullet1: "语音识别和翻译都在<strong>你的手机上完成</strong>——但首次使用的语音和翻译资源要先下载下来，<strong>首次下载需要联网</strong>。",
-  deviceBullet2: "System Audio 是<strong>纯音频</strong>：SubLive 从不保存或传输你的画面。",
 
   // 指南页。
   guideBack: "← 所有指南",
