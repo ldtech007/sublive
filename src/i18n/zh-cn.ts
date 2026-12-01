@@ -87,7 +87,7 @@ export const dict = {
   stat3Value: "10 分钟，之后每天 5 分钟",
   stat3Label: "免费额度——每天重置，不累计",
   stat4Value: "iOS 26.4+",
-  stat4Label: "iOS 26.4 多一步选择，iOS 27 更直接",
+  stat4Label: "需要 iOS 26.4 或以上版本",
 
   // 使用方法。
   howKicker: "使用方法",
@@ -101,7 +101,7 @@ export const dict = {
   step3Text: "在下面选一种模式，选好语言，再点 <strong>“Start Translation”</strong>。字幕会出现在悬浮 <strong>“PiP”</strong> 窗口里，位于 <strong>“Live Translation”</strong> 下方。",
   modeCardSystemUi: "System Audio——翻译视频和 App 音频",
   modeCardSystemTitle: "System Audio",
-  modeCardSystemText: "采集其他 App 的音频——仅音频，绝不保存或传输你的画面。iOS 26.4：在系统菜单里选 SubLive，再点「开始直播」；iOS 27+：在系统菜单里选 SubLive 就行。具体步骤见下方每个视频指南。",
+  modeCardSystemText: "采集其他 App 的音频——仅音频，绝不保存或传输你的画面。在系统菜单里选 SubLive，再点「开始直播」，等倒计时结束。具体步骤见下方每个视频指南。",
   modeCardMicUi: "Microphone——翻译身边的对话",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "通过 iPhone 麦克风收听会议和面对面交谈。不需要系统共享弹窗，也不用在系统菜单里选——允许麦克风权限后直接开始。",
@@ -117,7 +117,7 @@ export const dict = {
   // 指南区。
   guidesKicker: "使用指南",
   guidesTitle: "按你真实的使用场景<br/>写的指南",
-  guidesSub: "Weverse、TikTok 和 YouTube 用的都是同一套通用 System Audio 流程——SubLive 没有针对其中任何一个 App 的专门集成。其他指南讲 Microphone 模式、离线使用、字幕样式、历史记录、故障排查，以及 iOS 26.4 和 iOS 27 的区别。",
+  guidesSub: "Weverse、TikTok 和 YouTube 用的都是同一套通用 System Audio 流程——SubLive 没有针对其中任何一个 App 的专门集成。其他指南讲 Microphone 模式、离线使用、字幕样式、历史记录和故障排查。",
   filterAll: "全部指南",
   filterVideo: "视频与直播",
   filterEveryday: "对话与离线",
