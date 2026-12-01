@@ -47,7 +47,6 @@ If speech or translation resources aren't downloaded, Start is disabled or the p
 Free use is 10 minutes total, then 5 minutes per day. When the day's 5 minutes are gone, subtitles stop until the quota resets the next day — unused minutes never accumulate, so they can't be saved up either.
 
 - SubLive Pro removes the minute limit: tap **“Unlock SubLive Pro”** or **“Start 3-Day Free Trial”**
-- For non-Pro users the paywall reappears on cold start and when the app returns to the foreground
 
 > **Still nothing?** Restart the session: stop translation, confirm Speech Ready and Pack Ready, re-select the language pair, tap “Start Translation”, and redo the system dialog step — pick SubLive in the system picker, then tap Start Broadcast and wait for the countdown.
 
