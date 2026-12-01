@@ -74,7 +74,7 @@ export const dict = {
   // Demo subtitle lines (Spanish subtitles shown under the English demo video).
   demoSubLong: "El reconocimiento de voz y la traducción funcionan directamente en tu teléfono: siguen funcionando sin conexión y tu audio nunca sale del dispositivo.",
   demoSubLine2: "Con esto puedes entender cualquier video en tiempo real.",
-  demoPrevSrc: "离世界更近一点。",
+  demoPrevSrc: "A little closer to the world.",
   demoPrevTgt: "听见世界，理解彼此。",
 
   // Stats strip.
