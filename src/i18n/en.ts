@@ -17,7 +17,8 @@
 // (EN_LONG / ZH_LONG / EN_LINE2 / ZH_LINE2 / ES_LINE2) and the preview-card
 // subtitle lines ("A little closer to the world." / "听见世界，理解彼此。").
 // Those are demo subtitle content, not UI strings, and stay hardcoded in the
-// demo script in HomePage.astro.
+// demo script in HomePage.astro. The four demo* keys below mirror those
+// hardcoded lines exactly, so the English demo is unchanged.
 
 export const dict = {
   // Page defaults (Layout falls back to these when a page passes no title).
@@ -49,16 +50,21 @@ export const dict = {
   heroMetaTrial: "3-day free trial",
   heroMetaIos: "iOS 26.4+",
   heroMetaPip: "Floating PiP window",
-  heroMetaOnDevice: "On-device Apple translation",
+  heroMetaOnDevice: "Runs on your iPhone",
   audioNoteBefore: "In System Audio mode, SubLive captures ",
   audioNoteStrong: "any app's audio",
   audioNoteAfter: " — audio only. It never saves or transmits your screen visuals. Paused video produces no subtitles, and protected (DRM) content may block audio sharing.",
 
   // Phone demo (labels only — subtitle lines stay hardcoded in the demo script).
+  // The four demo* keys mirror those hardcoded lines exactly.
+  demoSubLong: "把语音识别和翻译完全放在手机本地运行 不仅离线也能照常使用，而且音频数据完全不会上传到云端服务器，真正做到零延迟。",
+  demoSubLine2: "此功能可让您实时理解任何视频。",
+  demoPrevSrc: "A little closer to the world.",
+  demoPrevTgt: "听见世界，理解彼此。",
   demoAriaLabel: "SubLive demo recreated from the App Store preview screenshots",
   demoPipPairZh: "EN → ZH • Live Translation • PiP",
   demoPipPairEs: "EN → ES • Live Translation • PiP",
-  demoVidTitle: "Developer Keynote: Real-Time On-Device Speech & Neural Translation",
+  demoVidTitle: "Developer Keynote: Real-Time Speech & Translation",
   demoVidChan: "DevTalks Live",
   demoVidTags: "#AI #OnDevice #Tech",
   demoPrevHead: "Subtitles follow audio",
@@ -88,24 +94,24 @@ export const dict = {
   stat3Value: "10 min, then 5/day",
   stat3Label: "free allowance — resets daily, never accumulates",
   stat4Value: "iOS 26.4+",
-  stat4Label: "Broadcast flow • native flow needs iOS 27+",
+  stat4Label: "Extra picker step on iOS 26.4 • direct on iOS 27+",
 
   // How it works.
   howKicker: "How it works",
   howTitle: "Set up once.<br/>Then press play.",
-  howSub: "Before “Start Translation” is enabled, SubLive needs Apple's on-device resources on your iPhone. Complete both downloads first — they need internet the first time, then work offline.",
+  howSub: "Before “Start Translation” is enabled, SubLive needs the speech and translation resources on your iPhone. Complete both downloads first — they need internet the first time, then work offline.",
   step1Title: "Download Speech",
-  step1Text: "Tap <strong>“Download Speech”</strong> in SubLive and wait until it shows <strong>“Speech Ready”</strong>. This installs Apple's speech-recognition resources for your source language.",
+  step1Text: "Tap <strong>“Download Speech”</strong> in SubLive and wait until it shows <strong>“Speech Ready”</strong>. This installs the speech-recognition resources for your source language.",
   step2Title: "Download Pack",
-  step2Text: "Tap <strong>“Download Pack”</strong> (Check Pack) for your language pair and wait for <strong>“Pack Ready”</strong>. This is the Apple Translation language pack — Start stays disabled until it's ready.",
+  step2Text: "Tap <strong>“Download Pack”</strong> (Check Pack) for your language pair and wait for <strong>“Pack Ready”</strong>. This is the language pack for your pair — Start stays disabled until it's ready.",
   step3Title: "Start Translation",
   step3Text: "Pick a mode below, choose your languages, and tap <strong>“Start Translation”</strong>. Subtitles appear in the floating <strong>“PiP”</strong> window under <strong>“Live Translation”</strong>.",
   modeCardSystemUi: "System Audio — Translate video and app audio",
   modeCardSystemTitle: "System Audio",
-  modeCardSystemText: "Captures audio from other apps — audio only, never your screen visuals. On iOS 26.4 it uses the ReplayKit Broadcast flow; on iOS 27+ it uses the native ScreenCaptureKit flow. The exact steps are in every video guide below.",
+  modeCardSystemText: "Captures audio from other apps — audio only, never your screen visuals. On iOS 26.4, pick SubLive in the system picker, then tap Start Broadcast; on iOS 27+, pick SubLive in the system picker. The exact steps are in every video guide below.",
   modeCardMicUi: "Microphone — Translate conversations around you",
   modeCardMicTitle: "Microphone",
-  modeCardMicText: "Listens through your iPhone's microphone for meetings and face-to-face conversation. No system share dialog, no broadcast picker — just allow microphone access and start.",
+  modeCardMicText: "Listens through your iPhone's microphone for meetings and face-to-face conversation. No system share dialog — just allow microphone access and start.",
 
   // System Audio note-box.
   noteTitle: "What System Audio can and can't do — plainly",
@@ -137,12 +143,12 @@ export const dict = {
   langPanelTitle: "Languages, stated precisely",
   langPanelText: "“20 languages” is the app's interface language list — not the translation count. Speech recognition and translation have their own numbers:",
   fact1Value: "11",
-  fact1Label: "hardcoded source languages for recognition (Apple may offer a dynamic list at runtime)",
+  fact1Label: "source languages for recognition",
   fact2Value: "21",
   fact2Label: "target languages you can translate into",
   fact3Value: "20",
   fact3Label: "languages for the app's own interface",
-  recogLine: "Recognised source languages: Chinese (zh_CN), English US (en_US), English UK (en_GB), Japanese (ja_JP), Korean (ko_KR), French (fr_FR), German (de_DE), Spanish (es_ES), Italian (it_IT), Portuguese Brazil (pt_BR), Hindi (hi_IN).",
+  recogLine: "Recognised source languages: Chinese, English (US), English (UK), Japanese, Korean, French, German, Spanish, Italian, Portuguese (Brazil), Hindi.",
   langCheck1: "The source language you pick must match the speech",
   langCheck2: "Language pairs must be supported by Apple",
   langCheck3: "Download the speech resources and pack for your pair before starting",
@@ -155,12 +161,10 @@ export const dict = {
   tryCheck5: "Cancel anytime in your iPhone's subscription settings",
   searchHint: "Search “SubLive - Live Video Subtitles” on the App Store • sublive.ldtiger.com",
 
-  // On-device note-box.
-  deviceTitle: "On-device, with the honest details",
-  deviceBullet1: "Apple's speech recognition and translation run <strong>on-device</strong> — but only after the first-use speech and translation resources are downloaded, and <strong>that first download needs internet</strong>.",
+  // Device note-box.
+  deviceTitle: "Runs on your iPhone, plainly",
+  deviceBullet1: "Speech recognition and translation run <strong>on your iPhone</strong> — but only after the first-use speech and translation resources are downloaded, and <strong>that first download needs internet</strong>.",
   deviceBullet2: "System Audio is <strong>audio-only</strong>: SubLive never saves or transmits your screen visuals.",
-  deviceBullet3: "Optional Qwen local models are <strong>not included in the app download</strong> — they must be sideloaded separately and are roughly <strong>680 MB</strong>.",
-  deviceBullet4: "The app includes <strong>Firebase Analytics</strong>, so “nothing leaves the phone” would not be accurate — translation inference is on-device; analytics is present.",
 
   // Guide page.
   guideBack: "← All guides",
