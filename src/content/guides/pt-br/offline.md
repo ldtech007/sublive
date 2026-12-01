@@ -3,14 +3,14 @@ title: "Use o SubLive offline depois de baixar os pacotes de idiomas"
 scenario: "Uso offline"
 category: "everyday"
 pair: "Download Pack"
-dek: "O reconhecimento de fala e a tradução da Apple rodam no seu iPhone — depois que os recursos deles são baixados. O primeiro download precisa de internet; traduzir depois, não."
+dek: "O reconhecimento de fala e a tradução rodam no seu iPhone — depois que os recursos deles são baixados. O primeiro download precisa de internet; traduzir depois, não."
 meta:
   - "⏱ 2 min de leitura"
   - "3 passos"
   - "iOS 26.4+"
   - "Primeiro download precisa de internet"
 cardTitle: "Baixe os pacotes uma vez. Traduza offline."
-cardDek: "Depois do primeiro download, a fala e a tradução da Apple rodam no aparelho — sem conexão enquanto você traduz."
+cardDek: "Depois do primeiro download, a fala e a tradução rodam no aparelho — sem conexão enquanto você traduz."
 updated: "2026-12-01"
 ---
 
@@ -33,7 +33,6 @@ Toque em **“Download Pack”** (Check Pack) para cada par de idiomas que você
 Ligue o Modo Avião ou perca o sinal — o SubLive continua traduzindo com os pacotes já no celular, tanto no modo System Audio quanto no Microphone.
 
 * Idiomas ou pares novos só podem ser baixados quando você voltar a ter internet
-* Os modelos locais opcionais do Qwen são à parte: não vêm no download do app e precisam ser instalados separadamente (~680 MB)
 
 > **Antes de um voo ou viagem:** abra o SubLive na noite anterior, faça o Download Speech e o Download Pack dos seus pares e confirme que os dois dizem Ready. Essa é toda a configuração offline.
 
@@ -42,10 +41,6 @@ Ligue o Modo Avião ou perca o sinal — o SubLive continua traduzindo com os pa
 ### O SubLive é totalmente offline desde a primeira abertura?
 
 Não. Os recursos de fala e tradução do primeiro uso precisam ser baixados uma vez, e isso precisa de internet. Depois disso, a tradução roda offline no aparelho.
-
-### Os modelos Qwen vêm no download?
-
-Não. Os modelos locais do Qwen não fazem parte do download da App Store — precisam ser instalados à parte e ocupam cerca de 680 MB.
 
 ### Quanto custa?
 
