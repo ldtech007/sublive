@@ -93,7 +93,7 @@ export const dict = {
   stat3Value: "10 min, then 5/day",
   stat3Label: "free allowance — resets daily, never accumulates",
   stat4Value: "iOS 26.4+",
-  stat4Label: "Extra picker step on iOS 26.4 • direct on iOS 27+",
+  stat4Label: "Needs iOS 26.4 or later",
 
   // How it works.
   howKicker: "How it works",
@@ -107,7 +107,7 @@ export const dict = {
   step3Text: "Pick a mode below, choose your languages, and tap <strong>“Start Translation”</strong>. Subtitles appear in the floating <strong>“PiP”</strong> window under <strong>“Live Translation”</strong>.",
   modeCardSystemUi: "System Audio — Translate video and app audio",
   modeCardSystemTitle: "System Audio",
-  modeCardSystemText: "Captures audio from other apps — audio only, never your screen visuals. On iOS 26.4, pick SubLive in the system picker, then tap Start Broadcast; on iOS 27+, pick SubLive in the system picker. The exact steps are in every video guide below.",
+  modeCardSystemText: "Captures audio from other apps — audio only, never your screen visuals. Pick SubLive in the system picker, then tap Start Broadcast and wait for the countdown. The exact steps are in every video guide below.",
   modeCardMicUi: "Microphone — Translate conversations around you",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "Listens through your iPhone's microphone for meetings and face-to-face conversation. No system share dialog — just allow microphone access and start.",
@@ -123,7 +123,7 @@ export const dict = {
   // Guides section.
   guidesKicker: "How-to guides",
   guidesTitle: "Guides for how<br/>you actually use it",
-  guidesSub: "Weverse, TikTok and YouTube all use the same generic System Audio flow — SubLive has no per-app integration with any of them. The other guides cover Microphone mode, offline use, subtitle styling, history, troubleshooting, and the iOS 26.4 vs iOS 27 difference.",
+  guidesSub: "Weverse, TikTok and YouTube all use the same generic System Audio flow — SubLive has no per-app integration with any of them. The other guides cover Microphone mode, offline use, subtitle styling, history, and troubleshooting.",
   filterAll: "All guides",
   filterVideo: "Video & LIVE",
   filterEveryday: "Conversation & offline",
