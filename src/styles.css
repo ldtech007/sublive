@@ -34,8 +34,9 @@ header.site{position:sticky;top:0;z-index:40;background:color-mix(in srgb, var(-
 @media(max-width:720px){ .nav-links a.hide-m{display:none} .nav{padding:10px 0} }
 
 .hero{padding:28px 0 28px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
-.hero-copy{padding-top:6px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:stretch}
+.hero-copy{display:flex;flex-direction:column;justify-content:space-evenly;padding-top:0}
+.hero-copy h1,.hero-copy p.lead,.hero-copy .hero-meta{margin:0}
 @media(max-width:900px){ .hero-grid{grid-template-columns:1fr} .hero{padding-top:32px} }
 .hero-top{display:flex;align-items:center;gap:14px}
 .hero-icon{width:72px;height:72px;border-radius:18px;box-shadow:var(--shadow)}
