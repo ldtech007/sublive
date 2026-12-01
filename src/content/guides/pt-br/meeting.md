@@ -18,29 +18,29 @@ updated: "2026-12-01"
 
 O Start é liberado quando os recursos do seu par estão instalados:
 
-* Toque em **“Download Speech”** → aguarde **“Speech Ready”**
-* Toque em **“Download Pack”** → aguarde **“Pack Ready”**
+- Toque em **“Download Speech”** → aguarde **“Speech Ready”**
+- Toque em **“Download Pack”** → aguarde **“Pack Ready”**
 
 ### Passo 1: Escolha o modo Microphone
 
 Selecione **“Microphone — Translate conversations around you”** e permita o acesso ao microfone quando o iOS pedir.
 
-* Nenhum diálogo de compartilhamento do sistema aparece neste modo
-* Sem seletor de transmissão, sem contagem regressiva
+- Nenhum diálogo de compartilhamento do sistema aparece neste modo
+- Sem seletor de transmissão, sem contagem regressiva
 
 ### Passo 2: Ajuste os idiomas
 
 Ajuste o idioma de origem para o que a outra pessoa fala e o de destino para o seu idioma.
 
-* A origem precisa ser a da fala — o SubLive não detecta isso automaticamente
-* Troque o par quando a conversa mudar de idioma
+- A origem precisa ser a da fala — o SubLive não detecta isso automaticamente
+- Troque o par quando a conversa mudar de idioma
 
 ### Passo 3: Toque em Start Translation e converse
 
 Toque em **“Start Translation”** e coloque o celular entre vocês. As traduções aparecem em **“Live Translation”** e na janela **“PiP”**, se você trocar de app.
 
-* Mais perto de quem fala = reconhecimento mais limpo
-* O que foi dito fica no histórico de tradução (500 itens mais recentes)
+- Mais perto de quem fala = reconhecimento mais limpo
+- O que foi dito fica no histórico de tradução (500 itens mais recentes)
 
 > **Bom saber:** o SubLive não identifica quem está falando — não há rótulos de falante. Se dois idiomas se alternarem, mude o idioma de origem quando quem fala mudar.
 
