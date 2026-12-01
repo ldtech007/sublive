@@ -27,8 +27,7 @@ updated: "2026-12-02"
 
 <strong>“System Audio — Translate video and app audio”</strong>를 선택하세요. Weverse, TikTok, YouTube에 쓰는 것과 같은 모드예요. 다른 앱의 오디오를 가져오고, 오디오만 가져오며, 화면을 저장하거나 전송하지 않아요.
 
-- iOS 27+에서는 시스템 선택 화면에서 SubLive를 고르세요
-- iOS 26.4에서는 시스템 선택 화면에서 SubLive를 고른 뒤 Start Broadcast를 누르세요
+- 시스템 선택 화면에서 <strong>SubLive</strong>를 고르고 <strong>Start Broadcast</strong>를 누른 뒤 카운트다운이 끝날 때까지 기다리세요
 
 ### Step 2: 언어를 설정하고 회의에 참여하세요
 
