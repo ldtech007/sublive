@@ -25,7 +25,7 @@ const alternates = alternatesFor((l) => (l.path ? `/${l.path}/guides/${slug}/` :
 <h3>{dict.guideCtaTitle}</h3>
 <p>{dict.guideCtaText}</p>
 </div>
-<a class="btn btn-apple" href={APP_STORE} target="_blank" rel="noopener" aria-label={dict.appStoreAria} style="background:#fff;color:#000">
+<a class="btn btn-apple" href={APP_STORE} target="_blank" rel="noopener" aria-label={dict.appStoreAria} style="background:#fff;color:#000;border:1px solid #8A94A3">
 <span><small>{dict.ctaDownloadSmall}</small><strong>{dict.ctaDownloadStrong}</strong></span>
 </a>
 </div>
@@ -38,7 +38,7 @@ const alternates = alternatesFor((l) => (l.path ? `/${l.path}/guides/${slug}/` :
 <span class="big">{g.data.cardTitle}</span>
 </span>
 <span class="guide-body">
-<span class="meta-row">{g.data.meta.map((m, i) => (<><span>{m}</span>{i < g.data.meta.length - 1 && <span>•</span>}</>))}</span>
+<span class="meta-row">{g.data.meta.map((m) => (<span>{m}</span>))}</span>
 <p>{g.data.cardDek}</p>
 <span class="read-link">{dict.readGuide}</span>
 </span>
