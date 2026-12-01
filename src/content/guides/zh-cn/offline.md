@@ -16,23 +16,23 @@ updated: "2026-12-01"
 
 ### Step 0: 联网时：Download Speech
 
-在有网的时候，为每个会用到的源语言点 **“Download Speech”**，等它显示 **“Speech Ready”**。
+在有网的时候，为每个会用到的源语言点 <strong>“Download Speech”</strong>，等它显示 **“Speech Ready”**。
 
-* 每个源语言都要做一次，不只一个
-* 大文件用 Wi-Fi 下载更快
+- 每个源语言都要做一次，不只一个
+- 大文件用 Wi-Fi 下载更快
 
 ### Step 1: 联网时：Download Pack
 
-为每个会用到的语言对点 **“Download Pack”**（Check Pack），等它显示 **“Pack Ready”**。
+为每个会用到的语言对点 <strong>“Download Pack”</strong>（Check Pack），等它显示 **“Pack Ready”**。
 
-* 一个语言包只覆盖一个语言对的一个方向——如果会来回切换，两个方向都要下载
-* 语言包没就绪的语言对，“Start Translation” 一直是灰的
+- 一个语言包只覆盖一个语言对的一个方向——如果会来回切换，两个方向都要下载
+- 语言包没就绪的语言对，“Start Translation” 一直是灰的
 
 ### Step 2: 离线，继续翻译
 
 开飞行模式或没信号也没关系——只要语言包已经在手机上，SubLive 在 System Audio 和 Microphone 两种模式下都能继续翻译。
 
-* 新的语言或语言对要等联网后才能下载
+- 新的语言或语言对要等联网后才能下载
 
 > **坐飞机或出门之前：** 前一晚打开 SubLive，为你的语言对跑一遍 Download Speech 和 Download Pack，确认两项都显示 Ready。离线设置就这么多。
 
