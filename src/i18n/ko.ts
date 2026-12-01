@@ -150,7 +150,6 @@ export const dict = {
   tryCheck1: "<strong>3일 무료 체험</strong> — 이후 <span style='white-space:nowrap'><strong>$2.99/month</strong> 또는 <strong>$24.99/year</strong></span>",
   tryCheck2: "무료 이용 시간: 처음 <strong>총 10분</strong>, 이후 <strong>하루 5분</strong>",
   tryCheck3: "쓰지 않은 시간은 <strong>다음 날로 이월되지 않아요</strong>",
-  tryCheck4: "Pro가 아닌 사용자는 앱을 <strong>처음 실행할 때와 포그라운드로 돌아올 때마다 페이월이 다시 나타나요</strong>",
   tryCheck5: "iPhone 구독 설정에서 언제든 취소할 수 있어요",
   searchHint: "App Store에서 “SubLive - Live Video Subtitles” 검색 • sublive.ldtiger.com",
 
