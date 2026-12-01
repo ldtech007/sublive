@@ -78,7 +78,7 @@ export const dict = {
   // 演示视频下方的简体中文字幕行（视频本身是英文原声）。
   demoSubLong: "语音识别和翻译都在你的手机上完成——离线也能用，你的声音不会离开手机。",
   demoSubLine2: "有了它，任何视频都能实时看懂。",
-  demoPrevSrc: "离世界更近一点。",
+  demoPrevSrc: "A little closer to the world.",
   demoPrevTgt: "听见世界，理解彼此。",
 
   // 数据条。
