@@ -18,31 +18,31 @@ updated: "2026-12-01"
 
 “Start Translation” se activa solo cuando los recursos de tu par ya están en el teléfono:
 
-* Toca **“Download Speech”** → espera a que aparezca **“Speech Ready”**
-* Toca **“Download Pack”** → espera a que aparezca **“Pack Ready”**
+- Toca **“Download Speech”** → espera a que aparezca **“Speech Ready”**
+- Toca **“Download Pack”** → espera a que aparezca **“Pack Ready”**
 
 ### Paso 1: Elige los idiomas y Start
 
 Elige **“System Audio — Translate video and app audio”**, configura el origen en el idioma hablado del video y el destino en el tuyo, luego toca **“Start Translation”**.
 
-* Ejemplo: un video de cocina en coreano → coreano → inglés
-* El idioma de origen debe coincidir con el audio, y el par debe ser compatible con Apple
+- Ejemplo: un video de cocina en coreano → coreano → inglés
+- El idioma de origen debe coincidir con el audio, y el par debe ser compatible con Apple
 
 ### Paso 2: Confirma en el diálogo del sistema
 
 Confirma el uso compartido en el diálogo de iOS, toca **Start Broadcast** y espera la cuenta regresiva.
 
-* iOS 26.4: elige **SubLive** en el selector del sistema y toca **Iniciar transmisión** (Start Broadcast)
-* iOS 27 o posterior: este paso es directo, solo confirma el uso compartido en el diálogo del sistema
-* Solo se capta audio, nunca lo que ves en pantalla
+- iOS 26.4: elige **SubLive** en el selector del sistema y toca **Iniciar transmisión** (Start Broadcast)
+- iOS 27 o posterior: este paso es directo, solo confirma el uso compartido en el diálogo del sistema
+- Solo se capta audio, nunca lo que ves en pantalla
 
 ### Paso 3: Cierra y reproduce el audio
 
 Toca fuera del diálogo para cerrarlo, cambia a YouTube y reproduce el video. Los subtítulos flotan en la ventana **“PiP”**.
 
-* Pausa el video y los subtítulos también se pausan: sin audio, no hay subtítulos
-* Retrocede y SubLive vuelve a traducir esa parte cuando se reproduzca de nuevo
-* Los videos protegidos (DRM) pueden bloquear por completo el uso compartido de audio
+- Pausa el video y los subtítulos también se pausan: sin audio, no hay subtítulos
+- Retrocede y SubLive vuelve a traducir esa parte cuando se reproduzca de nuevo
+- Los videos protegidos (DRM) pueden bloquear por completo el uso compartido de audio
 
 > **Por qué funciona cuando la traducción automática no:** YouTube traduce archivos de subtítulos; SubLive traduce el sonido mismo, así que no importa que falte la pista CC.
 
