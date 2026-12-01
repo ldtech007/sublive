@@ -27,6 +27,8 @@ export const dict = {
   navGetApp: "下载 App",
   footerTagline: "SubLive - Live Video Subtitles • PiP Audio & Speech Translator • sublive.ldtiger.com",
   footerDownload: "在 App Store 下载",
+  footerPrivacy: "隐私政策",
+  footerTerms: "服务条款",
 
   // App Store 按钮（首屏、价格区、指南 CTA 共用这两项）。
   appStoreAria: "在 App Store 下载 SubLive",
@@ -80,18 +82,18 @@ export const dict = {
   demoPrevTgt: "听见世界，理解彼此。",
 
   // 数据条。
-  stat1Value: "11 → 21",
+  stat1Value: "11→21",
   stat1Label: "可识别的源语言 → 可翻译成的目标语言",
   stat2Value: "3 天",
   stat2Label: "SubLive Pro 免费试用",
-  stat3Value: "10 分钟，之后每天 5 分钟",
+  stat3Value: "10 分钟＋每日 5 分",
   stat3Label: "免费额度——每天重置，不累计",
   stat4Value: "iOS 26.4+",
   stat4Label: "需要 iOS 26.4 或以上版本",
 
   // 使用方法。
   howKicker: "使用方法",
-  howTitle: "设置一次。<br/>之后按播放就行。",
+  howTitle: "设置一次。之后按播放就行。",
   howSub: "在 “Start Translation” 可用之前，需要先下载好语音和翻译资源。请先完成下面两项下载——首次下载需要联网，之后离线也能用。",
   step1Title: "Download Speech",
   step1Text: "在 SubLive 里点 <strong>“Download Speech”</strong>，等它显示 <strong>“Speech Ready”</strong>。这一步会下载你源语言的语音识别资源。",
@@ -116,7 +118,7 @@ export const dict = {
 
   // 指南区。
   guidesKicker: "使用指南",
-  guidesTitle: "按你真实的使用场景<br/>写的指南",
+  guidesTitle: "按你真实的使用场景写的指南",
   guidesSub: "Weverse、TikTok 和 YouTube 用的都是同一套通用 System Audio 流程——SubLive 没有针对其中任何一个 App 的专门集成。其他指南讲 Microphone 模式、离线使用、字幕样式、历史记录和故障排查。",
   filterAll: "全部指南",
   filterVideo: "视频与直播",
@@ -132,7 +134,7 @@ export const dict = {
 
   // 价格区。
   pricingKicker: "语言、试用与价格",
-  pricingTitle: "这些数字<br/>到底是什么意思",
+  pricingTitle: "这些数字到底是什么意思",
   langPanelTitle: "语言数量，说准确一点",
   langPanelText: "“20 种语言”指的是 App 的界面语言数量，不是翻译语种数。语音识别和翻译各有自己的数字：",
   fact1Value: "11",
@@ -147,9 +149,9 @@ export const dict = {
   langCheck3: "开始之前，先为你的语言对下载好语音资源和语言包",
   tryPanelTitle: "试用 SubLive Pro",
   tryPanelText: "需要 iOS 26.4 或更高版本。在付费墙上点 <strong>「开始 3 天免费试用」</strong>开始试用，或点 <strong>“Unlock SubLive Pro”</strong> 直接订阅。",
-  tryCheck1: "<strong>3 天免费试用</strong>：SubLive Pro 免费试用 3 天，之后 <strong>$2.99/month</strong> 或 <strong>$24.99/year</strong>",
+  tryCheck1: "<strong>3 天免费试用</strong>：SubLive Pro 免费试用 3 天，之后 <span style='white-space:nowrap'><strong>$2.99/month</strong> 或 <strong>$24.99/year</strong></span>",
   tryCheck2: "免费额度：先给 <strong>10 分钟</strong>，之后<strong>每天 5 分钟</strong>",
-  tryCheck3: "每天的 5 分钟<strong>每天重置，不累计</strong>——没用完的分钟不会留到第二天",
+  tryCheck3: "没用完的分钟<strong>不会留到第二天</strong>",
   tryCheck4: "非 Pro 用户每次冷启动、以及 App 回到前台时，付费墙会<strong>再次弹出</strong>",
   tryCheck5: "随时可以在 iPhone 的订阅设置里取消",
   searchHint: "在 App Store 搜索 “SubLive - Live Video Subtitles” • sublive.ldtiger.com",
