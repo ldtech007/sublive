@@ -38,7 +38,7 @@ export const dict = {
   // 首屏。
   heroIconAlt: "SubLive App 图标——蓝紫渐变，带白色声波条和麦克风",
   heroPill: "LIVE • iPhone 悬浮 PiP 字幕",
-  heroTitle: "随译 SubLive",
+  heroTitle: "随译 SubLive — 为 iPhone 上的任何视频提供实时字幕",
   heroAppStoreName: "App Store：“SubLive - Live Video Subtitles”• PiP Audio & Speech Translator",
   heroLead: "任何视频或语音，都能实时出字幕、实时翻译。悬浮画中画窗口让你切换到其他 App 时也能继续翻译！",
   heroCtaGuides: "查看指南 ↓",
