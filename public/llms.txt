@@ -49,6 +49,7 @@ The site is available in 9 languages: English (https://sublive.ldtiger.com/), Ja
 - Translate a live meeting or face-to-face conversation: https://sublive.ldtiger.com/guides/meeting/
 - How to translate a TikTok LIVE on iPhone in real time: https://sublive.ldtiger.com/guides/tiktok/
 - How to translate a Weverse live on iPhone in real time: https://sublive.ldtiger.com/guides/weverse/
+- Watch a K-drama with no subtitles on iPhone: https://sublive.ldtiger.com/guides/kdrama/
 - How to translate a YouTube video with no captions on iPhone: https://sublive.ldtiger.com/guides/youtube/
 - Use SubLive offline after downloading language packs: https://sublive.ldtiger.com/guides/offline/
 - Change subtitle style, size and colours: https://sublive.ldtiger.com/guides/style/
