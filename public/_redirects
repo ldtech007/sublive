@@ -1,0 +1,6 @@
+# Verification files must return 200 at their exact .html URLs.
+# Cloudflare Pages 308-redirects *.html to the extensionless URL, which
+# Baidu's file verification does not follow. Rewrite (200) instead.
+# (Google follows redirects so it verified fine; Bing/Baidu do not.)
+/baidu_verify_codeva-9ksTJ7HSip.html /baidu_verify_codeva-9ksTJ7HSip 200
+/google666f372065753702.html /google666f372065753702 200
