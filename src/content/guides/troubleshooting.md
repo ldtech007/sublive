@@ -3,7 +3,7 @@ title: "No subtitles appearing? Five checks, in order"
 scenario: "Troubleshooting"
 category: "help"
 pair: "Pack & quota"
-dek: "Almost every “it's not working” case is one of these five: the video is paused, the content is DRM-protected, the source language is wrong, the pack isn't ready, or the free quota is used up."
+dek: "No subtitles? Check these five in order: paused video, DRM-protected content, wrong source language, language pack not ready, or free quota used up."
 meta:
   - "⏱ 2 min read"
   - "5 checks"
