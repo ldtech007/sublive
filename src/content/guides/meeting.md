@@ -1,9 +1,9 @@
 ---
-title: "Translate a live meeting or face-to-face conversation"
+title: "Translate a live meeting or face-to-face chat"
 scenario: "Microphone mode"
 category: "everyday"
 pair: "No share dialog"
-dek: "For people in the same room — a meeting, a class, a conversation while travelling — use Microphone mode. It listens through your iPhone's microphone, so there is no system share dialog."
+dek: "In the same room — a meeting, a class, a chat while travelling — use Microphone mode. It listens through your iPhone's microphone, no share dialog."
 meta:
   - "⏱ 2 min read"
   - "3 steps"
