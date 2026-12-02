@@ -21,7 +21,7 @@ const jsonLdExtra = [
 <Layout lang={lang} title={`${guide.data.title} — SubLive`} description={guide.data.dek} alternates={alternates} jsonLdExtra={jsonLdExtra}>
 <div class="view article article-page">
 <div class="wrap">
-<div class="crumb"><a class="back-btn" href={`${prefix}/#guides`} onclick={`try{sessionStorage.setItem('sublive-return-guide','${slug}')}catch(e){}`}>{dict.guideBack}</a></div>
+<div class="crumb"><a class="back-btn" href={`${prefix}/`} onclick={`try{sessionStorage.setItem('sublive-return-guide','${slug}')}catch(e){}`}>{dict.guideBack}</a></div>
 <div class="art-hero">
 <span class="pill">{guide.data.scenario}</span>
 <h1 style="margin-top:16px">{guide.data.title}</h1>
