@@ -1,9 +1,9 @@
 ---
-title: "SubLive vs Hono: which live subtitles app for iPhone?"
+title: "SubLive vs Hono: live subtitles on iPhone"
 scenario: "Compare • iPhone"
 category: "compare"
 pair: "SubLive vs Hono"
-dek: "Both put live translated subtitles over any iPhone app. Hono adds screen translation and earbuds; SubLive costs less per month."
+dek: "Both apps float live translated subtitles over any iPhone app. Hono adds screen text and earbuds; SubLive costs less each month."
 meta:
   - "⏱ 3 min read"
   - "Comparison"
@@ -26,15 +26,14 @@ SubLive and Hono Translate do the same core job: live translated subtitles float
 | Free trial | 3 days | 7 days (yearly plan) |
 | Free use | 10 minutes, then 5 minutes a day | Free to try; no minute limit published |
 | US App Store rating | 0 ratings | 4.7 stars, 56 ratings |
-| Current version | 1.3 | 1.3.3 |
+| Current version | 1.3 | 1.3.3 (updated Nov 29, 2026) |
 | Needs iOS | 26.4 or later | 26.0 or later |
 | On-device translation | Yes — fully on-device, works offline after setup | Yes — on-device; Sound may translate text online while a language pack downloads |
 | Languages | 11 in, 21 out | 14 in, 20 out |
 | Screen text translation | No | Yes — Screen mode translates text on screen |
 | Live translation in earbuds | No | Yes — since v1.3.0, any earbuds |
 | Transcripts | 500-item history on your phone | Premium feature |
-| Updates | v1.3 | About every 2 days |
-| Chart rank | Not in the charts (0 US ratings) | Top Grossing (Reference) #39 in Japan, #22 in South Korea |
+| Chart rank | Not in the charts (0 US ratings) | Top Grossing (Reference) #37 in Japan, #26 in South Korea |
 | Weverse lives | Yes — same System Audio flow as any app | Yes — listed in its tested apps |
 
 Sources: Hono's facts come from [honoapps.com](https://honoapps.com/honotranslate/) and its [US App Store listing](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6799000160); chart ranks from [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6799000160). All checked 2026-12-02. SubLive's facts are from SubLive's own App Store listing and site.
@@ -48,7 +47,6 @@ Hono does several things SubLive does not — and if any of these is what you ne
 - **Older iOS:** it needs iOS 26.0, so iPhones that cannot yet run SubLive (26.4+) can run Hono.
 - **Proof:** 56 US ratings at 4.7 stars and top-grossing chart ranks in Japan and South Korea. SubLive has 0 US ratings.
 - **Lifetime purchase:** pay $49.99 once, no subscription. SubLive has no lifetime option.
-- **Update pace:** a new version about every 2 days.
 
 ## What we will not do
 
