@@ -4,6 +4,7 @@ import HomePage from '../components/HomePage.astro';
 import { getCollection } from 'astro:content';
 import { getDict } from '../i18n/index.ts';
 import { alternatesFor } from '../i18n/langs.ts';
+import { faqPageJsonLd } from '../lib/faq.ts';
 
 // English guides only: top-level files (a translated guide lives at
 // src/content/guides/<lang>/<slug>.md and has a 'ja/zoom'-style slug).
@@ -23,6 +24,6 @@ const normalized = guides.map((g) => ({ slug: g.slug, data: g.data, isNew: isNew
 const dict = getDict('en');
 const alternates = alternatesFor((l) => (l.path ? `/${l.path}/` : '/'));
 ---
-<Layout lang="en" title={dict.defaultTitle} description={dict.defaultDescription} alternates={alternates}>
+<Layout lang="en" title={dict.defaultTitle} description={dict.defaultDescription} alternates={alternates} jsonLdExtra={[faqPageJsonLd(dict)].filter(Boolean)}>
   <HomePage lang="en" dict={dict} guides={normalized} />
 </Layout>

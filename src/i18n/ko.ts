@@ -155,6 +155,21 @@ export const dict = {
   guideCtaTitle: "다음 라이브에서 바로 써 보세요",
   guideCtaText: "3일 무료 체험 시작 • Unlock SubLive Pro • iOS 26.4+",
   guideKeepReading: "계속 읽기",
+
+  // Homepage FAQ.
+  faqTitle: "자주 묻는 질문",
+  faqQ1: "무료로 얼마나 사용할 수 있나요?",
+  faqA1: "처음에 총 10분을 무료로 사용할 수 있습니다. 그 뒤로는 매일 5분씩 무료로 제공됩니다. 쓰지 않은 시간은 다음 날로 이월되지 않습니다.",
+  faqQ2: "무료 체험은 어떻게 되나요?",
+  faqA2: "SubLive Pro는 3일 무료 체험으로 시작합니다. 체험이 끝나면 월 $2.99 또는 연 $24.99입니다. 해지는 iPhone 설정의 구독 메뉴에서 언제든 할 수 있습니다.",
+  faqQ3: "음성이 업로드되나요?",
+  faqA3: "아니요. 음성 인식과 번역은 모두 사용자의 iPhone 안에서 처리됩니다. 음성이 기기 밖으로 나가지 않습니다. System Audio는 다른 앱의 소리만 가져오며, 화면이 저장되거나 전송되지 않습니다.",
+  faqQ4: "어떤 언어를 지원하나요?",
+  faqA4: "음성 인식은 11개 언어, 번역은 21개 언어를 지원합니다. 앱 화면 언어는 20개 언어 중에서 고를 수 있습니다.",
+  faqQ5: "어떤 iPhone·iOS 버전이 필요한가요?",
+  faqA5: "iOS 26.4 이상이 필요합니다.",
+  faqQ6: "Zoom 회의나 숏드라마에도 사용할 수 있나요?",
+  faqA6: "네. System Audio 모드는 Zoom, Teams, Google Meet 같은 회의 앱은 물론, 다른 앱의 숏드라마나 동영상에도 사용할 수 있습니다. 같은 방에서 직접 대화할 때는 Microphone 모드를 사용하세요.",
 };
 
 export type Dict = typeof dict;

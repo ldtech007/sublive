@@ -160,6 +160,21 @@ export const dict = {
   guideCtaTitle: "下一场直播就试试",
   guideCtaText: "开始 3 天免费试用 • Unlock SubLive Pro • iOS 26.4+",
   guideKeepReading: "继续阅读",
+
+  // Homepage FAQ.
+  faqTitle: "常见问题",
+  faqQ1: "免费能用多久？",
+  faqA1: "一开始总共有 10 分钟免费，之后每天有 5 分钟免费，没用完的分钟数不会累积到第二天。",
+  faqQ2: "免费试用是怎么算的？",
+  faqA2: "SubLive Pro 一开始有 3 天免费试用，试用结束后是每月 $2.99 或每年 $24.99，随时都可以在 iPhone 的订阅设置里取消。",
+  faqQ3: "SubLive 会上传我的声音吗？",
+  faqA3: "不会。语音识别和翻译都在你的 iPhone 上完成，声音不会离开设备。System Audio 只抓其他 App 的声音，不会保存或传送你的画面。",
+  faqQ4: "支持哪些语言？",
+  faqA4: "语音识别支持 11 种语言，翻译目标有 21 种，App 界面有 20 种语言可选。",
+  faqQ5: "需要哪款 iPhone 或哪个 iOS 版本？",
+  faqA5: "需要 iOS 26.4 或以上版本。",
+  faqQ6: "Zoom 开会或追短剧也能用吗？",
+  faqA6: "可以。System Audio 模式适用于 Zoom、Teams、Google Meet 等会议 App，也适用于其他 App 里的短剧和视频；如果是在同一个房间面对面说话，改用 Microphone 模式。",
 };
 
 export type Dict = typeof dict;

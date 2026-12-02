@@ -4,6 +4,7 @@ import HomePage from '../../components/HomePage.astro';
 import { getCollection } from 'astro:content';
 import { getDict } from '../../i18n/index.ts';
 import { NON_EN_LANGS, alternatesFor } from '../../i18n/langs.ts';
+import { faqPageJsonLd } from '../../lib/faq.ts';
 
 export async function getStaticPaths() {
   return NON_EN_LANGS.map((l) => ({ params: { lang: l.code } }));
@@ -30,6 +31,6 @@ const normalized = guides.map((g) => ({ slug: g.slug.slice(lang.length + 1), dat
 const dict = getDict(lang);
 const alternates = alternatesFor((l) => (l.path ? `/${l.path}/` : '/'));
 ---
-<Layout lang={lang} title={dict.defaultTitle} description={dict.defaultDescription} alternates={alternates}>
+<Layout lang={lang} title={dict.defaultTitle} description={dict.defaultDescription} alternates={alternates} jsonLdExtra={[faqPageJsonLd(dict)].filter(Boolean)}>
   <HomePage lang={lang} dict={dict} guides={normalized} />
 </Layout>

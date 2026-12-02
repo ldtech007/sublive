@@ -152,6 +152,21 @@ export const dict = {
   guideCtaTitle: "Essayez-le au prochain live",
   guideCtaText: "Commencer l'essai gratuit de 3 jours • Unlock SubLive Pro • iOS 26.4+",
   guideKeepReading: "Continuer la lecture",
+
+  // Homepage FAQ.
+  faqTitle: "Questions fréquentes",
+  faqQ1: "Combien puis-je utiliser gratuitement ?",
+  faqA1: "Vous avez 10 minutes gratuites au total. Ensuite, 5 minutes gratuites chaque jour — les minutes non utilisées ne sont pas reportées au lendemain.",
+  faqQ2: "Comment fonctionne l'essai gratuit ?",
+  faqA2: "SubLive Pro commence par un essai gratuit de 3 jours. Ensuite, c'est $2.99 par mois ou $24.99 par an. Vous pouvez résilier à tout moment dans les réglages d'abonnement de votre iPhone.",
+  faqQ3: "Est-ce que SubLive envoie mon audio quelque part ?",
+  faqA3: "Non. La reconnaissance vocale et la traduction se font entièrement sur votre iPhone : votre audio ne quitte jamais l'appareil. System Audio ne capte que le son des autres apps ; votre écran n'est ni enregistré ni envoyé.",
+  faqQ4: "Quelles langues sont prises en charge ?",
+  faqA4: "La reconnaissance vocale couvre 11 langues et la traduction 21 langues. L'interface de l'app est disponible en 20 langues.",
+  faqQ5: "Quel iPhone ou quelle version d'iOS faut-il ?",
+  faqA5: "Il faut iOS 26.4 ou une version plus récente.",
+  faqQ6: "Puis-je l'utiliser pour des réunions Zoom ou des mini-séries ?",
+  faqA6: "Oui. Le mode System Audio fonctionne avec Zoom, Teams, Google Meet et d'autres apps de réunion, ainsi qu'avec les mini-séries et les vidéos d'autres apps. Pour une conversation en face à face dans la même pièce, utilisez le mode Microphone.",
 };
 
 export type Dict = typeof dict;
