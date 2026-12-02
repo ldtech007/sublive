@@ -3,7 +3,7 @@ title: "Live subtitles for a Zoom meeting"
 scenario: "System Audio mode"
 category: "everyday"
 pair: "English → Chinese"
-dek: "Joining a Zoom call in a language you don't fully follow? Use System Audio mode — SubLive captures Zoom's audio, shows live subtitles in a floating PiP window, and keeps translating even when you switch to your notes app."
+dek: "Joining a Zoom call in a language you don't fully follow? Use System Audio mode — SubLive captures Zoom's audio and shows live subtitles in a PiP window."
 meta:
   - "⏱ 2 min read"
   - "3 steps"
