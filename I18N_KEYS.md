@@ -250,3 +250,19 @@ at build time (with a console warning, never a build failure) until its files la
 - `guideCtaTitle` — "Try it on the next live"
 - `guideCtaText` — "Start 3-Day Free Trial • Unlock SubLive Pro • iOS 26.4+"
 - `guideKeepReading` — "Keep reading"
+
+### Homepage FAQ.
+
+- `faqTitle` — "Frequently asked questions"
+- `faqQ1` — "How much can I use for free?"
+- `faqA1` — "You get 10 minutes free in total. After that, 5 minutes free every day — minutes you don't use don't carry over to the next day."
+- `faqQ2` — "How does the free trial work?"
+- `faqA2` — "SubLive Pro starts with a 3-day free trial. After the trial it's $2.99/month or $24.99/year. You can cancel anytime in your iPhone's subscription settings."
+- `faqQ3` — "Does SubLive upload my audio?"
+- `faqA3` — "No. Speech recognition and translation run entirely on your phone — your audio never leaves your device. System Audio only captures the sound of other apps; your screen is never saved or sent anywhere."
+- `faqQ4` — "Which languages does it support?"
+- `faqA4` — "It recognises speech in 11 languages and can translate into 21. The app's own interface is available in 20 languages."
+- `faqQ5` — "Which iPhone or iOS version do I need?"
+- `faqA5` — "SubLive requires iOS 26.4 or later."
+- `faqQ6` — "Can I use it for Zoom meetings or short dramas?"
+- `faqA6` — "Yes. System Audio mode works with Zoom, Teams, Google Meet and other meeting apps, as well as short dramas and videos in other apps. For a face-to-face conversation in the same room, use Microphone mode instead."
