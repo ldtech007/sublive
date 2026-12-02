@@ -3,7 +3,7 @@ title: "Review, copy and share your translation history"
 scenario: "Translation history"
 category: "customise"
 pair: "Last 500 items"
-dek: "SubLive keeps your translations so a good line from a live or a key sentence from a meeting isn't gone when the PiP window moves on. History holds the most recent 500 items."
+dek: "SubLive keeps your translations, so a good line from a live or a key point from a meeting isn't lost when the PiP window moves on."
 meta:
   - "⏱ 1 min read"
   - "3 steps"
