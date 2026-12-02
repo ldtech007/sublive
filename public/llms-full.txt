@@ -49,6 +49,7 @@ The site is available in 9 languages: English (https://sublive.ldtiger.com/), Ja
 - Translate a live meeting or face-to-face conversation: https://sublive.ldtiger.com/guides/meeting/
 - How to translate a TikTok LIVE on iPhone in real time: https://sublive.ldtiger.com/guides/tiktok/
 - How to translate a Weverse live on iPhone in real time: https://sublive.ldtiger.com/guides/weverse/
+- Watch a K-drama with no subtitles on iPhone: https://sublive.ldtiger.com/guides/kdrama/
 - How to translate a YouTube video with no captions on iPhone: https://sublive.ldtiger.com/guides/youtube/
 - Use SubLive offline after downloading language packs: https://sublive.ldtiger.com/guides/offline/
 - Change subtitle style, size and colours: https://sublive.ldtiger.com/guides/style/
@@ -149,7 +150,65 @@ No. SubLive uses System Audio for audio only. Screen visuals are never saved or 
 SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates).
 
 
-## Translate a live meeting or face-to-face conversation
+## Watch a K-drama with no subtitles on iPhone
+
+https://sublive.ldtiger.com/guides/kdrama/
+
+A K-drama or short drama with no subtitles in your language is easy to lose track of — the story moves fast and pausing to look up lines breaks the scene. SubLive translates the audio itself, live, on your iPhone, so it does not depend on the video app providing captions.
+
+There is no K-drama-specific feature in SubLive, and no special integration with any streaming app. A K-drama is translated with the same generic System Audio flow as every other app — learn it once and it works anywhere.
+
+### Step 0: Before Start: finish the downloads
+
+“Start Translation” stays disabled until the on-device resources are ready. Do this once, on Wi-Fi if you can:
+
+- Tap **“Download Speech”** → wait for **“Speech Ready”**
+- Tap **“Download Pack”** for Korean → your language → wait for **“Pack Ready”**
+
+### Step 1: Choose Languages & Start
+
+In SubLive, choose **“System Audio — Translate video and app audio”**, set the source language to Korean and the target to your language, then tap **“Start Translation”**.
+
+- The source language must match what's actually spoken — pick Korean for a Korean drama
+- The pair must be supported by Apple
+
+### Step 2: Confirm in System Dialog
+
+iOS shows its system sharing dialog. Confirm sharing, tap **Start Broadcast**, and wait for the countdown to finish.
+
+- Pick **SubLive** in the system picker, then tap **Start Broadcast**
+- SubLive receives audio only — your screen visuals are never saved or transmitted
+
+### Step 3: Dismiss & Play the Drama
+
+Tap outside the dialog to dismiss it, open your drama app, and press play. Subtitles float over it in the **“PiP”** window under **“Live Translation”**.
+
+- A paused drama produces no subtitles — there's no audio
+- Protected (DRM) content may block audio sharing, so test with a non-DRM episode first
+- The same flow works for short dramas on TikTok, Reels, or any other app
+
+> **Good to know:** This is the identical flow used for Weverse lives, TikTok LIVE, and YouTube. Learn it once and it works for any app's audio.
+
+## FAQ
+
+### Does this work for short dramas too?
+
+Yes. Short dramas use the same System Audio flow — the app doesn't matter, only the audio. Set the source language to whatever the drama is actually spoken in.
+
+### What if the drama is dubbed, not Korean?
+
+Set the source language to the dubbed language, not Korean. The source language must match what's actually spoken, or the translation will be wrong.
+
+### Is my screen recorded or uploaded?
+
+No. System Audio captures audio only — screen visuals are never saved or transmitted. Translation runs on your iPhone after the first-use resources are downloaded (that first download needs internet).
+
+### How much does it cost?
+
+SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates).
+
+
+## Translate a live meeting or face-to-face chat
 
 https://sublive.ldtiger.com/guides/meeting/
 
@@ -198,7 +257,7 @@ This guide covers in-person conversation through the microphone. For audio playi
 SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates).
 
 
-## Use SubLive offline after downloading language packs
+## Use SubLive offline after downloading packs
 
 https://sublive.ldtiger.com/guides/offline/
 
@@ -274,7 +333,7 @@ Yes — choose Translation-only. Bilingual and Source-only are the other two mod
 No. History stores the translations themselves; style only changes how the PiP window displays them.
 
 
-## How to translate a TikTok LIVE on iPhone in real time
+## Translate a TikTok LIVE on iPhone
 
 https://sublive.ldtiger.com/guides/tiktok/
 
@@ -380,7 +439,7 @@ The resources for your pair aren't ready yet. Run “Download Speech” and “D
 The selected source language doesn't match the speech. Change it to the language actually being spoken and make sure the pair is Apple-supported.
 
 
-## How to translate a Weverse live on iPhone in real time
+## Translate a Weverse live on iPhone
 
 https://sublive.ldtiger.com/guides/weverse/
 
@@ -433,7 +492,7 @@ iOS 26.4 or later. To start System Audio, pick SubLive in the system picker, the
 SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates).
 
 
-## How to translate a YouTube video with no captions on iPhone
+## Translate a YouTube video with no captions
 
 https://sublive.ldtiger.com/guides/youtube/
 
