@@ -36,7 +36,7 @@ export const dict = {
   // ヒーロー。
   heroIconAlt: "SubLiveアプリアイコン — 青から紫へのグラデーションに白い波形とマイク",
   heroPill: "LIVE • iPhone向けPiP字幕",
-  heroTitle: "SubLive",
+  heroTitle: "SubLive — iPhoneのあらゆる動画にライブ字幕",
   heroAppStoreName: "App Store: “SubLive - Live Video Subtitles” • PiPオーディオ＆音声翻訳",
   heroLead: "あらゆる動画や音声をリアルタイムで字幕表示・翻訳します。フローティングPiPウィンドウが、他のアプリに切り替えても翻訳を続けます！",
   heroCtaGuides: "ガイドを見る ↓",
