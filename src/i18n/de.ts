@@ -166,6 +166,21 @@ export const dict = {
   guideCtaTitle: "Probieren Sie es beim nächsten Live aus",
   guideCtaText: "3-tägige kostenlose Testphase starten • Unlock SubLive Pro • iOS 26.4+",
   guideKeepReading: "Weiterlesen",
+
+  // Homepage FAQ.
+  faqTitle: "Häufige Fragen",
+  faqQ1: "Wie viel kann ich kostenlos nutzen?",
+  faqA1: "Du bekommst insgesamt 10 Minuten gratis. Danach sind es 5 Minuten gratis pro Tag — ungenutzte Minuten verfallen und werden nicht auf den nächsten Tag übertragen.",
+  faqQ2: "Wie funktioniert die kostenlose Testphase?",
+  faqA2: "SubLive Pro startet mit einer kostenlosen 3-Tage-Testphase. Danach kostet es $2.99 pro Monat oder $24.99 pro Jahr. Du kannst jederzeit in den Abo-Einstellungen deines iPhones kündigen.",
+  faqQ3: "Wird mein Audio hochgeladen?",
+  faqA3: "Nein. Spracherkennung und Übersetzung laufen komplett auf deinem iPhone — dein Audio verlässt das Gerät nie. System Audio nimmt nur den Ton anderer Apps auf; dein Bildschirm wird weder gespeichert noch versendet.",
+  faqQ4: "Welche Sprachen werden unterstützt?",
+  faqA4: "Sprache wird in 11 Sprachen erkannt, übersetzt werden kann in 21 Sprachen. Die Oberfläche der App gibt es in 20 Sprachen.",
+  faqQ5: "Welches iPhone bzw. welche iOS-Version brauche ich?",
+  faqA5: "SubLive braucht iOS 26.4 oder neuer.",
+  faqQ6: "Kann ich es für Zoom-Meetings oder Kurzdramen nutzen?",
+  faqA6: "Ja. Der System-Audio-Modus funktioniert mit Zoom, Teams, Google Meet und anderen Meeting-Apps sowie mit Kurzdramen und Videos aus anderen Apps. Für ein Gespräch von Angesicht zu Angesicht im selben Raum nimmst du den Microphone-Modus.",
 };
 
 export type Dict = typeof dict;
