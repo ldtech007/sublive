@@ -31,7 +31,11 @@ const jsonLd = {
   operatingSystem: 'iOS 26.4 or later',
   url: canonicalUrl,
   downloadUrl: APP_STORE_URL,
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  offers: [
+    { '@type': 'Offer', price: '0', priceCurrency: 'USD', name: 'Free download' },
+    { '@type': 'Offer', price: '2.99', priceCurrency: 'USD', name: 'Monthly subscription', description: 'After a 3-day free trial. Cancel anytime in iPhone subscription settings.' },
+    { '@type': 'Offer', price: '24.99', priceCurrency: 'USD', name: 'Yearly subscription', description: 'After a 3-day free trial. Cancel anytime in iPhone subscription settings.' },
+  ],
   description: pageDescription,
 };
 ---
