@@ -50,6 +50,8 @@ The site is available in 9 languages: English (https://sublive.ldtiger.com/), Ja
 - How to translate a TikTok LIVE on iPhone in real time: https://sublive.ldtiger.com/guides/tiktok/
 - How to translate a Weverse live on iPhone in real time: https://sublive.ldtiger.com/guides/weverse/
 - Watch a K-drama with no subtitles on iPhone: https://sublive.ldtiger.com/guides/kdrama/
+- Watch a J-drama with no subtitles on iPhone: https://sublive.ldtiger.com/guides/jdrama/
+- Live subtitles for Rakuten Viki on iPhone: https://sublive.ldtiger.com/guides/viki/
 - SubLive vs Hono: live subtitles on iPhone: https://sublive.ldtiger.com/guides/sublive-vs-hono/
 - SubLive vs Whisperr: iPhone subtitles compared: https://sublive.ldtiger.com/guides/sublive-vs-whisperr/
 - How to translate a YouTube video with no captions on iPhone: https://sublive.ldtiger.com/guides/youtube/
