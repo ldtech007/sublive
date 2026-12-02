@@ -1,5 +1,5 @@
 ---
-title: "SubLive vs Hono: qual app de legendas ao vivo para iPhone?"
+title: "SubLive vs Hono: legendas ao vivo no iPhone"
 scenario: "Comparativo • iPhone"
 category: "compare"
 pair: "SubLive vs Hono"
@@ -26,15 +26,14 @@ O SubLive e o Hono Translate fazem o mesmo trabalho: legendas traduzidas ao vivo
 | Teste grátis | 3 dias | 7 dias (plano anual) |
 | Uso grátis | 10 minutos, depois 5 minutos por dia | Grátis para testar; nenhum limite de minutos publicado |
 | Avaliação na App Store dos EUA | 0 avaliações | 4,7 estrelas, 56 avaliações |
-| Versão atual | 1.3 | 1.3.3 |
+| Versão atual | 1.3 | 1.3.3 (atualizada em 29 nov 2026) |
 | Requer iOS | 26.4 ou posterior | 26.0 ou posterior |
 | Tradução no aparelho | Sim — totalmente no aparelho, funciona off-line após a configuração | Sim — no aparelho; o Sound pode traduzir o texto on-line enquanto um pacote de idioma baixa |
 | Idiomas | 11 de entrada, 21 de saída | 14 de entrada, 20 de saída |
 | Tradução de texto na tela | Não | Sim — o modo Screen traduz o texto da tela |
 | Tradução ao vivo nos fones | Não | Sim — desde a v1.3.0, com qualquer fone de ouvido |
 | Transcrições | Histórico de 500 itens no seu telefone | Recurso Premium |
-| Atualizações | v1.3 | Aproximadamente a cada 2 dias |
-| Posição nos rankings | Fora dos rankings (0 avaliações nos EUA) | Top Grossing (Reference) nº 39 no Japão, nº 22 na Coreia do Sul |
+| Posição nos rankings | Fora dos rankings (0 avaliações nos EUA) | Top Grossing (Reference) nº 37 no Japão, nº 26 na Coreia do Sul |
 | Lives do Weverse | Sim — o mesmo fluxo de System Audio de qualquer app | Sim — na lista de apps testados |
 
 Fontes: os fatos sobre o Hono vêm de [honoapps.com](https://honoapps.com/honotranslate/) e da sua [página na App Store dos EUA](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6799000160); as posições nos rankings, do [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6799000160). Tudo verificado em 2026-12-02. Os fatos sobre o SubLive vêm da sua própria página na App Store e do seu site.
@@ -48,7 +47,6 @@ O Hono faz várias coisas que o SubLive não faz — e se alguma delas é o que 
 - **iOS mais antigo:** requer iOS 26.0, então iPhones que ainda não rodam o SubLive (26.4+) rodam o Hono.
 - **Provas:** 56 avaliações nos EUA com 4,7 estrelas e posições nos rankings de mais vendidos no Japão e na Coreia do Sul. O SubLive tem 0 avaliações nos EUA.
 - **Compra única:** pague $49.99 uma vez, sem assinatura. O SubLive não tem opção de compra única.
-- **Ritmo de atualizações:** uma versão nova aproximadamente a cada 2 dias.
 
 ## O que não faremos
 
