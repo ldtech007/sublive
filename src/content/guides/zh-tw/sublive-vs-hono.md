@@ -26,15 +26,14 @@ SubLive 和 Hono Translate 的核心功能相同：在 iPhone 任何 App 上方�
 | 免費試用 | 3 天 | 7 天（年費方案） |
 | 免費額度 | 10 分鐘，之後每天 5 分鐘 | 可免費試用，未公布分鐘上限 |
 | 美國 App Store 評分 | 0 則 | 4.7 顆星，56 則 |
-| 目前版本 | 1.3 | 1.3.3 |
+| 目前版本 | 1.3 | 1.3.3（2026年11月29日更新） |
 | 需要 iOS | 26.4 以上 | 26.0 以上 |
 | 裝置端翻譯 | 是 — 完全在裝置上，設定後可離線使用 | 是 — 裝置端翻譯；語言包下載期間，Sound 模式可能改用線上翻譯文字 |
 | 語言數 | 辨識 11 種、目標 21 種 | 辨識 14 種、目標 20 種 |
 | 螢幕文字翻譯 | 無 | 有 — Screen 模式翻譯螢幕上的文字 |
 | 耳機即時翻譯 | 無 | 有 — v1.3.0 起，任何耳機都可用 |
 | 逐字稿 | 手機內保留 500 則歷史紀錄 | 付費功能 |
-| 更新頻率 | v1.3 | 約每 2 天一次 |
-| 排行榜 | 未上榜（美國評分 0 則） | 暢銷榜（Reference 類）日本第 39 名、韓國第 22 名 |
+| 排行榜 | 未上榜（美國評分 0 則） | 暢銷榜（Reference 類）日本第 37 名、韓國第 26 名 |
 | Weverse 直播 | 可以 — 與任何 App 相同的 System Audio 流程 | 可以 — 列在其測試過的 App 清單中 |
 
 來源：Hono 的事實來自 [honoapps.com](https://honoapps.com/honotranslate/) 與其[美國 App Store 頁面](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6799000160)；排行榜來自 [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6799000160)。全部於 2026-12-02 核對。SubLive 的事實來自 SubLive 自己的 App Store 頁面與網站。
@@ -48,7 +47,6 @@ Hono 有幾項 SubLive 沒有的功能——如果你需要其中任何一項，
 - **支援較舊 iOS：** 只需要 iOS 26.0，所以還不能跑 SubLive（26.4 以上）的 iPhone 也能跑 Hono。
 - **實績：** 美國 56 則評分、4.7 顆星，日本與韓國暢銷榜上有名。SubLive 的美國評分是 0 則。
 - **買斷：** 一次付 $49.99，不用訂閱。SubLive 沒有買斷選項。
-- **更新速度：** 約每 2 天推出新版本。
 
 ## 我們不會做的事
 
