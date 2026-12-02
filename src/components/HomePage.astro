@@ -355,17 +355,26 @@ applyGuides();
 // Return from a guide page: land back on the guide card that was opened,
 // even if it sits behind "Show more" or a filter. The card click and the
 // guide page's back link both store the slug in sessionStorage first.
+//
+// Mobile is the hard case: the browser's own jump to the #guides anchor
+// races this scroll, and on some mobile browsers the late anchor jump
+// lands at the very bottom of the page instead of the card. So when a
+// return slug exists we (1) strip the hash so the browser has no anchor
+// to jump to, (2) scroll with smooth behaviour switched off, and
+// (3) re-assert the position after full load, when late image/font
+// loading can still shift the layout.
 var RETURN_KEY = 'sublive-return-guide';
 document.querySelectorAll('.guide-card').forEach(function(card){
   card.addEventListener('click', function(){
     try{ sessionStorage.setItem(RETURN_KEY, card.id.replace('guide-', '')); }catch(e){}
   });
 });
+var returnSlug = null;
+try{ returnSlug = sessionStorage.getItem(RETURN_KEY); }catch(e){}
+var returnFlashed = false;
 function restoreGuidePosition(){
-  var slug;
-  try{ slug = sessionStorage.getItem(RETURN_KEY); sessionStorage.removeItem(RETURN_KEY); }catch(e){}
-  if(!slug) return;
-  var card = document.getElementById('guide-' + slug);
+  if(!returnSlug) return;
+  var card = document.getElementById('guide-' + returnSlug);
   if(!card) return;
   guideFilter = 'all';
   guideVisible = 999;
@@ -373,10 +382,39 @@ function restoreGuidePosition(){
   var allBtn = document.querySelector('.filter');
   if(allBtn) allBtn.classList.add('active');
   applyGuides();
-  var y = card.getBoundingClientRect().top + window.pageYOffset - 76;
-  window.scrollTo({top: y < 0 ? 0 : y, behavior: 'instant'});
-  card.classList.add('return-flash');
-  setTimeout(function(){ card.classList.remove('return-flash'); }, 2000);
+  var rect = card.getBoundingClientRect();
+  if(rect.top >= 0 && rect.top < window.innerHeight) return; // already in view
+  var root = document.documentElement;
+  var prevBehavior = root.style.scrollBehavior;
+  root.style.scrollBehavior = 'auto';
+  try{ history.scrollRestoration = 'manual'; }catch(e){}
+  var y = rect.top + window.pageYOffset - 76;
+  window.scrollTo(0, y < 0 ? 0 : y);
+  root.style.scrollBehavior = prevBehavior;
+  if(!returnFlashed){
+    returnFlashed = true;
+    card.classList.add('return-flash');
+    setTimeout(function(){ card.classList.remove('return-flash'); }, 2000);
+  }
 }
-window.addEventListener('pageshow', function(){ setTimeout(restoreGuidePosition, 80); });
+function clearReturnSlug(){
+  try{ sessionStorage.removeItem(RETURN_KEY); }catch(e){}
+  returnSlug = null;
+  try{ history.scrollRestoration = 'auto'; }catch(e){}
+}
+window.addEventListener('pageshow', function(){
+  if(!returnSlug) return;
+  // Take the hash away before the browser can do its own late jump to it.
+  try{ history.replaceState(null, '', location.pathname + location.search); }catch(e){}
+  setTimeout(restoreGuidePosition, 80);
+  setTimeout(restoreGuidePosition, 700);
+  setTimeout(clearReturnSlug, 1200);
+});
+// Re-assert after full load too: late image/font loading can still shift
+// the layout after the first scroll. (Registered here, not inside
+// pageshow, because load fires before pageshow on a fresh navigation.)
+window.addEventListener('load', function(){
+  if(!returnSlug) return;
+  setTimeout(restoreGuidePosition, 150);
+});
 </script>
