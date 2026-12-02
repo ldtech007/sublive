@@ -3,7 +3,7 @@ title: "Starting System Audio"
 scenario: "iOS 26.4+"
 category: "help"
 pair: "iOS 26.4+"
-dek: "SubLive needs iOS 26.4 or later. Starting System Audio is the same on every supported version: pick SubLive in the system picker, tap Start Broadcast, and wait for the countdown."
+dek: "SubLive needs iOS 26.4 or later. Starting System Audio is the same on every version: pick SubLive, tap Start Broadcast, wait for the countdown."
 meta:
   - "⏱ 2 min read"
   - "iOS 26.4+"
