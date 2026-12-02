@@ -42,7 +42,7 @@ export const dict = {
   // Hero.
   heroIconAlt: "Ícone do app SubLive — gradiente do azul ao roxo com uma onda sonora branca e um microfone",
   heroPill: "AO VIVO • Legendas PiP para iPhone",
-  heroTitle: "SubLive",
+  heroTitle: "SubLive — legendas ao vivo para qualquer vídeo no iPhone",
   heroAppStoreName: "App Store: “SubLive - Live Video Subtitles” • PiP Audio & Speech Translator",
   heroLead: "Legendas ao vivo e tradução em tempo real para qualquer vídeo ou fala. A janela flutuante Picture-in-Picture continua traduzindo mesmo quando você troca de app!",
   heroCtaGuides: "Ver os guias ↓",
