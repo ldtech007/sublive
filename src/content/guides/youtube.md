@@ -1,9 +1,9 @@
 ---
-title: "How to translate a YouTube video with no captions on iPhone"
+title: "Translate a YouTube video with no captions"
 scenario: "YouTube • No captions"
 category: "video"
 pair: "Works without CC"
-dek: "YouTube auto-translate needs a caption track. SubLive doesn't — it translates the video's audio with the same generic System Audio flow used for every app. There is no YouTube-specific integration."
+dek: "No captions on a YouTube video? Translate its audio into live bilingual subtitles on your iPhone with System Audio."
 meta:
   - "⏱ 2 min read"
   - "3 steps"
