@@ -3,7 +3,7 @@ title: "Change subtitle style, size and colours"
 scenario: "Subtitle style"
 category: "customise"
 pair: "PiP window"
-dek: "The PiP window can show both languages, only the translation, or only the original — and you control the text size and colours so subtitles stay readable over bright or dark video."
+dek: "The PiP window can show both languages, only the translation, or only the original — and you control text size and colours so subtitles stay readable."
 meta:
   - "⏱ 1 min read"
   - "3 steps"
