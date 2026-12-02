@@ -1,5 +1,5 @@
 ---
-title: "SubLive vs Whisperr: iPhone-Untertitel, Gerät oder Cloud?"
+title: "SubLive vs Whisperr: iPhone, Gerät oder Cloud?"
 scenario: "Vergleich • iPhone"
 category: "compare"
 pair: "SubLive vs Whisperr"
