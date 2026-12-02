@@ -44,7 +44,7 @@ export const dict = {
   // Hero.
   heroIconAlt: "SubLive-App-Symbol — Verlauf von Blau zu Violett mit weißer Wellenform und Mikrofon",
   heroPill: "LIVE • PiP-Untertitel für iPhone",
-  heroTitle: "SubLive",
+  heroTitle: "SubLive — Live-Untertitel für jedes Video auf dem iPhone",
   heroAppStoreName: "App Store: “SubLive - Live Video Subtitles” • PiP Audio & Speech Translator",
   heroLead: "Live-Untertitel und Übersetzung in Echtzeit für jedes Video und jede Sprache. Das schwebende Bild-in-Bild-Fenster übersetzt weiter, auch wenn Sie zu anderen Apps wechseln!",
   heroCtaGuides: "Zu den Anleitungen ↓",
