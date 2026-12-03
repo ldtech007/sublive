@@ -148,7 +148,7 @@ export const dict = {
   tryCheck2: "免费额度：先给 <strong>10 分钟</strong>，之后<strong>每天 5 分钟</strong>",
   tryCheck3: "没用完的分钟<strong>不会留到第二天</strong>",
   tryCheck5: "随时可以在 iPhone 的订阅设置里取消",
-  searchHint: "在 App Store 搜索 “SubLive - Live Video Subtitles” • sublive.ldtiger.com",
+  searchHint: "在 App Store 搜索 “随译 SubLive” • sublive.ldtiger.com",
 
   // 在手机上运行的说明框。
 
