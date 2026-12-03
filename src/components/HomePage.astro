@@ -1,9 +1,10 @@
 ---
 const { lang, dict, guides } = Astro.props;
 import { homeFaq } from '../lib/faq.ts';
+import { appStoreUrl } from '../lib/appStore.ts';
 const prefix = lang === 'en' ? '' : `/${lang}`;
 const guideHref = (slug) => `${prefix}/guides/${slug}`;
-const APP_STORE = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871';
+const APP_STORE = appStoreUrl(lang);
 // The screen-sharing picker screenshot is localized per language; zh-cn
 // keeps the original Chinese shot, anything else falls back to it too.
 const pickerImg = {
