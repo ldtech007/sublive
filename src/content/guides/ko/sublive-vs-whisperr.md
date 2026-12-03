@@ -8,13 +8,13 @@ meta:
   - "⏱ 3분 읽기"
   - "비교"
   - "iPhone"
-  - "2026-12-02 확인"
+  - "2026-12-03 확인"
 cardTitle: "SubLive와 Whisperr, 어느 쪽?"
-cardDek: "모든 기기에서의 클라우드 번역 대 iPhone에서의 온디바이스 번역. 2026-12-02 확인."
-updated: "2026-12-02"
+cardDek: "모든 기기에서의 클라우드 번역 대 iPhone에서의 온디바이스 번역. 2026-12-03 확인."
+updated: "2026-12-03"
 ---
 
-SubLive와 Whisperr는 둘 다 라이브 번역 자막을 보여주지만, 만드는 방식이 다릅니다. Whisperr는 음성을 자사 서버로 보내 거기서 번역하기 때문에 iPhone, Android, Mac, Windows, 브라우저에서 됩니다. SubLive는 iPhone 안에서 완전히 번역하기 때문에 오프라인으로 되고, 음성이 전화 밖으로 나가지 않습니다. 컴퓨터로 보거나 회의 번역이 필요하다면 Whisperr, iPhone으로만 보고 음성을 전화 안에 두고 싶다면 SubLive가 맞습니다. 실적에서는 Whisperr가 앞서 있습니다. App Store 4.4점인 반면 SubLive의 평점은 0개입니다.
+SubLive와 Whisperr는 둘 다 라이브 번역 자막을 보여주지만, 만드는 방식이 다릅니다. Whisperr는 음성을 자사 서버로 보내 거기서 번역하기 때문에 iPhone, Android, Mac, Windows, 브라우저에서 됩니다. SubLive는 iPhone 안에서 완전히 번역하기 때문에 오프라인으로 되고, 음성이 전화 밖으로 나가지 않습니다. 컴퓨터로 보거나 회의 번역이 필요하다면 Whisperr, iPhone으로만 보고 음성을 전화 안에 두고 싶다면 SubLive가 맞습니다. 실적에서는 Whisperr가 앞서 있습니다. App Store 4.0점(143개)인 반면 SubLive의 평점은 0개입니다.
 
 ## SubLive vs Whisperr 한눈에 보기
 
@@ -27,7 +27,7 @@ SubLive와 Whisperr는 둘 다 라이브 번역 자막을 보여주지만, 만�
 | 번역 위치 | 당신의 iPhone 안 — 설정 후 오프라인 가능 | Whisperr 서버 — 인터넷 연결 필요 |
 | 당신의 음성 | 전화 밖으로 나가지 않습니다 | Whisperr 서버로 보내져 실시간 처리 후 삭제됩니다 |
 | 언어 수 | 입력 11개, 출력 21개 | 사이트에 62개 언어 게재 (웹 앱) |
-| App Store 평점 | 0개 (미국) | 4.4점 (G2 4.8점, Google Play 4.6점도 있음) |
+| App Store 평점 | 0개 (미국) | 4.0점, 143개 (G2 4.8점, Google Play 4.6점도 있음) |
 | 지연 시간 | 공개되지 않음 | 약 0.2초 (Whisperr 자체 주장) |
 | Weverse 라이브 | 모든 앱과 같은 System Audio 방식 | Weverse 전용 가이드 있음. 플로팅 자막 또는 탭 캡처 |
 | Viki K-드라마 | 모든 앱과 같은 System Audio 방식 | Viki 전용 가이드 있음 |
@@ -38,7 +38,7 @@ SubLive와 Whisperr는 둘 다 라이브 번역 자막을 보여주지만, 만�
 | 화면 텍스트 번역 | 없음 | 없음 — 음성만 번역 |
 | 대화 기록 | 기기에 500개 기록 보관 | Save to Cloud를 켠 경우에만 계정에 저장 |
 
-출처: Whisperr의 사실은 [whisperr.co](https://whisperr.co/) — [Weverse](https://whisperr.co/use-cases/translate-weverse-live/), [Viki](https://whisperr.co/use-cases/translate-viki-subtitles/), [팟캐스트](https://whisperr.co/use-cases/translate-podcast/) 페이지 — 와 [미국 App Store 등록 페이지](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888)에서 가져왔습니다. 모두 2026-12-02 확인. SubLive의 사실은 SubLive 자체 App Store 등록 페이지와 사이트에서 가져왔습니다.
+출처: Whisperr의 사실은 [whisperr.co](https://whisperr.co/) — [Weverse](https://whisperr.co/use-cases/translate-weverse-live/), [Viki](https://whisperr.co/use-cases/translate-viki-subtitles/), [팟캐스트](https://whisperr.co/use-cases/translate-podcast/) 페이지 — 와 [미국 App Store 등록 페이지](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888)에서 가져왔습니다. 모두 2026-12-03 확인. SubLive의 사실은 SubLive 자체 App Store 등록 페이지와 사이트에서 가져왔습니다.
 
 ## Whisperr가 우리보다 나은 점
 
@@ -49,7 +49,21 @@ Whisperr에는 SubLive에 없는 기능이 몇 가지 있습니다. 다음 중 �
 - **브로드캐스트 모드:** 링크를 공유하면 보는 사람이 각자 자신의 언어로 읽습니다.
 - **스피치 모드:** 번역을 소리 내어 읽어줍니다. 핸즈프리로 들을 수 있습니다.
 - **언어 수가 많음:** 사이트에 62개 언어를 게재. SubLive는 입력 11개, 출력 21개입니다.
-- **실적:** App Store 4.4점, G2 4.8점, Google Play 4.6점. SubLive의 미국 평점은 0개입니다.
+- **실적:** App Store 4.0점(143개), G2 4.8점, Google Play 4.6점. SubLive의 미국 평점은 0개입니다.
+
+## 사용자 불만
+
+Whisperr는 미국 App Store 평점 143개에 4.0점입니다. 대부분의 사용자는 만족합니다. 반복되는 불만은 다음과 같습니다.
+
+- **언어 팩이 다운로드되지 않음.**
+  > "I have been trying to download the language for the last hour and nothing downloaded. The app was not responding my subscriptions too."
+  > 번역: 한 시간째 언어를 다운로드하려고 하는데 아무것도 다운로드되지 않았습니다. 앱이 구독에도 반응하지 않았습니다.
+- **첫 화면에서 멈춤.** 사용을 시작하기도 전에 초기 설정 화면에서 앱이 멈춘다는 보고가 있습니다.
+- **엉뚱한 사람, 엉뚱한 언어.** 방 안에 있는 다른 사람의 말을 번역하거나, 대화 도중에 아무도 요청하지 않은 언어로 전환된다는 보고가 있습니다.
+- **Mac 문제.** Mac에서는 번역을 복사할 수 없거나, 음성 인식 권한이 실패하거나, 평생 구매 내역을 앱이 찾지 못한다는 문제가 있습니다.
+- **사용자가 원하는 것.** 리뷰에서 가장 많이 요청되는 개선은 간단합니다.
+  > "Provide lifetime free access."
+  > 번역: 평생 무료 이용을 제공해 달라.
 
 ## 우리가 하지 않는 것
 
