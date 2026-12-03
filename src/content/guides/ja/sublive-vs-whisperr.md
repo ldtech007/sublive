@@ -8,13 +8,13 @@ meta:
   - "⏱ 約3分で読めます"
   - "比較"
   - "iPhone"
-  - "2026-12-02確認"
+  - "2026-12-03確認"
 cardTitle: "SubLiveとWhisperr、どっち？"
-cardDek: "あらゆるデバイスでのクラウド翻訳か、iPhoneでの端末内翻訳か。2026-12-02確認。"
-updated: "2026-12-02"
+cardDek: "あらゆるデバイスでのクラウド翻訳か、iPhoneでの端末内翻訳か。2026-12-03確認。"
+updated: "2026-12-03"
 ---
 
-SubLiveもWhisperrもライブ翻訳字幕を表示しますが、仕組みが違います。Whisperrは音声を自社のサーバーに送ってそこで翻訳するため、iPhone、Android、Mac、Windows、ブラウザで動きます。SubLiveはiPhoneの中で完全に翻訳するため、オフラインで使え、音声が電話から出ることはありません。パソコンで見る人や会議の翻訳が必要な人にはWhisperr、iPhoneだけで見て音声を電話の中に留めたい人にはSubLiveが合います。実績ではWhisperrが先を行っています。App Storeで4.4つ星なのに対し、SubLiveの評価は0件です。
+SubLiveもWhisperrもライブ翻訳字幕を表示しますが、仕組みが違います。Whisperrは音声を自社のサーバーに送ってそこで翻訳するため、iPhone、Android、Mac、Windows、ブラウザで動きます。SubLiveはiPhoneの中で完全に翻訳するため、オフラインで使え、音声が電話から出ることはありません。パソコンで見る人や会議の翻訳が必要な人にはWhisperr、iPhoneだけで見て音声を電話の中に留めたい人にはSubLiveが合います。実績ではWhisperrが先を行っています。App Storeで4.0つ星（143件）なのに対し、SubLiveの評価は0件です。
 
 ## SubLive vs Whisperr 早見表
 
@@ -27,7 +27,7 @@ SubLiveもWhisperrもライブ翻訳字幕を表示しますが、仕組みが�
 | 翻訳する場所 | あなたのiPhoneの中 — 設定後はオフライン可 | Whisperrのサーバー — インターネット接続が必要 |
 | あなたの音声 | 電話から出ることはありません | Whisperrのサーバーに送られ、リアルタイムで処理されたあと破棄されます |
 | 言語数 | 入力11、出力21 | サイトに62言語を掲載（ウェブアプリ） |
-| App Storeの評価 | 0件（米国） | 4.4つ星（G2で4.8、Google Playで4.6もあり） |
+| App Storeの評価 | 0件（米国） | 4.0つ星、143件（G2で4.8、Google Playで4.6もあり） |
 | 遅延 | 公表なし | 約0.2秒（Whisperr自身の主張） |
 | Weverseライブ | どのアプリとも同じSystem Audioフロー | Weverse専用ガイドあり。フローティング字幕またはタブキャプチャ |
 | Vikiの韓ドラ | どのアプリとも同じSystem Audioフロー | Viki専用ガイドあり |
@@ -38,7 +38,7 @@ SubLiveもWhisperrもライブ翻訳字幕を表示しますが、仕組みが�
 | 画面テキスト翻訳 | なし | なし — 音声のみ翻訳 |
 | 文字起こし | 端末内に500件の履歴 | Save to Cloudをオンにした場合のみアカウントに保存 |
 
-出典：Whisperrの事実は [whisperr.co](https://whisperr.co/)（[Weverse](https://whisperr.co/use-cases/translate-weverse-live/)、[Viki](https://whisperr.co/use-cases/translate-viki-subtitles/)、[ポッドキャスト](https://whisperr.co/use-cases/translate-podcast/)の各ページ）と [米国App Storeの掲載ページ](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888) から。すべて2026-12-02確認。SubLiveの事実はSubLive自身のApp Store掲載ページとサイトから。
+出典：Whisperrの事実は [whisperr.co](https://whisperr.co/)（[Weverse](https://whisperr.co/use-cases/translate-weverse-live/)、[Viki](https://whisperr.co/use-cases/translate-viki-subtitles/)、[ポッドキャスト](https://whisperr.co/use-cases/translate-podcast/)の各ページ）と [米国App Storeの掲載ページ](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888) から。すべて2026-12-03確認。SubLiveの事実はSubLive自身のApp Store掲載ページとサイトから。
 
 ## Whisperrのほうが優れている点
 
@@ -49,7 +49,21 @@ WhisperrにはSubLiveにない機能がいくつかあります。次のどれ�
 - **ブロードキャストモード：** リンクを共有すれば、見る人がそれぞれ自分の言語で読めます。
 - **スピーチモード：** 翻訳を声で読み上げます。ハンズフリーで聞けます。
 - **言語数が多い：** サイトに62言語を掲載。SubLiveは入力11、出力21です。
-- **実績：** App Storeで4.4つ星、G2で4.8、Google Playで4.6。SubLiveの米国の評価は0件です。
+- **実績：** App Storeで4.0つ星（143件）、G2で4.8、Google Playで4.6。SubLiveの米国の評価は0件です。
+
+## ユーザーの不満
+
+Whisperrは米App Storeで143件の評価、4.0つ星。ほとんどのユーザーは満足しています。繰り返される苦情は次のものです。
+
+- **言語パックがダウンロードできない。**
+  > "I have been trying to download the language for the last hour and nothing downloaded. The app was not responding my subscriptions too."
+  > 訳：1時間ずっと言語のダウンロードを試みているのに、何もダウンロードされない。アプリはサブスクリプションにも反応しなかった。
+- **最初の画面で止まる。** 使い始める前の初期設定画面でアプリが固まるという報告があります。
+- **違う人、違う言語。** 部屋にいる違う人の発言を翻訳してしまったり、会話の途中で誰も頼んでいない言語に切り替わったりするという報告があります。
+- **Macの問題。** Macでは、翻訳をコピーできない、音声認識の許可が通らない、買い切りの購入が見つからない、という問題があります。
+- **ユーザーが求めるもの。** レビューで最も多く求められている改善はシンプルです。
+  > "Provide lifetime free access."
+  > 訳：生涯無料アクセスを提供してほしい。
 
 ## 私たちがしないこと
 
