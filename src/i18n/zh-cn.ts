@@ -1,4 +1,4 @@
-// SubLive 内容站简体中文（zh-CN）字符串，面向海外华人用户。
+// SubLive 内容站简体中文（zh-CN）字符串，面向简体中文用户（含中国大陆）。
 //
 // 由 src/i18n/en.ts 翻译而来，只翻译 VALUES——键、结构、导出形式与英文版完全一致。
 // 详见 I18N_KEYS.md 的翻译规则。
@@ -11,8 +11,8 @@
 // 试用按钮不保留英文：一律译作「开始 3 天免费试用」。
 // App 内语言选择器里显示的语言名（Mandarin (Simplified) 等）也保持英文原样。
 //
-// 注意：SubLive 未在中国大陆 App Store 上架，本文件任何文案都不得暗示
-// 中国大陆有售或可在大陆下载。
+// 注意：SubLive 已在中国大陆 App Store 上架（随译 SubLive），简体中文页的
+// 下载链接指向中国区 App Store（见 src/lib/appStore.ts）。
 
 export const dict = {
   // 页面默认值（页面未传标题时 Layout 回退到这里）。
