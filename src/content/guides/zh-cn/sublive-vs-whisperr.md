@@ -8,13 +8,13 @@ meta:
   - "⏱ 约 3 分钟"
   - "比较"
   - "iPhone"
-  - "2026-12-02 核对"
+  - "2026-12-03 核对"
 cardTitle: "SubLive 还是 Whisperr？"
-cardDek: "全设备云端翻译，对上 iPhone 设备端翻译。2026-12-02 核对。"
-updated: "2026-12-02"
+cardDek: "全设备云端翻译，对上 iPhone 设备端翻译。2026-12-03 核对。"
+updated: "2026-12-03"
 ---
 
-SubLive 和 Whisperr 都能显示实时翻译字幕，但做法不同。Whisperr 把你的声音送到它的服务器上翻译，所以能在 iPhone、Android、Mac、Windows 和浏览器上跑。SubLive 完全在你的 iPhone 上翻译，所以可以离线使用，声音也绝不离开手机。如果你用电脑看、或需要翻译会议，选 Whisperr；如果你只在 iPhone 上看、想让声音留在手机里，选 SubLive。实绩上 Whisperr 领先：App Store 4.4 星，SubLive 的评分是 0 条。
+SubLive 和 Whisperr 都能显示实时翻译字幕，但做法不同。Whisperr 把你的声音送到它的服务器上翻译，所以能在 iPhone、Android、Mac、Windows 和浏览器上跑。SubLive 完全在你的 iPhone 上翻译，所以可以离线使用，声音也绝不离开手机。如果你用电脑看、或需要翻译会议，选 Whisperr；如果你只在 iPhone 上看、想让声音留在手机里，选 SubLive。实绩上 Whisperr 领先：App Store 4.0 星（143 条），SubLive 的评分是 0 条。
 
 ## SubLive vs Whisperr 一览
 
@@ -27,7 +27,7 @@ SubLive 和 Whisperr 都能显示实时翻译字幕，但做法不同。Whisperr
 | 翻译地点 | 在你的 iPhone 上 — 设置后可离线使用 | 在 Whisperr 的服务器上 — 需要联网 |
 | 你的声音 | 绝不离开手机 | 送到 Whisperr 服务器实时处理，用完即删 |
 | 语言数 | 识别 11 种、目标 21 种 | 网站列出 62 种（网页版） |
-| App Store 评分 | 0 条（美国） | 4.4 星（G2 4.8、Google Play 4.6） |
+| App Store 评分 | 0 条（美国） | 4.0 星、143 条（G2 4.8、Google Play 4.6） |
 | 延迟 | 未公布 | 约 0.2 秒（Whisperr 自称） |
 | Weverse 直播 | 与任何 App 相同的 System Audio 流程 | 有 Weverse 专属指南；浮动字幕或分页抓取 |
 | Viki 韩剧 | 与任何 App 相同的 System Audio 流程 | 有 Viki 专属指南 |
@@ -38,7 +38,7 @@ SubLive 和 Whisperr 都能显示实时翻译字幕，但做法不同。Whisperr
 | 屏幕文字翻译 | 无 | 无 — 只翻译声音 |
 | 逐字稿 | 手机内保留 500 条历史记录 | 只有开启 Save to Cloud 才会存到账号 |
 
-来源：Whisperr 的事实来自 [whisperr.co](https://whisperr.co/)——[Weverse](https://whisperr.co/use-cases/translate-weverse-live/)、[Viki](https://whisperr.co/use-cases/translate-viki-subtitles/) 与[播客](https://whisperr.co/use-cases/translate-podcast/)页面——以及其[美国 App Store 页面](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888)。全部于 2026-12-02 核对。SubLive 的事实来自 SubLive 自己的 App Store 页面与网站。
+来源：Whisperr 的事实来自 [whisperr.co](https://whisperr.co/)——[Weverse](https://whisperr.co/use-cases/translate-weverse-live/)、[Viki](https://whisperr.co/use-cases/translate-viki-subtitles/) 与[播客](https://whisperr.co/use-cases/translate-podcast/)页面——以及其[美国 App Store 页面](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888)。全部于 2026-12-03 核对。SubLive 的事实来自 SubLive 自己的 App Store 页面与网站。
 
 ## Whisperr 比我们强的地方
 
@@ -49,7 +49,21 @@ Whisperr 有几项 SubLive 没有的功能——如果你需要其中任何一�
 - **广播模式：** 分享链接，每位观众用自己的语言阅读。
 - **语音模式：** 把翻译念出来，不用动手也能听。
 - **语言更多：** 网站列出 62 种，我们是识别 11 种、目标 21 种。
-- **实绩：** App Store 4.4 星、G2 4.8、Google Play 4.6。SubLive 的美国评分是 0 条。
+- **实绩：** App Store 4.0 星（143 条）、G2 4.8、Google Play 4.6。SubLive 的美国评分是 0 条。
+
+## 用户都在抱怨什么
+
+Whisperr 在美国 App Store 有 143 条评分、4.0 星，大多数用户是满意的。反复出现的抱怨是：
+
+- **语言包下载不下来。**
+  > "I have been trying to download the language for the last hour and nothing downloaded. The app was not responding my subscriptions too."
+  > 译文：我已经试了一个小时下载语言，什么都没下载下来。App 对我的订阅也没有反应。
+- **卡在第一个界面。** 有用户反映 App 在初始设置界面就卡住了，还没用上就动不了。
+- **翻错人、翻错语言。** 有用户反映字幕翻的是房间里另一个人的话，或者聊到一半 App 自己切到了没人要的语言。
+- **Mac 上的问题。** 在 Mac 上：翻译复制不了、语音识别权限过不了、买断的购买记录 App 里找不到。
+- **用户想要的。** 评论里最常被提到的改进很简单：
+  > "Provide lifetime free access."
+  > 译文：提供终身免费使用。
 
 ## 我们不会做的事
 
