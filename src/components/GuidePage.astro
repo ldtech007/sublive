@@ -1,10 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { alternatesFor } from '../i18n/langs.ts';
+import { appStoreUrl } from '../lib/appStore.ts';
 import { parseGuideBody, faqPageJsonLd, howToJsonLd } from '../lib/guideJsonLd.ts';
 const { lang, dict, guide, related } = Astro.props;
 const { Content } = await guide.render();
-const APP_STORE = 'https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871';
+const APP_STORE = appStoreUrl(lang);
 const prefix = lang === 'en' ? '' : `/${lang}`;
 const guideHref = (slug) => `${prefix}/guides/${slug}`;
 const slug = guide.slug.split('/').pop();
