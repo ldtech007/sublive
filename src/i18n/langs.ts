@@ -6,8 +6,9 @@
 // Adding a language later = one entry here + one dict file (src/i18n/<code>.ts)
 // + guide files under src/content/guides/<code>/.
 //
-// zh-cn is aimed at OVERSEAS Chinese users. SubLive is not listed in the
-// mainland China App Store, so zh-cn copy must not assume a mainland listing.
+// zh-cn is aimed at Simplified Chinese readers, including users in mainland
+// China. SubLive is listed in the mainland China App Store as well as the
+// US App Store; zh-cn pages link to the China listing (see src/lib/appStore.ts).
 
 export interface LangInfo {
   /** Lowercase URL segment / dict key, e.g. 'pt-br'. */
