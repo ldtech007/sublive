@@ -1,9 +1,9 @@
 ---
-title: "Revisa, copia y comparte tu historial de traducciones"
+title: "Revisa y comparte tu historial de traducciones"
 scenario: "Historial de traducciones"
 category: "customise"
 pair: "Últimos 500 elementos"
-dek: "SubLive guarda tus traducciones para que una buena frase de un en vivo o una oración clave de una reunión no se pierda cuando la ventana PiP siga adelante. El historial guarda los 500 elementos más recientes."
+dek: "SubLive guarda tus traducciones: una buena frase de un en vivo o una oración clave de una reunión no se pierde. Historial: los 500 más recientes."
 meta:
   - "⏱ 1 min de lectura"
   - "3 pasos"
