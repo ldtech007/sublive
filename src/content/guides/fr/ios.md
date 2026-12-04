@@ -1,9 +1,9 @@
 ---
-title: "Démarrer System Audio"
+title: "Sous-titres en direct sur toutes les vidéos iPhone"
 scenario: "iOS 26.4+"
 category: "help"
 pair: "iOS 26.4+"
-dek: "System Audio démarre toujours de la même façon : choisissez SubLive dans le sélecteur système, touchez « Démarrer la diffusion » et attendez le compte à rebours. SubLive nécessite iOS 26.4 ou version ultérieure."
+dek: "Sous-titres en direct sur toutes les vidéos de votre iPhone, même sans sous-titres. Démarrez System Audio dans SubLive et lancez la vidéo."
 meta:
   - "⏱ 2 min de lecture"
   - "iOS 26.4+"
@@ -11,6 +11,8 @@ cardTitle: "Démarrer System Audio."
 cardDek: "Choisissez SubLive dans le sélecteur système, touchez « Démarrer la diffusion » et attendez le compte à rebours — les mêmes étapes sur toutes les versions."
 updated: "2026-12-01"
 ---
+
+Oui. Ouvrez SubLive, démarrez System Audio et lancez n'importe quelle vidéo : les sous-titres apparaissent dans une fenêtre flottante, même si la vidéo n'a pas de sous-titres. La traduction se fait sur votre iPhone ; votre audio ne quitte jamais le téléphone.
 
 ### Étape 0 : Préparez les ressources
 
