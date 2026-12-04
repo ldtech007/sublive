@@ -1,9 +1,9 @@
 ---
-title: "Modifier le style, la taille et les couleurs des sous-titres"
+title: "Modifier le style et les couleurs des sous-titres"
 scenario: "Style des sous-titres"
 category: "customise"
 pair: "Fenêtre PiP"
-dek: "La fenêtre PiP peut afficher les deux langues, uniquement la traduction, ou uniquement l'original — et vous contrôlez la taille du texte et les couleurs pour que les sous-titres restent lisibles sur une vidéo claire ou sombre."
+dek: "La fenêtre PiP affiche les deux langues, la traduction seule ou l'original seul. La taille et les couleurs, c'est vous qui choisissez."
 meta:
   - "⏱ 1 min de lecture"
   - "3 étapes"
