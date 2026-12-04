@@ -1,9 +1,9 @@
 ---
-title: "System Audio 시작하기"
+title: "아이폰의 모든 영상에 실시간 자막"
 scenario: "iOS 26.4+"
 category: "help"
 pair: "iOS 26.4+"
-dek: "SubLive의 System Audio는 iOS 26.4 이상 모든 버전에서 시작 방법이 똑같아요. 시스템 선택 화면에서 SubLive를 고르고 「브로드캐스트 시작」을 누른 뒤 카운트다운을 기다리면 돼요. 그게 전부예요."
+dek: "자막이 없는 영상에도 iPhone의 모든 영상에 실시간 자막을 달 수 있어요. SubLive에서 System Audio를 시작하고 영상을 재생하면 자막이 영상 위에 떠요."
 meta:
   - "⏱ 2분 분량"
   - "System Audio"
@@ -12,6 +12,8 @@ cardTitle: "System Audio, 한 번만 설정하면 돼요."
 cardDek: "시스템 선택 화면에서 SubLive를 고르고 「브로드캐스트 시작」을 누르면 끝이에요. iOS 26.4 이상 모든 버전에서 같은 단계예요."
 updated: "2026-12-01"
 ---
+
+네. SubLive를 열고 System Audio를 시작한 뒤 아무 영상이나 재생하세요. 자막이 없는 영상에도 자막이 플로팅 창에 나타나요. 번역은 iPhone 안에서 이뤄지고, 오디오는 휴대폰 밖으로 나가지 않아요.
 
 ### Step 0: 시작하기 전에 다운로드를 끝내세요
 
