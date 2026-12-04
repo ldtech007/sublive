@@ -1,9 +1,9 @@
 ---
-title: "Cambia el estilo, el tamaño y los colores de los subtítulos"
+title: "Cambia el estilo y los colores de los subtítulos"
 scenario: "Estilo de subtítulos"
 category: "customise"
 pair: "Ventana PiP"
-dek: "La ventana PiP puede mostrar ambos idiomas, solo la traducción o solo el original, y tú controlas el tamaño del texto y los colores para que los subtítulos se lean bien sobre video claro u oscuro."
+dek: "La ventana PiP muestra ambos idiomas, solo la traducción o solo el original. El tamaño y los colores los eliges tú."
 meta:
   - "⏱ 1 min de lectura"
   - "3 pasos"
