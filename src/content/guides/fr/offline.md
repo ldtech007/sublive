@@ -14,6 +14,8 @@ cardDek: "Après le premier téléchargement, la reconnaissance vocale et la tra
 updated: "2026-12-01"
 ---
 
+Oui. SubLive traduit entièrement sur l'appareil : la reconnaissance vocale et la traduction se font sur votre iPhone, et votre audio n'est jamais envoyé en ligne. Téléchargez une fois les ressources vocales et les packs de langues — cela nécessite Internet — et ensuite, plus aucune connexion n'est nécessaire pendant la traduction.
+
 ### Étape 0 : En ligne : Download Speech
 
 Quand vous êtes connecté, touchez **“Download Speech”** pour chaque langue source dont vous aurez besoin, et attendez **“Speech Ready”**.
