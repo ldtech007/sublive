@@ -14,6 +14,8 @@ cardDek: "Traduza um vídeo do YouTube sem legendas traduzindo o áudio dele com
 updated: "2026-12-01"
 ---
 
+Sim. O SubLive traduz o áudio de um vídeo do YouTube para legendas bilíngues ao vivo, mesmo quando o vídeo não tem legendas. Inicie o System Audio no SubLive e depois reproduza o vídeo — as legendas flutuam sobre o YouTube em uma janela picture-in-picture.
+
 ### Passo 0: Antes do Start: termine os downloads
 
 O “Start Translation” só é liberado depois que os recursos do seu par estão no celular:
