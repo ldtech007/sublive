@@ -1,9 +1,9 @@
 ---
-title: "Traduce una reunión en vivo o una conversación cara a cara"
+title: "Traduce una reunión en vivo o cara a cara"
 scenario: "Modo Microphone"
 category: "everyday"
 pair: "Sin diálogo de uso compartido"
-dek: "Para personas en la misma sala — una reunión, una clase, una conversación de viaje — usa el modo Microphone. Escucha a través del micrófono de tu iPhone, así que no hay diálogo de uso compartido del sistema ni selector de transmisión."
+dek: "Para personas en la misma sala — una reunión, una clase, una conversación de viaje — usa el modo Microphone. Escucha por el micrófono de tu iPhone."
 meta:
   - "⏱ 2 min de lectura"
   - "3 pasos"
