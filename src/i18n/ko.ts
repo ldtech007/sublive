@@ -153,6 +153,10 @@ export const dict = {
   wechatTipText: "위챗에서는 App Store를 열 수 없습니다. 오른쪽 위의 ···를 탭한 뒤 “Safari에서 열기”를 선택하고 다운로드하세요.",
   wechatTipClose: "확인",
   guideCtaTitle: "다음 라이브에서 바로 써 보세요",
+  subscribeTitle: "일주일에 한 번, 자막 꿀팁",
+  subscribeText: "일주일에 한 통, 외국 영상을 더 재미있게 보는 작은 팁을 보내드립니다. 자막으로 볼 만한 드라마, Weverse 라이브 따라가는 법, 아이폰 자막 활용법. 광고 없음. 언제든 구독 해지 가능.",
+  subscribeEmailPlaceholder: "이메일 주소",
+  subscribeButton: "무료 구독",
   guideCtaText: "3일 무료 체험 시작 • Unlock SubLive Pro • iOS 26.4+",
   guideKeepReading: "계속 읽기",
 
