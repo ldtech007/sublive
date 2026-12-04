@@ -1,9 +1,9 @@
 ---
-title: "Sem legendas aparecendo? Cinco verificações, em ordem"
+title: "Sem legendas? Cinco verificações, em ordem"
 scenario: "Solução de problemas"
 category: "help"
 pair: "Pacote e cota"
-dek: "Quase todo caso de “não está funcionando” é um destes cinco: o vídeo está pausado, o conteúdo é protegido por DRM, o idioma de origem está errado, o pacote não está pronto ou a cota grátis acabou."
+dek: "Quase todo “não está funcionando” é um destes cinco: vídeo pausado, conteúdo com DRM, idioma de origem errado, pacote não pronto ou cota grátis acabada."
 meta:
   - "⏱ 2 min de leitura"
   - "5 verificações"
