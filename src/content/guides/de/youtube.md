@@ -14,6 +14,8 @@ cardDek: "Übersetzen Sie ein YouTube-Video ohne Untertitel, indem Sie seinen To
 updated: "2026-12-01"
 ---
 
+Ja. SubLive übersetzt den Ton eines YouTube-Videos in Live-Untertitel in zwei Sprachen — auch wenn das Video keine Untertitel hat. Starten Sie System Audio in SubLive und spielen Sie dann das Video ab: Die Untertitel schweben in einem Bild-in-Bild-Fenster über YouTube.
+
 ### Schritt 0: Vor dem Start: Downloads abschließen
 
 „Start Translation“ wird erst aktiviert, wenn die Ressourcen für Ihr Paar auf dem Telefon sind:
