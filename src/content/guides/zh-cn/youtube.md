@@ -14,6 +14,8 @@ cardDek: "用 System Audio 翻译音频，翻译没有字幕的 YouTube 视频�
 updated: "2026-12-01"
 ---
 
+可以。SubLive 会把 YouTube 视频的音频翻成实时双语字幕，即使视频没有字幕也一样。在 SubLive 启动 System Audio，再播放视频，字幕就会以画中画窗口悬浮在 YouTube 上方。
+
 ### Step 0: 开始之前：先完成下载
 
 “Start Translation” 只有在语言对的资源已经装到手机上之后才会启用：
