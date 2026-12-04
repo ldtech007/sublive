@@ -14,6 +14,8 @@ cardDek: "Nach dem ersten Download laufen Apples Sprach- und Übersetzungsfunkti
 updated: "2026-12-01"
 ---
 
+Ja. SubLive übersetzt vollständig auf dem Gerät: Spracherkennung und Übersetzung laufen auf Ihrem iPhone, und Ihr Ton wird niemals hochgeladen. Laden Sie die Sprachressourcen und Sprachpakete einmal herunter — dafür braucht es Internet — danach ist beim Übersetzen keine Verbindung mehr nötig.
+
 ### Schritt 0: Während Sie online sind: Download Speech
 
 Tippen Sie bei bestehender Verbindung auf **„Download Speech“** für jede Ausgangssprache, die Sie brauchen, und warten Sie auf **„Speech Ready“**.
