@@ -224,6 +224,14 @@ details p{color:var(--muted);margin:0 0 14px}
 .cta-card{max-width:760px;background:var(--ink);color:var(--bg);border-radius:24px;padding:28px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;margin:28px 0 56px}
 .cta-card h3{font-size:28px;color:var(--bg)}
 .cta-card p{opacity:.75;margin:6px 0 0}
+.subscribe-card{max-width:760px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:28px;margin:28px 0;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.subscribe-card h3{font-size:26px;margin:0}
+.subscribe-card p{color:var(--muted);margin:6px 0 0;max-width:560px}
+.subscribe-card form{flex:1;min-width:260px}
+.subscribe-row{display:flex;gap:10px;flex-wrap:wrap}
+.subscribe-row input{flex:1;min-width:200px;border:1.5px solid var(--line);border-radius:999px;padding:12px 18px;font-size:15px;font-family:inherit;background:var(--bg);color:var(--ink)}
+.subscribe-row input:focus{outline:2px solid var(--brand,#2e80fc);outline-offset:1px}
+@media(max-width:720px){.subscribe-card{padding:22px}.subscribe-row .btn{width:100%}}
 .related{padding:0 0 64px}
 footer{border-top:1px solid var(--line);padding:28px 0 36px;color:var(--muted);font-size:14px}
 .foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
