@@ -1,9 +1,9 @@
 ---
-title: "Cómo traducir un TikTok LIVE en iPhone en tiempo real"
+title: "Traduce un TikTok LIVE en iPhone en tiempo real"
 scenario: "TikTok LIVE"
 category: "video"
 pair: "Cualquier par compatible"
-dek: "No hay ninguna función específica para TikTok en SubLive. Un TikTok LIVE se traduce con el mismo flujo genérico de System Audio que cualquier otra app. Aquí están los pasos exactos."
+dek: "No hay ninguna función específica para TikTok en SubLive. Un TikTok LIVE se traduce con el mismo flujo de System Audio que cualquier otra app."
 meta:
   - "⏱ 2 min de lectura"
   - "3 pasos"
