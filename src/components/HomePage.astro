@@ -1,6 +1,7 @@
 ---
 const { lang, dict, guides } = Astro.props;
 import { homeFaq } from '../lib/faq.ts';
+import SubscribeCard from './SubscribeCard.astro';
 import { appStoreUrl } from '../lib/appStore.ts';
 const prefix = lang === 'en' ? '' : `/${lang}`;
 const guideHref = (slug) => `${prefix}/guides/${slug}`;
@@ -195,6 +196,7 @@ const pickerImg = {
   <button class="btn btn-ghost show-more" id="showMoreBtn" type="button" onclick="showMoreGuides()">{dict.showMore}</button>
   <p class="guide-count" id="guideCount"></p>
 </div>
+<SubscribeCard dict={dict} />
 <section class="block" id="pricing" style="padding-top:12px">
 <div class="wrap">
 <div class="kicker">{dict.pricingKicker}</div>
