@@ -1,9 +1,9 @@
 ---
-title: "開始使用 System Audio"
+title: "iPhone 任何影片都有即時字幕"
 scenario: "iOS 26.4+"
 category: "help"
 pair: "iOS 26.4+"
-dek: "SubLive 需要 iOS 26.4 或以上版本。開始 System Audio 的流程只有一套，在所有版本上都一樣：在系統選單裡選 SubLive，點「開始直播」，等倒數結束就能開始翻譯。"
+dek: "任何影片都能在 iPhone 上看到即時字幕，就算原本沒有字幕也一樣。在 SubLive 啟動 System Audio，播放影片，字幕就會浮現在影片上方。"
 meta:
   - "⏱ 2 分鐘閱讀"
   - "System Audio"
@@ -12,6 +12,8 @@ cardTitle: "開始使用 System Audio。"
 cardDek: "一套流程適用所有版本：在系統選單裡選 SubLive，點「開始直播」，等倒數結束就能開始翻譯。"
 updated: "2026-12-01"
 ---
+
+可以。打開 SubLive，啟動 System Audio，再播放任何影片——即使影片沒有字幕，字幕也會出現在浮動視窗裡。翻譯在你的 iPhone 上完成，音訊絕不會離開手機。
 
 ### Step 0: 開始之前：先完成下載
 
