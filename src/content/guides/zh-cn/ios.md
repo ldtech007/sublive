@@ -1,9 +1,9 @@
 ---
-title: "开始使用 System Audio"
+title: "iPhone 任何视频都有实时字幕"
 scenario: "iOS 26.4+"
 category: "help"
 pair: "iOS 26.4+"
-dek: "SubLive 最低支持 iOS 26.4。开始 System Audio 的步骤在每个版本上都一样：先在系统菜单里选 SubLive，再点「开始直播」，等倒计时结束。"
+dek: "任何视频都能在 iPhone 上看到实时字幕，就算原本没有字幕也一样。在 SubLive 启动 System Audio，播放视频，字幕就会悬浮在视频上方。"
 meta:
   - "⏱ 约 2 分钟"
   - "1 套流程"
@@ -12,6 +12,8 @@ cardTitle: "开始使用 System Audio。"
 cardDek: "一套流程，任何版本都一样：在系统菜单里选 SubLive，点「开始直播」，等倒计时。"
 updated: "2026-12-01"
 ---
+
+可以。打开 SubLive，启动 System Audio，再播放任何视频——即使视频没有字幕，字幕也会出现在悬浮窗口里。翻译在你的 iPhone 上完成，音频绝不会离开手机。
 
 ### Step 0: 开始之前：先完成下载
 
