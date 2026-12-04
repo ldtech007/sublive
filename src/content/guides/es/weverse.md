@@ -1,9 +1,9 @@
 ---
-title: "Cómo traducir un en vivo de Weverse en iPhone en tiempo real"
+title: "Traduce un Weverse en vivo en iPhone"
 scenario: "Weverse • LIVE de K-pop"
 category: "video"
 pair: "KO → tu idioma"
-dek: "SubLive no tiene ninguna integración especial con Weverse, y no la necesita. Traduce el audio del en vivo con el mismo flujo genérico de System Audio que todas las demás apps. Aquí están los pasos exactos."
+dek: "SubLive no tiene integración especial con Weverse, y no la necesita. Traduce el audio del en vivo con el mismo flujo de System Audio que las demás apps."
 meta:
   - "⏱ 2 min de lectura"
   - "3 pasos"
