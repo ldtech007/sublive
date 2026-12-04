@@ -14,6 +14,8 @@ cardDek: "Después de la primera descarga, la voz y la traducción de Apple func
 updated: "2026-12-01"
 ---
 
+Sí. SubLive traduce por completo en el dispositivo: el reconocimiento de voz y la traducción se hacen en tu iPhone, y tu audio nunca se sube a ningún servidor. Descarga los recursos de voz y los paquetes de idiomas una sola vez —eso sí necesita internet— y después ya no necesitas conexión mientras traduces.
+
 ### Paso 0: Con conexión: Download Speech
 
 Con conexión, toca **“Download Speech”** para cada idioma de origen que vayas a necesitar y espera a que aparezca **“Speech Ready”**.
