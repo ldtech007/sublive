@@ -3,7 +3,7 @@ title: "Keine Untertitel? Fünf Prüfungen, der Reihe nach"
 scenario: "Fehlerbehebung"
 category: "help"
 pair: "Paket & Kontingent"
-dek: "Fast jeder Fall von „es funktioniert nicht“ ist einer dieser fünf: Das Video ist pausiert, der Inhalt ist DRM-geschützt, die Ausgangssprache ist falsch, das Paket ist nicht bereit oder das kostenlose Kontingent ist aufgebraucht."
+dek: "Fast jeder „es funktioniert nicht“-Fall ist einer dieser fünf: Video pausiert, DRM-Inhalt, falsche Sprache, Paket nicht bereit, Kontingent leer."
 meta:
   - "⏱ 2 Min. Lesezeit"
   - "5 Prüfungen"
