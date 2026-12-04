@@ -14,6 +14,8 @@ cardDek: "After the first download, speech and translation run on your iPhone �
 updated: "2026-12-01"
 ---
 
+Yes. SubLive translates fully on-device: speech recognition and translation run on your iPhone, and your audio is never uploaded. Download the speech resources and language packs once — that needs internet — and after that, no connection is needed while you translate.
+
 ### Step 0: While online: Download Speech
 
 On a connection, tap **“Download Speech”** for each source language you'll need and wait for **“Speech Ready”**.
