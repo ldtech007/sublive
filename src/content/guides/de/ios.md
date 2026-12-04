@@ -1,9 +1,9 @@
 ---
-title: "System Audio starten"
+title: "Live-Untertitel für jedes Video auf dem iPhone"
 scenario: "iOS 26.4+"
 category: "help"
 pair: "iOS 26.4+"
-dek: "System Audio starten ist auf jeder iOS-Version derselbe Ablauf: SubLive in der Systemauswahl wählen, auf „Übertragung starten“ tippen und den Countdown abwarten. Dieser eine Ablauf gilt auf iOS 26.4 und auf jeder neueren Version."
+dek: "Live-Untertitel für jedes Video auf Ihrem iPhone, auch ohne Untertitel. System Audio in SubLive starten, Video abspielen — die Untertitel schweben darüber."
 meta:
   - "⏱ 2 Min. Lesezeit"
   - "3 Schritte"
@@ -12,6 +12,8 @@ cardTitle: "System Audio starten."
 cardDek: "Ein Ablauf für jede iOS-Version — SubLive in der Systemauswahl wählen, auf „Übertragung starten“ tippen, Countdown abwarten."
 updated: "2026-12-01"
 ---
+
+Ja. Öffnen Sie SubLive, starten Sie System Audio und spielen Sie ein beliebiges Video ab — die Untertitel erscheinen in einem schwebenden Fenster, auch wenn das Video keine Untertitel hat. Die Übersetzung läuft auf Ihrem iPhone; Ihr Ton verlässt das Telefon nie.
 
 ### Schritt 0: Vor dem Start: Downloads abschließen
 
