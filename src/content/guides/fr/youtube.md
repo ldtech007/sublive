@@ -14,6 +14,8 @@ cardDek: "Traduisez une vidéo YouTube sans sous-titres en traduisant son audio 
 updated: "2026-12-01"
 ---
 
+Oui. SubLive traduit l'audio d'une vidéo YouTube en sous-titres bilingues en direct, même si la vidéo n'a pas de sous-titres. Démarrez System Audio dans SubLive, puis lancez la vidéo : les sous-titres flottent au-dessus de YouTube dans une fenêtre picture-in-picture.
+
 ### Étape 0 : Avant de démarrer : terminez les téléchargements
 
 “Start Translation” n'est activé qu'une fois les ressources de votre paire présentes sur le téléphone :
