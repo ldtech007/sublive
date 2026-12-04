@@ -1,9 +1,9 @@
 ---
-title: "Utiliser SubLive hors ligne après avoir téléchargé les packs de langues"
+title: "Utiliser SubLive hors ligne, packs téléchargés"
 scenario: "Utilisation hors ligne"
 category: "everyday"
 pair: "Download Pack"
-dek: "La reconnaissance vocale et la traduction se font directement sur votre iPhone — une fois leurs ressources téléchargées. Le premier téléchargement nécessite Internet ; traduire ensuite, non."
+dek: "La voix et la traduction se font sur votre iPhone, une fois leurs ressources téléchargées. Le premier téléchargement nécessite Internet, ensuite non."
 meta:
   - "⏱ 2 min de lecture"
   - "3 étapes"
