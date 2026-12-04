@@ -1,9 +1,9 @@
 ---
-title: "Use o SubLive offline depois de baixar os pacotes de idiomas"
+title: "Use o SubLive offline depois de baixar os pacotes"
 scenario: "Uso offline"
 category: "everyday"
 pair: "Download Pack"
-dek: "O reconhecimento de fala e a tradução rodam no seu iPhone — depois que os recursos deles são baixados. O primeiro download precisa de internet; traduzir depois, não."
+dek: "A fala e a tradução rodam no seu iPhone, depois que os recursos são baixados. O primeiro download precisa de internet; traduzir depois, não."
 meta:
   - "⏱ 2 min de leitura"
   - "3 passos"
