@@ -3,7 +3,7 @@ title: "Übersetzungsverlauf ansehen, kopieren und teilen"
 scenario: "Übersetzungsverlauf"
 category: "customise"
 pair: "Letzte 500 Einträge"
-dek: "SubLive speichert Ihre Übersetzungen, damit eine gute Zeile aus einem Live oder ein wichtiger Satz aus einem Meeting nicht verloren geht, wenn das PiP-Fenster weiterläuft. Der Verlauf enthält die neuesten 500 Einträge."
+dek: "SubLive speichert Ihre Übersetzungen — die besten Zeilen aus Lives und Meetings gehen nicht verloren. Die neuesten 500 Einträge im Verlauf."
 meta:
   - "⏱ 1 Min. Lesezeit"
   - "3 Schritte"
