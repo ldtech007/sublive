@@ -14,6 +14,8 @@ cardDek: "Depois do primeiro download, a fala e a tradução rodam no aparelho �
 updated: "2026-12-01"
 ---
 
+Sim. O SubLive traduz totalmente no aparelho: o reconhecimento de fala e a tradução rodam no seu iPhone, e seu áudio nunca é enviado para nenhum servidor. Baixe os recursos de fala e os pacotes de idiomas uma vez — isso precisa de internet — e depois disso não é preciso conexão enquanto você traduz.
+
 ### Passo 0: Com internet: Download Speech
 
 Com conexão, toque em **“Download Speech”** para cada idioma de origem que você vai precisar e aguarde **“Speech Ready”**.
