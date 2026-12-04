@@ -14,6 +14,8 @@ cardDek: "Traduce un video de YouTube sin subtítulos traduciendo su audio con S
 updated: "2026-12-01"
 ---
 
+Sí. SubLive traduce el audio de un vídeo de YouTube a subtítulos bilingües en vivo, aunque el vídeo no tenga subtítulos. Inicia System Audio en SubLive y luego reproduce el vídeo: los subtítulos flotan sobre YouTube en una ventana de picture-in-picture.
+
 ### Paso 0: Antes de Start: termina las descargas
 
 “Start Translation” se activa solo cuando los recursos de tu par ya están en el teléfono:
