@@ -3,7 +3,7 @@ title: "Untertitelstil, -größe und -farben ändern"
 scenario: "Untertitelstil"
 category: "customise"
 pair: "PiP-Fenster"
-dek: "Das PiP-Fenster kann beide Sprachen zeigen, nur die Übersetzung oder nur das Original — und Sie steuern Textgröße und Farben, damit die Untertitel über hellem oder dunklem Video lesbar bleiben."
+dek: "Das PiP-Fenster zeigt beide Sprachen, nur die Übersetzung oder nur das Original. Größe und Farben steuern Sie selbst — die Untertitel bleiben lesbar."
 meta:
   - "⏱ 1 Min. Lesezeit"
   - "3 Schritte"
