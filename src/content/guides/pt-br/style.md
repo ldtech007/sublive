@@ -3,7 +3,7 @@ title: "Mude o estilo, o tamanho e as cores das legendas"
 scenario: "Estilo das legendas"
 category: "customise"
 pair: "Janela PiP"
-dek: "A janela PiP pode mostrar os dois idiomas, só a tradução ou só o original — e você controla o tamanho e as cores do texto para as legendas continuarem legíveis sobre vídeos claros ou escuros."
+dek: "A janela PiP mostra os dois idiomas, só a tradução ou só o original. Tamanho e cores você escolhe, para legendas sempre legíveis."
 meta:
   - "⏱ 1 min de leitura"
   - "3 passos"
