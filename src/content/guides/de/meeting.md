@@ -1,9 +1,9 @@
 ---
-title: "Ein Live-Meeting oder ein Gespräch von Angesicht zu Angesicht übersetzen"
+title: "Ein Live-Meeting oder ein Gespräch übersetzen"
 scenario: "Microphone-Modus"
 category: "everyday"
 pair: "Kein Freigabedialog"
-dek: "Für Menschen im selben Raum — ein Meeting, ein Kurs, ein Gespräch auf Reisen — nutzen Sie den Microphone-Modus. Er hört über das Mikrofon Ihres iPhones zu, daher gibt es keinen System-Freigabedialog und keine zusätzliche Auswahl."
+dek: "Für Menschen im selben Raum — Meeting, Kurs oder Gespräch auf Reisen — nutzen Sie den Microphone-Modus. Er hört über das Mikrofon Ihres iPhones zu."
 meta:
   - "⏱ 2 Min. Lesezeit"
   - "3 Schritte"
