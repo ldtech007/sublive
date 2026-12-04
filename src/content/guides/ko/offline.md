@@ -14,6 +14,8 @@ cardDek: "첫 다운로드가 끝나면 음성과 번역이 휴대폰 안에서 
 updated: "2026-12-01"
 ---
 
+네. SubLive는 완전히 기기 안에서 번역해요. 음성 인식과 번역이 iPhone 안에서 동작하고, 오디오는 절대 업로드되지 않아요. 음성 리소스와 언어 팩을 한 번만 다운로드하세요. 그때만 인터넷이 필요하고, 그 뒤로는 번역 중에 연결이 필요 없어요.
+
 ### Step 0: 온라인일 때 Download Speech를 하세요
 
 연결된 상태에서 필요할 원본 언어마다 <strong>“Download Speech”</strong>를 누르고 <strong>“Speech Ready”</strong>가 될 때까지 기다리세요.
