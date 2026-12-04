@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import SubscribeCard from './SubscribeCard.astro';
 import { alternatesFor } from '../i18n/langs.ts';
 import { appStoreUrl } from '../lib/appStore.ts';
 import { parseGuideBody, faqPageJsonLd, howToJsonLd } from '../lib/guideJsonLd.ts';
@@ -39,6 +40,7 @@ const jsonLdExtra = [
 <span><small>{dict.ctaDownloadSmall}</small><strong>{dict.ctaDownloadStrong}</strong></span>
 </a>
 </div>
+<SubscribeCard dict={dict} />
 <h2 style="margin-top:28px">{dict.guideKeepReading}</h2>
 <div class="guides" style="margin-top:14px">
 {related.map((g) => (
