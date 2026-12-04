@@ -14,6 +14,8 @@ cardDek: "字幕のないYouTube動画を、System Audioで音声から翻訳し
 updated: "2026-12-01"
 ---
 
+はい。SubLiveはYouTube動画の音声を、字幕がなくてもライブのバイリンガル字幕に翻訳します。SubLiveでSystem Audioを開始してから動画を再生すれば、字幕がピクチャ・イン・ピクチャのウィンドウでYouTubeの上に表示されます。
+
 ### ステップ0：開始前にダウンロードを済ませる
 
 ペア用のリソースがスマホに入って初めて“Start Translation”が有効になります。
