@@ -1,9 +1,9 @@
 ---
-title: "Cómo iniciar System Audio"
+title: "Subtítulos en vivo en cualquier vídeo de iPhone"
 scenario: "iOS 26.4+"
 category: "help"
 pair: "iOS 26.4+"
-dek: "SubLive requiere iOS 26.4 o posterior, y el flujo para iniciar System Audio es el mismo en todas las versiones: elige SubLive en el selector del sistema, toca Iniciar transmisión y espera la cuenta regresiva."
+dek: "Subtítulos en vivo en cualquier vídeo de tu iPhone, aun sin subtítulos. Inicia System Audio en SubLive, reproduce el vídeo y los subtítulos flotan encima."
 meta:
   - "⏱ 2 min de lectura"
   - "iOS 26.4+"
@@ -11,6 +11,8 @@ cardTitle: "Cómo iniciar System Audio."
 cardDek: "Un solo flujo en todas las versiones: elige SubLive en el selector del sistema, toca Iniciar transmisión y espera la cuenta regresiva."
 updated: "2026-12-01"
 ---
+
+Sí. Abre SubLive, inicia System Audio y reproduce cualquier vídeo: los subtítulos aparecen en una ventana flotante, aunque el vídeo no tenga subtítulos. La traducción se hace en tu iPhone; tu audio nunca sale del teléfono.
 
 ### Paso 0: Termina las descargas antes de Start
 
