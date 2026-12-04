@@ -3,7 +3,7 @@ title: "Subtítulos en vivo para una reunión de Zoom"
 scenario: "Modo System Audio"
 category: "everyday"
 pair: "Inglés → chino"
-dek: "¿Te unes a una llamada de Zoom en un idioma que no sigues del todo? Usa el modo System Audio: SubLive capta el audio de Zoom, muestra subtítulos en vivo en una ventana flotante PiP y sigue traduciendo aunque cambies a tu app de notas."
+dek: "¿Una llamada de Zoom en un idioma que no sigues? Usa el modo System Audio: SubLive muestra subtítulos en vivo en una ventana PiP."
 meta:
   - "⏱ 2 min de lectura"
   - "3 pasos"
