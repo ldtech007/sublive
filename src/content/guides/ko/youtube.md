@@ -14,6 +14,8 @@ cardDek: "자막이 없는 YouTube 영상을 System Audio로 오디오부터 번
 updated: "2026-12-01"
 ---
 
+네. SubLive는 자막이 없는 YouTube 영상도 오디오를 라이브 이중 언어 자막으로 번역해요. SubLive에서 System Audio를 시작한 뒤 영상을 재생하면, 자막이 화면 속 화면(PiP) 창으로 YouTube 위에 떠요.
+
 ### Step 0: 시작하기 전에 다운로드를 끝내세요
 
 해당 쌍의 리소스가 휴대폰에 있어야 “Start Translation”이 활성화돼요.
