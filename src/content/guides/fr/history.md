@@ -1,9 +1,9 @@
 ---
-title: "Revoir, copier et partager votre historique de traduction"
+title: "Revoir et partager votre historique de traduction"
 scenario: "Historique de traduction"
 category: "customise"
 pair: "500 derniers éléments"
-dek: "SubLive conserve vos traductions : une belle phrase d'un live ou une phrase clé d'une réunion ne disparaît pas quand la fenêtre PiP passe à autre chose. L'historique conserve les 500 derniers éléments."
+dek: "SubLive conserve vos traductions : une belle phrase d'un live ou une phrase clé d'une réunion ne disparaît pas. Historique : les 500 derniers éléments."
 meta:
   - "⏱ 1 min de lecture"
   - "3 étapes"
