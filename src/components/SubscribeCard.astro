@@ -1,0 +1,22 @@
+---
+import { SUBSCRIBE_FORM_ACTION, SUBSCRIBE_EMAIL_ENTRY } from '../lib/subscribe.ts';
+const { dict } = Astro.props;
+// Renders nothing until the Google Form endpoint is configured in
+// src/lib/subscribe.ts — never show a form that posts nowhere.
+const configured = SUBSCRIBE_FORM_ACTION !== '' && SUBSCRIBE_EMAIL_ENTRY !== '';
+---
+{configured && (
+<section class="subscribe-card" aria-label={dict.subscribeTitle}>
+  <div>
+    <h3>{dict.subscribeTitle}</h3>
+    <p>{dict.subscribeText}</p>
+  </div>
+  <form action={SUBSCRIBE_FORM_ACTION} method="POST">
+    <input type="hidden" name="fvv" value="1" />
+    <div class="subscribe-row">
+      <input type="email" name={SUBSCRIBE_EMAIL_ENTRY} placeholder={dict.subscribeEmailPlaceholder} aria-label={dict.subscribeEmailPlaceholder} required autocomplete="email" />
+      <button class="btn btn-dark" type="submit">{dict.subscribeButton}</button>
+    </div>
+  </form>
+</section>
+)}
