@@ -14,6 +14,8 @@ cardDek: "首次下载之后，语音和翻译都在你的手机上完成——�
 updated: "2026-12-01"
 ---
 
+可以。SubLive 完全在设备上翻译：语音识别和翻译都在你的 iPhone 上完成，音频绝不会上传。语音资源和语言包只要下载一次——那次需要联网——之后翻译时就不需要联网了。
+
 ### Step 0: 联网时：Download Speech
 
 在有网的时候，为每个会用到的源语言点 <strong>“Download Speech”</strong>，等它显示 **“Speech Ready”**。
