@@ -1,9 +1,9 @@
 ---
-title: "¿No aparecen subtítulos? Cinco revisiones, en orden"
+title: "Sin subtítulos: cinco revisiones, en orden"
 scenario: "Solución de problemas"
 category: "help"
 pair: "Paquete y cuota"
-dek: "Casi todos los casos de “no funciona” son una de estas cinco cosas: el video está en pausa, el contenido está protegido por DRM, el idioma de origen es incorrecto, el paquete no está listo o la cuota gratis se agotó."
+dek: "Casi todos los “no funciona” son una de estas cinco cosas: video en pausa, contenido con DRM, idioma incorrecto, paquete no listo o cuota agotada."
 meta:
   - "⏱ 2 min de lectura"
   - "5 revisiones"
