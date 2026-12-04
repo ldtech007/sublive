@@ -1,9 +1,9 @@
 ---
-title: "Comment traduire une vidéo YouTube sans sous-titres sur iPhone"
+title: "Traduire une vidéo YouTube sans sous-titres"
 scenario: "YouTube • Sans sous-titres"
 category: "video"
 pair: "Fonctionne sans sous-titres"
-dek: "La traduction automatique de YouTube nécessite une piste de sous-titres. SubLive, non — il traduit l'audio de la vidéo avec le même flux System Audio générique que pour toutes les apps. Il n'y a aucune intégration propre à YouTube."
+dek: "La traduction automatique de YouTube nécessite une piste de sous-titres. SubLive, non — il traduit l'audio de la vidéo avec System Audio."
 meta:
   - "⏱ 2 min de lecture"
   - "3 étapes"
