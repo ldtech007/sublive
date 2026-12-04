@@ -14,6 +14,8 @@ cardDek: "Translate a YouTube video with no captions by translating its audio wi
 updated: "2026-12-01"
 ---
 
+Yes. SubLive translates a YouTube video's audio into live bilingual subtitles, even when the video has no captions. Start System Audio in SubLive, then play the video — subtitles float over YouTube in a picture-in-picture window.
+
 ### Step 0: Before Start: finish the downloads
 
 “Start Translation” is enabled only after the resources for your pair are on the phone:
