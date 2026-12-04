@@ -1,9 +1,9 @@
 ---
-title: "Como iniciar o System Audio"
+title: "Legendas ao vivo em qualquer vídeo no iPhone"
 scenario: "iOS 26.4+"
 category: "help"
 pair: "iOS 26.4+"
-dek: "O SubLive precisa de iOS 26.4 ou posterior, e o jeito de começar o System Audio é o mesmo em todas as versões: escolha o SubLive no seletor do sistema, toque em «Iniciar transmissão» e aguarde a contagem regressiva."
+dek: "Legendas ao vivo em qualquer vídeo do seu iPhone, mesmo sem legendas. Inicie o System Audio no SubLive, reproduza o vídeo e as legendas flutuam sobre ele."
 meta:
   - "⏱ 2 min de leitura"
   - "iOS 26.4+"
@@ -11,6 +11,8 @@ cardTitle: "Como iniciar o System Audio."
 cardDek: "Um único fluxo para começar o System Audio: escolha o SubLive no seletor do sistema e toque em «Iniciar transmissão»."
 updated: "2026-12-01"
 ---
+
+Sim. Abra o SubLive, inicie o System Audio e reproduza qualquer vídeo — as legendas aparecem em uma janela flutuante, mesmo que o vídeo não tenha legendas. A tradução roda no seu iPhone; seu áudio nunca sai do celular.
 
 ### Passo 0: Deixe os downloads prontos
 
