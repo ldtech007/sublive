@@ -1,9 +1,9 @@
 ---
-title: "Wie man ein YouTube-Video ohne Untertitel auf dem iPhone übersetzt"
+title: "YouTube ohne Untertitel auf dem iPhone übersetzen"
 scenario: "YouTube • Keine Untertitel"
 category: "video"
 pair: "Funktioniert ohne CC"
-dek: "Die automatische YouTube-Übersetzung braucht eine Untertitelspur. SubLive nicht — es übersetzt den Ton des Videos mit demselben allgemeinen System-Audio-Ablauf, der für jede App verwendet wird. Es gibt keine YouTube-spezifische Integration."
+dek: "Die automatische YouTube-Übersetzung braucht eine Untertitelspur. SubLive nicht — es übersetzt den Ton des Videos mit System Audio, wie jede App."
 meta:
   - "⏱ 2 Min. Lesezeit"
   - "3 Schritte"
