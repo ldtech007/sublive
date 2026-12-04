@@ -1,9 +1,9 @@
 ---
-title: "Aucun sous-titre ? Cinq vérifications, dans l'ordre"
+title: "Sans sous-titres : cinq vérifications"
 scenario: "Dépannage"
 category: "help"
 pair: "Pack et quota"
-dek: "Presque tous les cas de « ça ne fonctionne pas » se ramènent à l'une de ces cinq causes : la vidéo est en pause, le contenu est protégé par DRM, la langue source est mauvaise, le pack n'est pas prêt, ou le quota gratuit est épuisé."
+dek: "Presque tous les « ça ne fonctionne pas » : vidéo en pause, contenu DRM, langue erronée, pack non prêt ou quota épuisé."
 meta:
   - "⏱ 2 min de lecture"
   - "5 vérifications"
