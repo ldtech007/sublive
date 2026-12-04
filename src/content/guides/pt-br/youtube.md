@@ -1,9 +1,9 @@
 ---
-title: "Como traduzir um vídeo do YouTube sem legendas no iPhone"
+title: "Traduza um vídeo do YouTube sem legendas no iPhone"
 scenario: "YouTube • Sem legendas"
 category: "video"
 pair: "Funciona sem CC"
-dek: "A tradução automática do YouTube precisa de uma faixa de legendas. O SubLive não — ele traduz o áudio do vídeo com o mesmo fluxo genérico de System Audio usado para qualquer app. Não há nenhuma integração específica com o YouTube."
+dek: "A tradução automática do YouTube precisa de uma faixa de legendas. O SubLive não — ele traduz o áudio do vídeo com System Audio, como qualquer app."
 meta:
   - "⏱ 2 min de leitura"
   - "3 passos"
