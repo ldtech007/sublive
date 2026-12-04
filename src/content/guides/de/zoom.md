@@ -3,7 +3,7 @@ title: "Live-Untertitel für ein Zoom-Meeting"
 scenario: "System-Audio-Modus"
 category: "everyday"
 pair: "Englisch → Chinesisch"
-dek: "Sie nehmen an einem Zoom-Anruf in einer Sprache teil, der Sie nicht ganz folgen können? Nutzen Sie den System-Audio-Modus — SubLive erfasst den Ton von Zoom, zeigt Live-Untertitel in einem schwebenden PiP-Fenster und übersetzt weiter, auch wenn Sie zu Ihrer Notizen-App wechseln."
+dek: "Zoom-Anruf in einer fremden Sprache? Der System-Audio-Modus zeigt Live-Untertitel im PiP-Fenster — auch in der Notizen-App."
 meta:
   - "⏱ 2 Min. Lesezeit"
   - "3 Schritte"
