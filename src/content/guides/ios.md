@@ -1,9 +1,9 @@
 ---
-title: "Starting System Audio"
+title: "Live subtitles on any video on iPhone"
 scenario: "iOS 26.4+"
 category: "help"
 pair: "iOS 26.4+"
-dek: "SubLive needs iOS 26.4 or later. Starting System Audio is the same on every version: pick SubLive, tap Start Broadcast, wait for the countdown."
+dek: "Get live subtitles on any video on your iPhone, even one with no captions. Start System Audio in SubLive, play the video, and subtitles float over it."
 meta:
   - "⏱ 2 min read"
   - "iOS 26.4+"
@@ -11,6 +11,8 @@ cardTitle: "Starting System Audio."
 cardDek: "One flow on every version — pick SubLive, tap Start Broadcast, and wait for the countdown."
 updated: "2026-12-01"
 ---
+
+Yes. Open SubLive, start System Audio, and play any video — subtitles appear in a floating window, even if the video has no captions. Translation runs on your iPhone; your audio never leaves the phone.
 
 ### How to start System Audio
 
