@@ -162,6 +162,10 @@ export const dict = {
   wechatTipText: "O WeChat não consegue abrir a App Store. Toque em ··· no canto superior direito, escolha “Abrir no Safari” e baixe.",
   wechatTipClose: "Entendi",
   guideCtaTitle: "Teste na próxima live",
+  subscribeTitle: "One subtitle tip a week",
+  subscribeText: "One email a week: one small idea that makes foreign shows easier to enjoy — which drama is worth the subtitles, how to follow a Weverse live, and iPhone subtitle tricks. No ads. Unsubscribe anytime.",
+  subscribeEmailPlaceholder: "Your email address",
+  subscribeButton: "Subscribe free",
   guideCtaText: "Começar o teste grátis de 3 dias • Unlock SubLive Pro • iOS 26.4+",
   guideKeepReading: "Continue lendo",
 
