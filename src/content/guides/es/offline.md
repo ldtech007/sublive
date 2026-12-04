@@ -1,9 +1,9 @@
 ---
-title: "Usa SubLive sin conexión después de descargar los paquetes de idiomas"
+title: "SubLive sin conexión tras descargar los paquetes"
 scenario: "Uso sin conexión"
 category: "everyday"
 pair: "Download Pack"
-dek: "El reconocimiento de voz y la traducción de Apple funcionan en tu iPhone, una vez descargados sus recursos. La primera descarga necesita internet; traducir después, no."
+dek: "La voz y la traducción de Apple funcionan en tu iPhone, una vez descargados sus recursos. La primera descarga necesita internet; traducir después, no."
 meta:
   - "⏱ 2 min de lectura"
   - "3 pasos"
