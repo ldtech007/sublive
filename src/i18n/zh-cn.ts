@@ -158,6 +158,10 @@ export const dict = {
   wechatTipText: "微信里打不开 App Store。点右上角 ···，选“在 Safari 中打开”，再点下载。",
   wechatTipClose: "知道了",
   guideCtaTitle: "下一场直播就试试",
+  subscribeTitle: "每周一个追剧小技巧",
+  subscribeText: "每周一封，讲一个让外剧更好看的小办法：哪部剧值得开字幕、Weverse 直播怎么跟、iPhone 字幕小技巧。不发广告，随时退订。",
+  subscribeEmailPlaceholder: "你的邮箱地址",
+  subscribeButton: "免费订阅",
   guideCtaText: "开始 3 天免费试用 • Unlock SubLive Pro • iOS 26.4+",
   guideKeepReading: "继续阅读",
 
