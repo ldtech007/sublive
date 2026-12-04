@@ -1,9 +1,9 @@
 ---
-title: "SubLive offline nutzen, nachdem Sprachpakete heruntergeladen wurden"
+title: "SubLive offline nach dem Sprachpaket-Download"
 scenario: "Offline-Nutzung"
 category: "everyday"
 pair: "Download Pack"
-dek: "Apples Spracherkennung und Übersetzung laufen auf Ihrem iPhone — sobald ihre Ressourcen heruntergeladen sind. Der erste Download braucht Internet; das Übersetzen danach nicht."
+dek: "Spracherkennung und Übersetzung laufen auf Ihrem iPhone, sobald die Ressourcen geladen sind. Nur der erste Download braucht Internet."
 meta:
   - "⏱ 2 Min. Lesezeit"
   - "3 Schritte"
