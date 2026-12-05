@@ -35,7 +35,7 @@ export const dict = {
   heroPill: "LIVE • iPhone용 PiP 자막",
   heroTitle: "SubLive — iPhone의 모든 동영상에 실시간 자막",
   heroAppStoreName: "App Store: “SubLive - Live Video Subtitles” • PiP Audio & Speech Translator",
-  heroLead: "어떤 영상이나 음성도 실시간으로 자막과 번역을 제공합니다. 떠다니는 PiP(Picture-in-Picture) 창이 다른 앱으로 전환해도 계속 번역해 드려요!",
+  heroLead: "어떤 영상이나 음성도 실시간 자막으로 보여주고, 내 언어로 바로 번역해요. 인식과 번역 모두 iPhone에서 처리되고, 업로드는 없어요. 떠다니는 PiP(Picture-in-Picture) 창이 다른 앱으로 전환해도 계속 번역해 드려요!",
   heroCtaGuides: "가이드 보기 ↓",
   heroMetaTrial: "3일 무료 체험",
   heroMetaIos: "iOS 26.4+",
