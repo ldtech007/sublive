@@ -30,7 +30,7 @@ export const dict = {
   heroPill: "LIVE • iPhone 浮動 PiP 字幕",
   heroTitle: "隨譯 SubLive — 為 iPhone 上的任何影片提供即時字幕",
   heroAppStoreName: "App Store：「SubLive - Live Video Subtitles」• PiP 音訊與語音翻譯",
-  heroLead: "任何影片或語音，即時字幕與翻譯。浮動子母畫面（PiP）視窗讓你切換到其他 App 時仍持續翻譯！",
+  heroLead: "任何影片或語音，即時字幕並即時翻譯成你的語言——辨識與翻譯都在 iPhone 本機完成，不上傳任何資料。浮動子母畫面（PiP）視窗讓你切換到其他 App 時仍持續翻譯！",
   heroCtaGuides: "查看指南 ↓",
   heroMetaTrial: "3 天免費試用",
   heroMetaIos: "iOS 26.4+",
