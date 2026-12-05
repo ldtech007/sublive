@@ -23,7 +23,7 @@
 export const dict = {
   // Page defaults (Layout falls back to these when a page passes no title).
   defaultTitle: "SubLive - Live Video Subtitles",
-  defaultDescription: "Live-Untertitel und Übersetzung in Echtzeit für jedes Video und jede Sprache. Das schwebende Bild-in-Bild-Fenster übersetzt weiter, auch wenn Sie zu anderen Apps wechseln!",
+  defaultDescription: "Live-Untertitel und Übersetzung in Echtzeit für jedes Video und jede Sprache. Das Bild-in-Bild-Fenster übersetzt weiter, auch in anderen Apps.",
 
   // Header nav + footer.
   navLogoAlt: "SubLive-App-Symbol",
@@ -46,7 +46,7 @@ export const dict = {
   heroPill: "LIVE • PiP-Untertitel für iPhone",
   heroTitle: "SubLive — Live-Untertitel für jedes Video auf dem iPhone",
   heroAppStoreName: "App Store: “SubLive - Live Video Subtitles” • PiP Audio & Speech Translator",
-  heroLead: "Live-Untertitel und Übersetzung in Echtzeit für jedes Video und jede Sprache. Das schwebende Bild-in-Bild-Fenster übersetzt weiter, auch wenn Sie zu anderen Apps wechseln!",
+  heroLead: "Live-Untertitel für jedes Video und jede Sprache – in Echtzeit in Ihre Sprache übersetzt. Erkennung und Übersetzung laufen auf Ihrem iPhone, nichts wird hochgeladen. Das schwebende Bild-in-Bild-Fenster übersetzt weiter, auch wenn Sie zu anderen Apps wechseln!",
   heroCtaGuides: "Zu den Anleitungen ↓",
   heroMetaTrial: "3-tägige kostenlose Testphase",
   heroMetaIos: "iOS 26.4+",
