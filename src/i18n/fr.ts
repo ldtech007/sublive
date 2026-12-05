@@ -10,7 +10,7 @@
 export const dict = {
   // Page defaults (Layout falls back to these when a page passes no title).
   defaultTitle: "SubLive – Sous-titres vidéo en direct",
-  defaultDescription: "Sous-titres en direct et traduction en temps réel pour toutes les vidéos et tous les discours. La fenêtre flottante Picture-in-Picture continue de traduire même quand vous passez à une autre app !",
+  defaultDescription: "Sous-titres en direct et traduction en temps réel pour toutes les vidéos. La fenêtre PiP flottante continue de traduire dans vos autres apps.",
 
   // Header nav + footer.
   navLogoAlt: "Icône de l'app SubLive",
@@ -33,7 +33,7 @@ export const dict = {
   heroPill: "EN DIRECT • Sous-titres PiP pour iPhone",
   heroTitle: "SubLive — des sous-titres en direct pour toutes les vidéos sur iPhone",
   heroAppStoreName: "App Store : “SubLive - Live Video Subtitles” • Traducteur audio et vocal PiP",
-  heroLead: "Sous-titres en direct et traduction en temps réel pour toutes les vidéos et tous les discours. La fenêtre flottante Picture-in-Picture continue de traduire même quand vous passez à une autre app !",
+  heroLead: "Sous-titres en direct pour toutes les vidéos et tous les discours, traduits dans votre langue en temps réel : la reconnaissance et la traduction se font sur votre iPhone, sans aucun envoi de données. La fenêtre flottante Picture-in-Picture continue de traduire même quand vous passez à une autre app !",
   heroCtaGuides: "Voir les guides ↓",
   heroMetaTrial: "Essai gratuit de 3 jours",
   heroMetaIos: "iOS 26.4+",
