@@ -38,7 +38,7 @@ export const dict = {
   heroPill: "LIVE • iPhone向けPiP字幕",
   heroTitle: "SubLive — iPhoneのあらゆる動画にライブ字幕",
   heroAppStoreName: "App Store: “SubLive - Live Video Subtitles” • PiPオーディオ＆音声翻訳",
-  heroLead: "あらゆる動画や音声をリアルタイムで字幕表示・翻訳します。フローティングPiPウィンドウが、他のアプリに切り替えても翻訳を続けます！",
+  heroLead: "あらゆる動画や音声にライブ字幕を表示し、あなたの言語へリアルタイムで翻訳します。認識も翻訳もiPhone上で処理し、アップロードは一切しません。フローティングPiPウィンドウが、他のアプリに切り替えても翻訳を続けます。",
   heroCtaGuides: "ガイドを見る ↓",
   heroMetaTrial: "3日間無料トライアル",
   heroMetaIos: "iOS 26.4+",
