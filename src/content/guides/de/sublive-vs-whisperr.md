@@ -8,13 +8,13 @@ meta:
   - "⏱ 3 Min. Lesezeit"
   - "Vergleich"
   - "iPhone"
-  - "Geprüft am 2026-12-03"
+  - "Geprüft am 2026-12-07"
 cardTitle: "SubLive oder Whisperr?"
-cardDek: "Cloud-Übersetzung auf jedem Gerät gegen Übersetzung auf dem Gerät beim iPhone. Geprüft am 2026-12-03."
-updated: "2026-12-03"
+cardDek: "Cloud-Übersetzung auf jedem Gerät gegen Übersetzung auf dem Gerät beim iPhone. Geprüft am 2026-12-07."
+updated: "2026-12-07"
 ---
 
-SubLive und Whisperr zeigen beide live übersetzte Untertitel, sind aber anders gebaut. Whisperr schickt dein Audio an seine Server und übersetzt es dort — deshalb läuft es auf iPhone, Android, Mac, Windows und im Browser. SubLive übersetzt vollständig auf deinem iPhone, funktioniert also offline, und dein Audio verlässt dein Telefon nie. Nimm Whisperr, wenn du am Computer schaust oder Meetings übersetzt brauchst; nimm SubLive, wenn du nur auf dem iPhone schaust und dein Audio auf deinem Telefon bleiben soll. Bei den Belegen liegt Whisperr vorn: 4,0 Sterne im App Store (143 Bewertungen) gegen 0 Bewertungen bei SubLive.
+SubLive und Whisperr zeigen beide live übersetzte Untertitel, sind aber anders gebaut. Whisperr schickt dein Audio an seine Server und übersetzt es dort — deshalb läuft es auf iPhone, Android, Mac, Windows und im Browser. SubLive übersetzt vollständig auf deinem iPhone, funktioniert also offline, und dein Audio verlässt dein Telefon nie. Nimm Whisperr, wenn du am Computer schaust oder Meetings übersetzt brauchst; nimm SubLive, wenn du nur auf dem iPhone schaust und dein Audio auf deinem Telefon bleiben soll. Bei den Belegen liegt Whisperr vorn: 4,0 Sterne im App Store (144 Bewertungen) gegen 0 Bewertungen bei SubLive.
 
 ## SubLive vs Whisperr auf einen Blick
 
@@ -27,7 +27,7 @@ SubLive und Whisperr zeigen beide live übersetzte Untertitel, sind aber anders 
 | Wo übersetzt wird | Auf deinem iPhone — nach der Einrichtung offline nutzbar | Auf Whisperrs Servern — braucht eine Internetverbindung |
 | Dein Audio | Verlässt dein Telefon nie | Wird an Whisperrs Server gesendet, in Echtzeit verarbeitet und dann gelöscht |
 | Sprachen | 11 rein, 21 raus | 62 auf seiner Website gelistet (Web-App) |
-| App-Store-Bewertung | 0 Bewertungen (USA) | 4,0 Sterne, 143 Bewertungen (außerdem 4,8 auf G2, 4,6 auf Google Play) |
+| App-Store-Bewertung | 0 Bewertungen (USA) | 4,0 Sterne, 144 Bewertungen (außerdem 4,8 auf G2, 4,6 auf Google Play) |
 | Latenz | Nicht veröffentlicht | Etwa 0,2 Sekunden (Whisperrs eigene Angabe) |
 | Weverse-Lives | Derselbe System-Audio-Ablauf wie bei jeder App | Eigene Weverse-Anleitung; schwebende Untertitel oder Tab-Aufnahme |
 | Viki-K-Dramen | Derselbe System-Audio-Ablauf wie bei jeder App | Eigene Viki-Anleitung |
@@ -38,7 +38,7 @@ SubLive und Whisperr zeigen beide live übersetzte Untertitel, sind aber anders 
 | Bildschirmtext-Übersetzung | Nein | Nein — übersetzt nur Audio |
 | Transkripte | Verlauf mit 500 Einträgen auf deinem Telefon | Nur im Konto gespeichert, wenn du Save to Cloud aktivierst |
 
-Quellen: Whisperrs Fakten stammen von [whisperr.co](https://whisperr.co/) — den Seiten für [Weverse](https://whisperr.co/use-cases/translate-weverse-live/), [Viki](https://whisperr.co/use-cases/translate-viki-subtitles/) und [Podcasts](https://whisperr.co/use-cases/translate-podcast/) — und seinem [US-App-Store-Eintrag](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888). Alles geprüft am 2026-12-03. SubLives Fakten stammen aus dem eigenen App-Store-Eintrag und der Website.
+Quellen: Whisperrs Fakten stammen von [whisperr.co](https://whisperr.co/) — den Seiten für [Weverse](https://whisperr.co/use-cases/translate-weverse-live/), [Viki](https://whisperr.co/use-cases/translate-viki-subtitles/) und [Podcasts](https://whisperr.co/use-cases/translate-podcast/) — und seinem [US-App-Store-Eintrag](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888). Bewertungen erneut geprüft am 2026-12-07; alle anderen Fakten geprüft am 2026-12-03. SubLives Fakten stammen aus dem eigenen App-Store-Eintrag und der Website.
 
 ## Worin Whisperr besser ist als wir
 
@@ -49,11 +49,11 @@ Whisperr kann mehrere Dinge, die SubLive nicht kann — und wenn du eines davon 
 - **Broadcast-Modus:** Link teilen, und jede zuschauende Person liest in ihrer eigenen Sprache.
 - **Sprachmodus:** Liest die Übersetzung laut vor — freihändiges Zuhören.
 - **Mehr Sprachen:** 62 auf seiner Website gelistet, gegen unsere 11 rein und 21 raus.
-- **Belege:** 4,0 Sterne im App Store (143 Bewertungen), 4,8 auf G2 und 4,6 auf Google Play. SubLive hat 0 US-Bewertungen.
+- **Belege:** 4,0 Sterne im App Store (144 Bewertungen), 4,8 auf G2 und 4,6 auf Google Play. SubLive hat 0 US-Bewertungen.
 
 ## Was Nutzer bemängeln
 
-Whisperr hat 143 US-App-Store-Bewertungen mit 4,0 Sternen — die meisten Nutzer sind zufrieden. Die Beschwerden, die sich wiederholen:
+Whisperr hat 144 US-App-Store-Bewertungen mit 4,0 Sternen — die meisten Nutzer sind zufrieden. Die Beschwerden, die sich wiederholen:
 
 - **Sprachpakete laden nicht.**
   > "I have been trying to download the language for the last hour and nothing downloaded. The app was not responding my subscriptions too."
