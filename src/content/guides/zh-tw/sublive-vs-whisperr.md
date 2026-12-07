@@ -8,13 +8,13 @@ meta:
   - "⏱ 約 3 分鐘"
   - "比較"
   - "iPhone"
-  - "2026-12-03 核對"
+  - "2026-12-07 核對"
 cardTitle: "SubLive 還是 Whisperr？"
-cardDek: "全裝置雲端翻譯，對上 iPhone 裝置端翻譯。2026-12-03 核對。"
-updated: "2026-12-03"
+cardDek: "全裝置雲端翻譯，對上 iPhone 裝置端翻譯。2026-12-07 核對。"
+updated: "2026-12-07"
 ---
 
-SubLive 和 Whisperr 都能顯示即時翻譯字幕，但做法不同。Whisperr 把你的聲音送到它的伺服器上翻譯，所以能在 iPhone、Android、Mac、Windows 和瀏覽器上跑。SubLive 完全在你的 iPhone 上翻譯，所以可以離線使用，聲音也絕不離開手機。如果你用電腦看、或需要翻譯會議，選 Whisperr；如果你只在 iPhone 上看、想讓聲音留在手機裡，選 SubLive。實績上 Whisperr 領先：App Store 4.0 顆星（143 則），SubLive 的評分是 0 則。
+SubLive 和 Whisperr 都能顯示即時翻譯字幕，但做法不同。Whisperr 把你的聲音送到它的伺服器上翻譯，所以能在 iPhone、Android、Mac、Windows 和瀏覽器上跑。SubLive 完全在你的 iPhone 上翻譯，所以可以離線使用，聲音也絕不離開手機。如果你用電腦看、或需要翻譯會議，選 Whisperr；如果你只在 iPhone 上看、想讓聲音留在手機裡，選 SubLive。實績上 Whisperr 領先：App Store 4.0 顆星（144 則），SubLive 的評分是 0 則。
 
 ## SubLive vs Whisperr 一覽
 
@@ -27,7 +27,7 @@ SubLive 和 Whisperr 都能顯示即時翻譯字幕，但做法不同。Whisperr
 | 翻譯地點 | 在你的 iPhone 上 — 設定後可離線使用 | 在 Whisperr 的伺服器上 — 需要連網 |
 | 你的聲音 | 絕不離開手機 | 送到 Whisperr 伺服器即時處理，用完即刪 |
 | 語言數 | 辨識 11 種、目標 21 種 | 網站列出 62 種（網頁版） |
-| App Store 評分 | 0 則（美國） | 4.0 顆星、143 則（G2 4.8、Google Play 4.6） |
+| App Store 評分 | 0 則（美國） | 4.0 顆星、144 則（G2 4.8、Google Play 4.6） |
 | 延遲 | 未公布 | 約 0.2 秒（Whisperr 自稱） |
 | Weverse 直播 | 與任何 App 相同的 System Audio 流程 | 有 Weverse 專屬指南；浮動字幕或分頁擷取 |
 | Viki 韓劇 | 與任何 App 相同的 System Audio 流程 | 有 Viki 專屬指南 |
@@ -38,7 +38,7 @@ SubLive 和 Whisperr 都能顯示即時翻譯字幕，但做法不同。Whisperr
 | 螢幕文字翻譯 | 無 | 無 — 只翻譯聲音 |
 | 逐字稿 | 手機內保留 500 則歷史紀錄 | 只有開啟 Save to Cloud 才會存到帳號 |
 
-來源：Whisperr 的事實來自 [whisperr.co](https://whisperr.co/)——[Weverse](https://whisperr.co/use-cases/translate-weverse-live/)、[Viki](https://whisperr.co/use-cases/translate-viki-subtitles/) 與[播客](https://whisperr.co/use-cases/translate-podcast/)頁面——以及其[美國 App Store 頁面](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888)。全部於 2026-12-03 核對。SubLive 的事實來自 SubLive 自己的 App Store 頁面與網站。
+來源：Whisperr 的事實來自 [whisperr.co](https://whisperr.co/)——[Weverse](https://whisperr.co/use-cases/translate-weverse-live/)、[Viki](https://whisperr.co/use-cases/translate-viki-subtitles/) 與[播客](https://whisperr.co/use-cases/translate-podcast/)頁面——以及其[美國 App Store 頁面](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888)。評分數量於 2026-12-07 複核；其餘事實核查於 2026-12-03。SubLive 的事實來自 SubLive 自己的 App Store 頁面與網站。
 
 ## Whisperr 比我們強的地方
 
@@ -49,11 +49,11 @@ Whisperr 有幾項 SubLive 沒有的功能——如果你需要其中任何一�
 - **廣播模式：** 分享連結，每位觀眾用自己的語言閱讀。
 - **語音模式：** 把翻譯唸出來，不用動手也能聽。
 - **語言更多：** 網站列出 62 種，我們是辨識 11 種、目標 21 種。
-- **實績：** App Store 4.0 顆星（143 則）、G2 4.8、Google Play 4.6。SubLive 的美國評分是 0 則。
+- **實績：** App Store 4.0 顆星（144 則）、G2 4.8、Google Play 4.6。SubLive 的美國評分是 0 則。
 
 ## 用戶都在抱怨什麼
 
-Whisperr 在美國 App Store 有 143 則評分、4.0 顆星，大多數用戶是滿意的。反覆出現的抱怨是：
+Whisperr 在美國 App Store 有 144 則評分、4.0 顆星，大多數用戶是滿意的。反覆出現的抱怨是：
 
 - **語言包下載不下來。**
   > "I have been trying to download the language for the last hour and nothing downloaded. The app was not responding my subscriptions too."
