@@ -1,5 +1,5 @@
 ---
-title: "Instagram Live auf dem iPhone in Echtzeit übersetzen"
+title: "Instagram Live auf dem iPhone übersetzen"
 scenario: "Instagram Live"
 category: "video"
 pair: "Jedes unterstützte Paar"
