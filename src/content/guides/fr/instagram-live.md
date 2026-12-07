@@ -1,5 +1,5 @@
 ---
-title: "Traduire un Live Instagram sur iPhone en temps réel"
+title: "Traduire un Live Instagram sur iPhone"
 scenario: "Instagram Live"
 category: "video"
 pair: "Toute paire prise en charge"
