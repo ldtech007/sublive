@@ -11,8 +11,10 @@ meta:
   - "System Audio"
 cardTitle: "¿Sin subtítulos en el en vivo? Usa System Audio."
 cardDek: "Traduce el audio de un en vivo de Weverse en tiempo real con el flujo genérico de System Audio, el mismo que en todas las demás apps."
-updated: "2026-12-01"
+updated: "2026-12-09"
 ---
+
+Sí. SubLive pone subtítulos traducidos en vivo sobre cualquier en vivo de Weverse en iPhone. Escucha el audio del en vivo con System Audio, reconoce la voz y la traduce en el propio teléfono, sin integración con Weverse y sin membresía. Los subtítulos propios de Weverse son un beneficio pago de la Digital Membership, una membresía por artista (aviso de Weverse, 16 de enero de 2025).
 
 ### Paso 0: Antes de Start: termina las descargas
 
@@ -45,6 +47,10 @@ Toca fuera del diálogo para cerrarlo, cambia a Weverse y reproduce el en vivo. 
 > **Conviene saberlo:** este es el mismo flujo que se usa para TikTok y YouTube. Apréndelo una vez y funciona con el audio de cualquier app.
 
 ## Preguntas frecuentes
+
+### ¿Weverse tiene sus propios subtítulos en vivo?
+
+Sí, pero solo como beneficio pago de la Digital Membership, una membresía por artista (aviso de Weverse, 16 de enero de 2025). Si no tienes la membresía de ese artista, o el en vivo no tiene subtítulos utilizables, no hay nada que activar en el reproductor de Weverse: SubLive traduce el audio por su cuenta.
 
 ### ¿Funciona si el en vivo de Weverse no tiene subtítulos?
 
