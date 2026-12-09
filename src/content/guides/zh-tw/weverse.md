@@ -11,8 +11,10 @@ meta:
   - "System Audio"
 cardTitle: "直播沒有字幕？用 System Audio。"
 cardDek: "用通用 System Audio 流程即時翻譯 Weverse 直播的音訊——與其他 App 的流程完全相同。"
-updated: "2026-12-01"
+updated: "2026-12-09"
 ---
+
+可以。SubLive 能在 iPhone 上為任何一場 Weverse 直播即時加上翻譯字幕：它透過 System Audio 收聽直播音訊，在手機本地辨識語音並翻譯，不需要接入 Weverse，也不需要會員。Weverse 自己的直播字幕是付費 Digital Membership 的權益，每位藝人要另外開會員（Weverse 公告，2025 年 1 月 16 日）。
 
 ### Step 0: 開始之前：先完成下載
 
@@ -45,6 +47,10 @@ iOS 會顯示系統分享對話框。確認分享，點按 <strong>Start Broadca
 > **小提醒：** TikTok 與 YouTube 用的也是完全相同的流程。學會一次，任何 App 的音訊都適用。
 
 ## FAQ
+
+### Weverse 自己有直播字幕嗎？
+
+有，但那是付費 Digital Membership 的權益，每位藝人要另外開會員（Weverse 公告，2025 年 1 月 16 日）。如果你沒有該藝人的會員，或者這場直播沒有可用的字幕，Weverse 播放器裡根本沒得開——SubLive 是直接翻譯音訊本身。
 
 ### Weverse 直播完全沒有字幕，也能用嗎？
 
