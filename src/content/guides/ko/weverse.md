@@ -11,8 +11,10 @@ meta:
   - "System Audio"
 cardTitle: "라이브에 자막이 없나요? System Audio를 쓰세요."
 cardDek: "Weverse 라이브의 오디오를 일반적인 System Audio 방식으로 실시간 번역하세요. 다른 모든 앱과 같은 방식이에요."
-updated: "2026-12-01"
+updated: "2026-12-09"
 ---
+
+네, SubLive는 iPhone에서 어떤 Weverse 라이브에도 실시간 번역 자막을 띄울 수 있어요. System Audio로 라이브 오디오를 듣고, 음성을 인식해 기기 안에서 번역하기 때문에 Weverse 연동이나 멤버십이 필요 없어요. Weverse 공식 라이브 자막은 유료 Digital Membership 혜택으로, 아티스트마다 멤버십이 필요해요(Weverse 공지, 2025년 1월 16일).
 
 ### Step 0: 시작하기 전에 다운로드를 끝내세요
 
@@ -44,6 +46,10 @@ SubLive에서 <strong>“System Audio — Translate video and app audio”</stro
 > **알아두세요:** TikTok과 YouTube도 똑같은 방식이에요. 한 번만 익히면 어떤 앱의 오디오에도 쓸 수 있어요.
 
 ## FAQ
+
+### Weverse에도 라이브 자막이 있나요?
+
+있어요. 다만 유료 Digital Membership 혜택이라 아티스트마다 멤버십이 필요해요(Weverse 공지, 2025년 1월 16일). 해당 아티스트의 멤버십이 없거나 라이브에 쓸 만한 자막이 없으면 Weverse 플레이어에서 켤 자막 자체가 없어요. SubLive는 오디오 자체를 번역해요.
 
 ### Weverse 라이브에 자막이 전혀 없어도 동작하나요?
 
