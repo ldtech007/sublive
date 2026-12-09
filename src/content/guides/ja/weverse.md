@@ -11,8 +11,10 @@ meta:
   - "System Audio"
 cardTitle: "ライブに字幕がなくても、System Audioで見られます。"
 cardDek: "Weverseライブの音声を汎用のSystem Audioフローでリアルタイム翻訳します。他のアプリと同じ流れです。"
-updated: "2026-12-01"
+updated: "2026-12-09"
 ---
+
+はい。SubLiveは、iPhoneでどのWeverseライブにもリアルタイムの翻訳字幕を重ねて表示できます。System Audioでライブの音声を拾い、音声を認識して端末内で翻訳するため、Weverseとの連携もメンバーシップも不要です。Weverse公式のライブ字幕は有料のDigital Membership特典で、アーティストごとにメンバーシップが必要です（Weverseお知らせ、2025年1月16日）。
 
 ### ステップ0：開始前にダウンロードを済ませる
 
@@ -45,6 +47,10 @@ SubLiveで<strong>“System Audio — 動画やアプリの音声を翻訳”</s
 > **知っておきたいこと：** TikTokやYouTubeとまったく同じ流れです。一度覚えれば、どのアプリの音声にも使えます。
 
 ## FAQ
+
+### Weverseにもライブ字幕はありますか？
+
+はい。ただし有料のDigital Membership特典で、アーティストごとにメンバーシップが必要です（Weverseお知らせ、2025年1月16日）。そのアーティストのメンバーシップを持っていない場合や、ライブに使える字幕がない場合は、Weverseのプレイヤーでオンにする字幕自体がありません。SubLiveは音声そのものを翻訳します。
 
 ### Weverseのライブに字幕がまったくなくても使えますか？
 
