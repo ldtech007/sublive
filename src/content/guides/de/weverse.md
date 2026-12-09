@@ -11,8 +11,10 @@ meta:
   - "System Audio"
 cardTitle: "Keine Untertitel im Live? Nutzen Sie System Audio."
 cardDek: "Übersetzen Sie den Ton eines Weverse-Lives in Echtzeit mit dem allgemeinen System-Audio-Ablauf — demselben Ablauf wie bei jeder anderen App."
-updated: "2026-12-01"
+updated: "2026-12-09"
 ---
+
+Ja. SubLive legt bei jedem Weverse-Live auf dem iPhone live übersetzte Untertitel darüber. Es hört den Ton des Lives über System Audio, erkennt die Sprache und übersetzt direkt auf dem Gerät — ohne Weverse-Integration und ohne Mitgliedschaft. Weverse-eigene Live-Untertitel sind eine kostenpflichtige Leistung der Digital Membership, eine Mitgliedschaft pro Künstler (Weverse-Mitteilung, 16. Januar 2025).
 
 ### Schritt 0: Vor dem Start: Downloads abschließen
 
@@ -45,6 +47,10 @@ Tippen Sie außerhalb des Dialogs, um ihn zu schließen, wechseln Sie zu Weverse
 > **Gut zu wissen:** Das ist derselbe Ablauf wie bei TikTok und YouTube. Lernen Sie ihn einmal, und er funktioniert für den Ton jeder App.
 
 ## FAQ
+
+### Hat Weverse eigene Live-Untertitel?
+
+Ja — aber nur als kostenpflichtige Leistung der Digital Membership, eine Mitgliedschaft pro Künstler (Weverse-Mitteilung, 16. Januar 2025). Ohne die Mitgliedschaft für diesen Künstler oder ohne brauchbare Untertitel gibt es im Weverse-Player nichts einzuschalten — SubLive übersetzt den Ton stattdessen selbst.
 
 ### Funktioniert das, wenn das Weverse-Live überhaupt keine Untertitel hat?
 
