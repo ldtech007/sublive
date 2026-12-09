@@ -11,8 +11,10 @@ meta:
   - "System Audio"
 cardTitle: "Sem legendas na live? Use o System Audio."
 cardDek: "Traduza o áudio de uma live do Weverse em tempo real com o fluxo genérico de System Audio — o mesmo fluxo de qualquer outro app."
-updated: "2026-12-01"
+updated: "2026-12-09"
 ---
+
+Sim. O SubLive coloca legendas traduzidas ao vivo sobre qualquer live do Weverse no iPhone. Ele ouve o áudio da live pelo System Audio, reconhece a fala e traduz no próprio aparelho, sem integração com o Weverse e sem assinatura. As legendas próprias do Weverse são um benefício pago da Digital Membership, uma assinatura por artista (aviso do Weverse, 16 de janeiro de 2025).
 
 ### Passo 0: Antes do Start: termine os downloads
 
@@ -45,6 +47,10 @@ Toque fora do diálogo para fechá-lo, troque para o Weverse e reproduza a live.
 > **Bom saber:** este é o mesmo fluxo usado para TikTok e YouTube. Aprenda uma vez e ele funciona para o áudio de qualquer app.
 
 ## FAQ
+
+### O Weverse tem legendas próprias para lives?
+
+Sim, mas só como benefício pago da Digital Membership, uma assinatura por artista (aviso do Weverse, 16 de janeiro de 2025). Sem a assinatura daquele artista, ou se a live não tiver legendas utilizáveis, não há nada para ativar no player do Weverse — o SubLive traduz o áudio por conta própria.
 
 ### Funciona se a live do Weverse não tiver nenhuma legenda?
 
