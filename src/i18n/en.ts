@@ -39,7 +39,7 @@ export const dict = {
   footerDownload: "Download on the App Store",
   footerPrivacy: "Privacy Policy",
   footerTerms: "Terms of Service",
-  footerMoreApps: "More apps by the same maker",
+  footerMoreApps: "More apps",
   footerAppTmirror: "TMirror — mirror your iPhone to the Tesla screen",
   footerAppSnapid: "SnapID — passport & ID photos",
   footerAppShrinkkit: "ShrinkKit — compress videos on iPhone",
