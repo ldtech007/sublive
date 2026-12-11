@@ -24,7 +24,7 @@ export const dict = {
   footerDownload: "App Store에서 다운로드",
   footerPrivacy: "개인정보처리방침",
   footerTerms: "이용약관",
-  footerMoreApps: "같은 개발자의 다른 앱",
+  footerMoreApps: "다른 앱",
   footerAppTmirror: "TMirror — iPhone을 테슬라 화면에 미러링",
   footerAppSnapid: "SnapID — 여권·증명사진",
   footerAppShrinkkit: "ShrinkKit — iPhone에서 동영상 압축",
