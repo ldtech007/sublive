@@ -33,6 +33,14 @@ export const dict = {
   footerDownload: "Baixar na App Store",
   footerPrivacy: "Privacidade",
   footerTerms: "Termos",
+  footerMoreApps: "Outros apps",
+  footerAppTmirror: "TMirror — espelhe o iPhone na tela do Tesla",
+  footerAppSnapid: "SnapID — fotos de passaporte e documentos",
+  footerAppShrinkkit: "ShrinkKit — comprima vídeos no iPhone",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — espelhe o iPhone em qualquer navegador",
+  footerAppFinderx: "FinderX — novo arquivo com clique direito no Finder",
+  footerAppStudFinder: "Stud Finder — encontre montantes e metal nas paredes",
+  footerAppTools: "Ferramentas de legendas — converta e una legendas SRT/VTT/ASS",
 
   // App Store buttons (hero, pricing panel, guide CTA) share these two.
   appStoreAria: "Baixar o SubLive na App Store",
