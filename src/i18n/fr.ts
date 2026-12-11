@@ -22,7 +22,7 @@ export const dict = {
   footerDownload: "Télécharger sur l'App Store",
   footerPrivacy: "Confidentialité",
   footerTerms: "Conditions",
-  footerMoreApps: "Autres apps du même créateur",
+  footerMoreApps: "Autres apps",
   footerAppTmirror: "TMirror — affichez votre iPhone sur l’écran Tesla",
   footerAppSnapid: "SnapID — photos de passeport et d’identité",
   footerAppShrinkkit: "ShrinkKit — compressez vos vidéos sur iPhone",
