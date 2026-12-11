@@ -29,7 +29,7 @@ export const dict = {
   footerDownload: "在 App Store 下载",
   footerPrivacy: "隐私政策",
   footerTerms: "服务条款",
-  footerMoreApps: "同一位开发者的其他 App",
+  footerMoreApps: "其他 App",
   footerAppTmirror: "TMirror — 把 iPhone 投到特斯拉屏幕",
   footerAppSnapid: "SnapID — 护照与证件照",
   footerAppShrinkkit: "ShrinkKit — 在 iPhone 上压缩视频",
