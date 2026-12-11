@@ -27,7 +27,7 @@ export const dict = {
   footerDownload: "App Storeでダウンロード",
   footerPrivacy: "プライバシーポリシー",
   footerTerms: "利用規約",
-  footerMoreApps: "同じ開発者の他のアプリ",
+  footerMoreApps: "その他のアプリ",
   footerAppTmirror: "TMirror — iPhoneをテスラの画面にミラーリング",
   footerAppSnapid: "SnapID — パスポート・証明写真",
   footerAppShrinkkit: "ShrinkKit — iPhoneで動画を圧縮",
