@@ -24,6 +24,14 @@ export const dict = {
   footerDownload: "App Store에서 다운로드",
   footerPrivacy: "개인정보처리방침",
   footerTerms: "이용약관",
+  footerMoreApps: "같은 개발자의 다른 앱",
+  footerAppTmirror: "TMirror — iPhone을 테슬라 화면에 미러링",
+  footerAppSnapid: "SnapID — 여권·증명사진",
+  footerAppShrinkkit: "ShrinkKit — iPhone에서 동영상 압축",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — iPhone을 브라우저에 미러링",
+  footerAppFinderx: "FinderX — Mac Finder 우클릭 새 파일",
+  footerAppStudFinder: "Stud Finder — 벽 속 기둥·금속 찾기",
+  footerAppTools: "자막 도구 — SRT/VTT/ASS 자막 변환·병합",
 
   // App Store 버튼 (히어로, 요금 패널, 가이드 CTA가 이 두 개를 공유해요).
   appStoreAria: "App Store에서 SubLive 다운로드",
