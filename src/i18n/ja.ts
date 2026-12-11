@@ -27,6 +27,14 @@ export const dict = {
   footerDownload: "App Storeでダウンロード",
   footerPrivacy: "プライバシーポリシー",
   footerTerms: "利用規約",
+  footerMoreApps: "同じ開発者の他のアプリ",
+  footerAppTmirror: "TMirror — iPhoneをテスラの画面にミラーリング",
+  footerAppSnapid: "SnapID — パスポート・証明写真",
+  footerAppShrinkkit: "ShrinkKit — iPhoneで動画を圧縮",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — iPhoneをブラウザにミラーリング",
+  footerAppFinderx: "FinderX — MacのFinderで右クリック新規ファイル",
+  footerAppStudFinder: "Stud Finder — 壁の中の柱・金属を探す",
+  footerAppTools: "字幕ツール — SRT/VTT/ASS字幕の変換・結合",
 
   // App Store ボタン（ヒーロー、料金パネル、ガイド CTA で共通）。
   appStoreAria: "App StoreでSubLiveをダウンロード",
