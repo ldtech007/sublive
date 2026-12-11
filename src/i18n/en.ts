@@ -39,6 +39,14 @@ export const dict = {
   footerDownload: "Download on the App Store",
   footerPrivacy: "Privacy Policy",
   footerTerms: "Terms of Service",
+  footerMoreApps: "More apps by the same maker",
+  footerAppTmirror: "TMirror — mirror your iPhone to the Tesla screen",
+  footerAppSnapid: "SnapID — passport & ID photos",
+  footerAppShrinkkit: "ShrinkKit — compress videos on iPhone",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — mirror iPhone to any browser",
+  footerAppFinderx: "FinderX — right-click new file on Mac Finder",
+  footerAppStudFinder: "Stud Finder — find studs & metal in walls",
+  footerAppTools: "Subtitle tools — convert & merge SRT/VTT/ASS subtitles",
 
   // App Store buttons (hero, pricing panel, guide CTA) share these two.
   appStoreAria: "Download SubLive on the App Store",
