@@ -29,6 +29,14 @@ export const dict = {
   footerDownload: "在 App Store 下载",
   footerPrivacy: "隐私政策",
   footerTerms: "服务条款",
+  footerMoreApps: "同一位开发者的其他 App",
+  footerAppTmirror: "TMirror — 把 iPhone 投到特斯拉屏幕",
+  footerAppSnapid: "SnapID — 护照与证件照",
+  footerAppShrinkkit: "ShrinkKit — 在 iPhone 上压缩视频",
+  footerAppBrowserCast: "Screen Mirroring: Browser Cast — 把 iPhone 投到浏览器",
+  footerAppFinderx: "FinderX — Mac Finder 右键新建文件",
+  footerAppStudFinder: "Stud Finder — 找墙内的立柱与金属",
+  footerAppTools: "字幕工具 — SRT/VTT/ASS 字幕转换与合并",
 
   // App Store 按钮（首屏、价格区、指南 CTA 共用这两项）。
   appStoreAria: "在 App Store 下载 SubLive",
