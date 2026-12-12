@@ -3,18 +3,18 @@ title: "SubLive vs Hono: live subtitles on iPhone"
 scenario: "Compare • iPhone"
 category: "compare"
 pair: "SubLive vs Hono"
-dek: "Both apps float live translated subtitles over any iPhone app. Hono adds screen text and earbuds; SubLive costs less each month."
+dek: "Both apps float live translated subtitles over any iPhone app. Both read text on screen; Hono adds earbuds, SubLive costs less each month."
 meta:
   - "⏱ 3 min read"
   - "Comparison"
   - "iPhone"
   - "Checked 2026-12-07"
 cardTitle: "SubLive or Hono?"
-cardDek: "Same idea, different strengths — screen translation and earbuds vs a lower price. Checked 2026-12-07."
-updated: "2026-12-07"
+cardDek: "Same idea, different strengths — earbuds and a lifetime option vs a lower price. Checked 2026-12-07."
+updated: "2026-12-12"
 ---
 
-SubLive and Hono Translate do the same core job: live translated subtitles floating over any app on your iPhone, translated on the device. Pick Hono if you also want to translate text on screen, hear a face-to-face conversation in your earbuds, or your iPhone is still on iOS 26.0–26.3. Pick SubLive if you want the lower monthly price and mainly watch videos and live streams. Hono is ahead where it counts for many people: it has 59 US App Store ratings at 4.7 stars, while SubLive has none yet.
+SubLive and Hono Translate do the same core job: live translated subtitles floating over any app on your iPhone, translated on the device. Pick Hono if you want to hear a face-to-face conversation in your earbuds, or your iPhone is still on iOS 26.0–26.3. Pick SubLive if you want the lower monthly price and mainly watch videos and live streams — since v1.4 it reads text on screen too, with its Screen OCR mode. Hono is ahead where it counts for many people: it has 59 US App Store ratings at 4.7 stars, while SubLive has none yet.
 
 ## SubLive vs Hono at a glance
 
@@ -26,11 +26,11 @@ SubLive and Hono Translate do the same core job: live translated subtitles float
 | Free trial | 3 days | 7 days (yearly plan) |
 | Free use | 10 minutes, then 5 minutes a day | Free to try; no minute limit published |
 | US App Store rating | 0 ratings | 4.7 stars, 59 ratings |
-| Current version | 1.3 | 1.3.3 (updated Nov 29, 2026) |
+| Current version | 1.4 | 1.3.3 (updated Nov 29, 2026) |
 | Needs iOS | 26.4 or later | 26.0 or later |
 | On-device translation | Yes — fully on-device, works offline after setup | Yes — on-device; Sound may translate text online while a language pack downloads |
 | Languages | 11 in, 21 out | 14 in, 20 out |
-| Screen text translation | No | Yes — Screen mode translates text on screen |
+| Screen text translation | Yes — Screen OCR mode (since v1.4) reads text on screen, including vertical text | Yes — Screen mode translates text on screen |
 | Live translation in earbuds | No | Yes — since v1.3.0, any earbuds |
 | Transcripts | 500-item history on your phone | Premium feature |
 | Chart rank | Not in the charts (0 US ratings) | Top Grossing (Reference) #37 in Japan, #26 in South Korea |
@@ -42,7 +42,6 @@ Sources: Hono's facts come from [honoapps.com](https://honoapps.com/honotranslat
 
 Hono does several things SubLive does not — and if any of these is what you need, Hono is the better pick:
 
-- **Screen translation:** it reads text on web pages, feeds, games and manga. SubLive only translates audio.
 - **Earbuds:** a face-to-face conversation is translated into your ears, with subtitles on screen at the same time.
 - **Older iOS:** it needs iOS 26.0, so iPhones that cannot yet run SubLive (26.4+) can run Hono.
 - **Proof:** 59 US ratings at 4.7 stars and top-grossing chart ranks in Japan and South Korea. SubLive has 0 US ratings.
@@ -58,7 +57,7 @@ Hono has almost no public complaints — 59 US ratings at 4.7 stars. The frictio
 ## What we will not do
 
 - We will not upload your audio — translation runs on your iPhone.
-- We will not claim screen-text translation or an earbuds mode — we do not have them.
+- We will not claim an earbuds mode — we do not have one.
 - We will not invent ratings — we have 0 US ratings, and this page says so.
 - We will not promise DRM-protected content works — it may block audio sharing.
 - We will not pretend to be a Weverse, TikTok or YouTube integration — there is none. The same System Audio flow works for every app: see our [Weverse](/guides/weverse/), [K-drama](/guides/kdrama/) and [YouTube](/guides/youtube/) guides.
@@ -67,7 +66,7 @@ Hono has almost no public complaints — 59 US ratings at 4.7 stars. The frictio
 
 ### Is Hono a good alternative to SubLive?
 
-Yes, if you want screen-text translation, earbuds translation, a lifetime purchase, or your iPhone is on iOS 26.0–26.3. If you mainly watch videos and live streams and want the lower price, SubLive is the cheaper fit.
+Yes, if you want earbuds translation, a lifetime purchase, or your iPhone is on iOS 26.0–26.3. If you mainly watch videos and live streams and want the lower price, SubLive is the cheaper fit.
 
 ### Which is cheaper, SubLive or Hono?
 
