@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "Sem legendas no J-drama?"
 cardDek: "Traduza o áudio de um J-drama ao vivo com o fluxo System Audio, igual ao de qualquer outro app."
-updated: "2026-12-02"
+updated: "2026-12-12"
 ---
 
 Um J-drama sem legendas no seu idioma é fácil de perder: o diálogo é rápido, nomes e honoríficos se acumulam, e pausar para procurar uma frase quebra a cena. O SubLive traduz o próprio áudio, ao vivo, no seu iPhone, então não depende de o app de streaming oferecer legendas.
@@ -55,7 +55,7 @@ Toque fora do diálogo para fechá-lo, abra seu app de dramas e aperte o play. A
 
 ## O que a tradução ao vivo não faz
 
-- **O texto na tela não é traduzido.** Placas, mensagens do celular e cartões de título são escrita, não fala: o SubLive não tem Screen OCR, então não consegue lê-los.
+- **Texto na tela pede o modo Screen OCR.** O System Audio só ouve a fala, então placas, mensagens do celular e cartões de título não são traduzidos enquanto você assiste. Desde a v1.4, o modo Screen OCR do SubLive lê o texto da tela — jogos, mangás e apps estrangeiros, inclusive texto vertical, com foco nas legendas da metade inferior da tela. Troque para esse modo quando o que você precisa traduzir é o texto em si.
 - **Ela chega depois da frase.** A tradução acompanha o diálogo com um pequeno atraso: é uma ajuda para assistir ao vivo, não um arquivo de legendas já pronto.
 - **Diálogos rápidos e sobrepostos são mais difíceis.** Vários personagens falando ao mesmo tempo sobre música, dialetos, frases inacabadas e trocadilhos podem sair traduzidos errado. Não decida uma pista importante da trama só com tradução automática: ouça a frase de novo ou confira as legendas humanas quando estiverem disponíveis.
 
