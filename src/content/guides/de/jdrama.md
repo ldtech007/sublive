@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "Keine Untertitel im J-Drama?"
 cardDek: "Übersetzen Sie den Ton eines J-Dramas live mit dem System-Audio-Ablauf — derselbe Ablauf wie bei jeder anderen App."
-updated: "2026-12-02"
+updated: "2026-12-12"
 ---
 
 Bei einem J-Drama ohne Untertitel in Ihrer Sprache verliert man leicht den Faden: Die Dialoge sind schnell, Namen und Höflichkeitsformen häufen sich, und wer pausiert, um eine Zeile nachzuschlagen, reißt die Szene auseinander. SubLive übersetzt den Ton selbst, live, auf Ihrem iPhone — es hängt also nicht davon ab, ob die Streaming-App Untertitel anbietet.
@@ -55,7 +55,7 @@ Tippen Sie außerhalb des Dialogs, um ihn zu schließen, öffnen Sie Ihre Drama-
 
 ## Was die Live-Übersetzung nicht kann
 
-- **Text auf dem Bildschirm wird nicht übersetzt.** Schilder, Handy-Nachrichten und Titelkarten sind Schrift, keine Sprache — SubLive hat kein Screen-OCR und kann sie daher nicht lesen.
+- **Bildschirmtext braucht den Screen-OCR-Modus.** System Audio hört nur auf Sprache, daher werden Schilder, Handy-Nachrichten und Titelkarten beim Ansehen nicht übersetzt. Seit v1.4 liest der Screen-OCR-Modus von SubLive Text auf dem Bildschirm — in Spielen, Manga und fremdsprachigen Apps, auch vertikal geschriebenen Text, mit Fokus auf Untertitel in der unteren Bildschirmhälfte. Wechsle in diesen Modus, wenn du die Schrift selbst übersetzt brauchst.
 - **Sie kommt nach der gesprochenen Zeile.** Die Übersetzung folgt dem Dialog mit kurzer Verzögerung; sie ist eine Live-Sehhilfe, keine fertig erstellte Untertiteldatei.
 - **Schnelle, sich überschneidende Dialoge sind schwerer.** Mehrere Figuren, die über Musik hinweg durcheinander sprechen, Dialekte, unvollendete Sätze und Wortspiele können falsch übersetzt werden. Verlassen Sie sich bei einem wichtigen Hinweis zur Handlung nicht allein auf die Maschinenübersetzung — spielen Sie die Zeile erneut ab oder prüfen Sie menschliche Untertitel, sobald sie verfügbar sind.
 
