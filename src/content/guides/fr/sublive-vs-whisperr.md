@@ -11,7 +11,7 @@ meta:
   - "Vérifié le 2026-12-07"
 cardTitle: "SubLive ou Whisperr ?"
 cardDek: "Traduction dans le cloud sur tous les appareils contre traduction sur l'appareil sur iPhone. Vérifié le 2026-12-07."
-updated: "2026-12-07"
+updated: "2026-12-12"
 ---
 
 SubLive et Whisperr affichent tous deux des sous-titres traduits en direct, mais ils sont construits différemment. Whisperr envoie votre audio sur ses serveurs et le traduit là-bas, c'est pourquoi il fonctionne sur iPhone, Android, Mac, Windows et dans le navigateur. SubLive traduit entièrement sur votre iPhone, donc il fonctionne hors ligne et votre audio ne quitte jamais votre téléphone. Choisissez Whisperr pour un ordinateur ou pour traduire des réunions ; SubLive pour l'iPhone seul, avec votre audio sur votre téléphone. Whisperr est en avance : 4,0 étoiles sur l'App Store (144 avis) contre 0 avis pour SubLive.
@@ -35,7 +35,7 @@ SubLive et Whisperr affichent tous deux des sous-titres traduits en direct, mais
 | Bot de réunion | Non | Oui — un bot peut rejoindre Zoom, Teams ou Meet |
 | Mode Broadcast | Non | Oui — partagez un lien, chaque spectateur choisit sa langue |
 | Mode vocal (lit à voix haute) | Non | Oui |
-| Traduction du texte à l'écran | Non | Non — traduit uniquement l'audio |
+| Traduction du texte à l'écran | Oui — mode Screen OCR (depuis la v1.4) | Non — traduit uniquement l'audio |
 | Transcriptions | Historique de 500 éléments sur votre téléphone | Enregistrées sur votre compte seulement si vous activez Save to Cloud |
 
 Sources : les faits sur Whisperr proviennent de [whisperr.co](https://whisperr.co/) — ses pages [Weverse](https://whisperr.co/use-cases/translate-weverse-live/), [Viki](https://whisperr.co/use-cases/translate-viki-subtitles/) et [podcast](https://whisperr.co/use-cases/translate-podcast/) — et de sa [fiche sur l'App Store américain](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888). Notes vérifiées de nouveau le 2026-12-07 ; les autres faits ont été vérifiés le 2026-12-03. Les faits sur SubLive proviennent de sa propre fiche App Store et de son site.
