@@ -20,7 +20,7 @@
 
 - System Audio: captures audio playing in other apps (videos, live streams, online meetings). Pick SubLive in the system picker, tap "Start Broadcast", and wait for the countdown. The same flow works on every supported iOS version.
 - Microphone: translates live speech around you through the iPhone microphone — meetings, classes, face-to-face conversations. No share dialog.
-- Screen OCR (since v1.4): reads text on screen — games, manga, and foreign apps — including vertical text, with a focus on subtitles in the lower half of the screen. System Audio itself still only listens to speech.
+- Screen OCR (since v1.4): reads text on screen — games and foreign apps, with a focus on subtitles in the lower half of the screen. System Audio itself still only listens to speech.
 
 ## Pricing
 
@@ -255,7 +255,7 @@ Tap outside the dialog to dismiss it, open your drama app, and press play. Subti
 
 ## What live translation will not do
 
-- **On-screen text needs the Screen OCR mode.** System Audio only listens to speech, so signs, phone messages, and title cards are not translated while you watch. Since v1.4, SubLive's Screen OCR mode can read text on screen — games, manga, and foreign apps, including vertical text, with a focus on subtitles in the lower half of the screen. Switch to that mode when the writing itself is what you need translated.
+- **On-screen text needs the Screen OCR mode.** System Audio only listens to speech, so signs, phone messages, and title cards are not translated while you watch. Since v1.4, SubLive's Screen OCR mode can read text on screen — games and foreign apps, with a focus on subtitles in the lower half of the screen. Switch to that mode when the writing itself is what you need translated.
 - **It arrives after the line is spoken.** Translation follows the dialogue with a short delay; it is a live viewing aid, not a pre-made subtitle file.
 - **Fast, overlapping dialogue is harder.** Several characters talking over music, dialect, unfinished sentences, and wordplay may be mistranslated. Do not use machine translation alone to settle an important plot clue — replay the line or check human subtitles when they become available.
 
@@ -485,7 +485,7 @@ SubLive and Hono Translate do the same core job: live translated subtitles float
 | Needs iOS | 26.4 or later | 26.0 or later |
 | On-device translation | Yes — fully on-device, works offline after setup | Yes — on-device; Sound may translate text online while a language pack downloads |
 | Languages | 11 in, 21 out | 14 in, 20 out |
-| Screen text translation | Yes — Screen OCR mode (since v1.4) reads text on screen, including vertical text | Yes — Screen mode translates text on screen |
+| Screen text translation | Yes — Screen OCR mode (since v1.4) reads text on screen | Yes — Screen mode translates text on screen |
 | Live translation in earbuds | No | Yes — since v1.3.0, any earbuds |
 | Transcripts | 500-item history on your phone | Premium feature |
 | Chart rank | Not in the charts (0 US ratings) | Top Grossing (Reference) #37 in Japan, #26 in South Korea |
@@ -775,7 +775,7 @@ Tap outside the dialog to dismiss it, open the Viki app, and press play. Subtitl
 
 ## What live translation will not do
 
-- **On-screen text needs the Screen OCR mode.** System Audio only listens to speech, so signs, phone messages, and title cards are not translated while you watch. Since v1.4, SubLive's Screen OCR mode can read text on screen — games, manga, and foreign apps, including vertical text, with a focus on subtitles in the lower half of the screen. Switch to that mode when the writing itself is what you need translated.
+- **On-screen text needs the Screen OCR mode.** System Audio only listens to speech, so signs, phone messages, and title cards are not translated while you watch. Since v1.4, SubLive's Screen OCR mode can read text on screen — games and foreign apps, with a focus on subtitles in the lower half of the screen. Switch to that mode when the writing itself is what you need translated.
 - **It arrives after the line is spoken.** Translation follows the dialogue with a short delay; it is a live viewing aid, not a pre-made subtitle file.
 - **Fast, overlapping dialogue is harder.** Several characters talking over music, slang, unfinished sentences, and wordplay may be mistranslated. Do not use machine translation alone to settle an important plot clue — replay the line or check Viki's subtitles when they are complete.
 
