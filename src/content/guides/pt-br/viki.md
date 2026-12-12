@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "Legendas do Viki ainda não prontas?"
 cardDek: "Traduza o áudio de um drama do Viki ao vivo enquanto as legendas da comunidade alcançam o episódio, igual ao de qualquer outro app."
-updated: "2026-12-02"
+updated: "2026-12-12"
 ---
 
 Um episódio novo chega ao Rakuten Viki e seu idioma ainda não tem legendas. As legendas do Viki são escritas pela comunidade de colaboradores, então o quanto cada idioma está completo varia por episódio: o player mostra a porcentagem de conclusão quando você escolhe um idioma. O SubLive traduz o próprio áudio, ao vivo, no seu iPhone, então você pode acompanhar o episódio enquanto as legendas alcançam o episódio.
@@ -55,7 +55,7 @@ Toque fora do diálogo para fechá-lo, abra o app do Viki e aperte o play. As le
 
 ## O que a tradução ao vivo não faz
 
-- **O texto na tela não é traduzido.** Placas, mensagens do celular e cartões de título são escrita, não fala: o SubLive não tem Screen OCR, então não consegue lê-los.
+- **Texto na tela pede o modo Screen OCR.** O System Audio só ouve a fala, então placas, mensagens do celular e cartões de título não são traduzidos enquanto você assiste. Desde a v1.4, o modo Screen OCR do SubLive lê o texto da tela — jogos, mangás e apps estrangeiros, inclusive texto vertical, com foco nas legendas da metade inferior da tela. Troque para esse modo quando o que você precisa traduzir é o texto em si.
 - **Ela chega depois da frase.** A tradução acompanha o diálogo com um pequeno atraso: é uma ajuda para assistir ao vivo, não um arquivo de legendas já pronto.
 - **Diálogos rápidos e sobrepostos são mais difíceis.** Vários personagens falando ao mesmo tempo sobre música, gírias, frases inacabadas e trocadilhos podem sair traduzidos errado. Não decida uma pista importante da trama só com tradução automática: ouça a frase de novo ou confira as legendas do Viki quando estiverem completas.
 
