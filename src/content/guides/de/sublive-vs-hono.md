@@ -3,18 +3,18 @@ title: "SubLive vs Hono: Live-Untertitel auf dem iPhone"
 scenario: "Vergleich • iPhone"
 category: "compare"
 pair: "SubLive vs Hono"
-dek: "Beide legen live übersetzte Untertitel über jede iPhone-App. Hono ergänzt Bildschirmübersetzung und Ohrhörer; SubLive kostet weniger pro Monat."
+dek: "Beide legen live übersetzte Untertitel über jede iPhone-App. Beide lesen Text auf dem Bildschirm; Hono ergänzt Ohrhörer, SubLive kostet weniger pro Monat."
 meta:
   - "⏱ 3 Min. Lesezeit"
   - "Vergleich"
   - "iPhone"
   - "Geprüft am 2026-12-07"
 cardTitle: "SubLive oder Hono?"
-cardDek: "Gleiche Idee, andere Stärken — Bildschirmübersetzung und Ohrhörer gegen einen niedrigeren Preis. Geprüft am 2026-12-07."
-updated: "2026-12-07"
+cardDek: "Gleiche Idee, andere Stärken — Ohrhörer und Einmalkauf gegen einen niedrigeren Preis. Geprüft am 2026-12-07."
+updated: "2026-12-12"
 ---
 
-SubLive und Hono Translate erledigen dieselbe Kernaufgabe: live übersetzte Untertitel, die über jeder App auf deinem iPhone schweben und auf dem Gerät übersetzt werden. Nimm Hono, wenn du zusätzlich Text auf dem Bildschirm übersetzen, ein Gespräch von Angesicht zu Angesicht in deinen Ohrhörern hören willst oder dein iPhone noch auf iOS 26.0–26.3 läuft. Nimm SubLive, wenn du den niedrigeren Monatspreis willst und vor allem Videos und Livestreams schaust. Hono liegt vorn, wo es für viele zählt: 59 US-App-Store-Bewertungen mit 4,7 Sternen, während SubLive noch keine einzige hat.
+SubLive und Hono Translate erledigen dieselbe Kernaufgabe: live übersetzte Untertitel, die über jeder App auf deinem iPhone schweben und auf dem Gerät übersetzt werden. Nimm Hono, wenn du ein Gespräch von Angesicht zu Angesicht in deinen Ohrhörern hören willst oder dein iPhone noch auf iOS 26.0–26.3 läuft. Nimm SubLive, wenn du den niedrigeren Monatspreis willst und vor allem Videos und Livestreams schaust — seit v1.4 liest es mit dem Screen-OCR-Modus auch Text auf dem Bildschirm. Hono liegt vorn, wo es für viele zählt: 59 US-App-Store-Bewertungen mit 4,7 Sternen, während SubLive noch keine einzige hat.
 
 ## SubLive vs Hono auf einen Blick
 
@@ -26,11 +26,11 @@ SubLive und Hono Translate erledigen dieselbe Kernaufgabe: live übersetzte Unte
 | Kostenlose Testphase | 3 Tage | 7 Tage (Jahresabo) |
 | Kostenlose Nutzung | 10 Minuten, danach 5 Minuten pro Tag | Kostenlos zum Ausprobieren; kein Minutenlimit veröffentlicht |
 | US-App-Store-Bewertung | 0 Bewertungen | 4,7 Sterne, 59 Bewertungen |
-| Aktuelle Version | 1.3 | 1.3.3 (aktualisiert am 29. Nov. 2026) |
+| Aktuelle Version | 1.4 | 1.3.3 (aktualisiert am 29. Nov. 2026) |
 | Benötigt iOS | 26.4 oder neuer | 26.0 oder neuer |
 | Übersetzung auf dem Gerät | Ja — vollständig auf dem Gerät, nach der Einrichtung offline nutzbar | Ja — auf dem Gerät; Sound übersetzt Text während eines Sprachpaket-Downloads ggf. online |
 | Sprachen | 11 rein, 21 raus | 14 rein, 20 raus |
-| Bildschirmtext-Übersetzung | Nein | Ja — der Screen-Modus übersetzt Text auf dem Bildschirm |
+| Bildschirmtext-Übersetzung | Ja — der Screen-OCR-Modus (seit v1.4) liest Text auf dem Bildschirm, auch vertikal | Ja — der Screen-Modus übersetzt Text auf dem Bildschirm |
 | Live-Übersetzung in Ohrhörern | Nein | Ja — seit v1.3.0, mit beliebigen Ohrhörern |
 | Transkripte | Verlauf mit 500 Einträgen auf deinem Telefon | Premium-Funktion |
 | Chartplatzierung | Nicht in den Charts (0 US-Bewertungen) | Top Grossing (Reference) Platz 37 in Japan, Platz 26 in Südkorea |
@@ -42,7 +42,6 @@ Quellen: Honos Fakten stammen von [honoapps.com](https://honoapps.com/honotransl
 
 Hono kann mehrere Dinge, die SubLive nicht kann — und wenn du eines davon brauchst, ist Hono die bessere Wahl:
 
-- **Bildschirmübersetzung:** Es liest Text auf Webseiten, in Feeds, Spielen und Manga. SubLive übersetzt nur Audio.
 - **Ohrhörer:** Ein Gespräch von Angesicht zu Angesicht wird in deine Ohren übersetzt, gleichzeitig erscheinen Untertitel auf dem Bildschirm.
 - **Älteres iOS:** Es braucht iOS 26.0, also laufen iPhones, auf denen SubLive (26.4+) noch nicht läuft, mit Hono.
 - **Belege:** 59 US-Bewertungen mit 4,7 Sternen und Top-Grossing-Platzierungen in Japan und Südkorea. SubLive hat 0 US-Bewertungen.
@@ -58,7 +57,7 @@ Hono hat fast keine öffentlichen Beschwerden — 59 US-Bewertungen mit 4,7 Ster
 ## Was wir nicht tun
 
 - Wir laden dein Audio nicht hoch — die Übersetzung läuft auf deinem iPhone.
-- Wir behaupten keine Bildschirmtext-Übersetzung und keinen Ohrhörer-Modus — wir haben sie nicht.
+- Wir behaupten keinen Ohrhörer-Modus — wir haben ihn nicht.
 - Wir erfinden keine Bewertungen — wir haben 0 US-Bewertungen, und diese Seite sagt das auch.
 - Wir versprechen nicht, dass DRM-geschützte Inhalte funktionieren — sie können die Audiofreigabe blockieren.
 - Wir tun nicht so, als wären wir eine Weverse-, TikTok- oder YouTube-Integration — es gibt keine. Derselbe System-Audio-Ablauf funktioniert für jede App: siehe unsere Anleitungen für [Weverse](/de/guides/weverse/), [K-Dramen](/de/guides/kdrama/) und [YouTube](/de/guides/youtube/).
@@ -67,7 +66,7 @@ Hono hat fast keine öffentlichen Beschwerden — 59 US-Bewertungen mit 4,7 Ster
 
 ### Ist Hono eine gute Alternative zu SubLive?
 
-Ja, wenn du Bildschirmtext-Übersetzung, Ohrhörer-Übersetzung oder einen Einmalkauf willst, oder wenn dein iPhone auf iOS 26.0–26.3 läuft. Wenn du vor allem Videos und Livestreams schaust und den niedrigeren Preis willst, passt SubLive besser.
+Ja, wenn du Ohrhörer-Übersetzung oder einen Einmalkauf willst, oder wenn dein iPhone auf iOS 26.0–26.3 läuft. Wenn du vor allem Videos und Livestreams schaust und den niedrigeren Preis willst, passt SubLive besser.
 
 ### Was ist günstiger, SubLive oder Hono?
 
