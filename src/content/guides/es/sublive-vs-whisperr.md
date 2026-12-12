@@ -11,7 +11,7 @@ meta:
   - "Verificado el 2026-12-07"
 cardTitle: "¿SubLive o Whisperr?"
 cardDek: "Traducción en la nube en todos los dispositivos frente a traducción en el dispositivo en iPhone. Verificado el 2026-12-07."
-updated: "2026-12-07"
+updated: "2026-12-12"
 ---
 
 SubLive y Whisperr muestran subtítulos traducidos, pero son distintas. Whisperr envía tu audio a sus servidores y lo traduce allí, y por eso funciona en iPhone, Android, Mac, Windows y en el navegador. SubLive traduce por completo en tu iPhone, así que funciona sin conexión y tu audio nunca sale de tu teléfono. Elige Whisperr para el ordenador o para traducir reuniones; SubLive si solo ves contenido en el iPhone y quieres que tu audio se quede en tu teléfono. Whisperr va por delante en pruebas: 4,0 estrellas en el App Store (144 valoraciones) frente a las 0 valoraciones de SubLive.
@@ -35,7 +35,7 @@ SubLive y Whisperr muestran subtítulos traducidos, pero son distintas. Whisperr
 | Bot para reuniones | No | Sí — un bot puede unirse a Zoom, Teams o Meet |
 | Modo Broadcast | No | Sí — comparte un enlace y cada espectador elige su idioma |
 | Modo voz (lee en voz alta) | No | Sí |
-| Traducción de texto en pantalla | No | No — solo traduce audio |
+| Traducción de texto en pantalla | Sí — modo Screen OCR (desde la v1.4) | No — solo traduce audio |
 | Transcripciones | Historial de 500 elementos en tu teléfono | Solo se guardan en tu cuenta si activas Save to Cloud |
 
 Fuentes: los datos de Whisperr proceden de [whisperr.co](https://whisperr.co/) — sus páginas de [Weverse](https://whisperr.co/use-cases/translate-weverse-live/), [Viki](https://whisperr.co/use-cases/translate-viki-subtitles/) y [podcasts](https://whisperr.co/use-cases/translate-podcast/) — y de su [ficha en el App Store de EE. UU.](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888). Valoraciones verificadas de nuevo el 2026-12-07; el resto de datos, verificados el 2026-12-03. Los datos de SubLive proceden de su propia ficha en el App Store y de su sitio.
