@@ -30,7 +30,7 @@ SubLive et Hono Translate font le même travail : des sous-titres traduits en di
 | iOS requis | 26.4 ou ultérieur | 26.0 ou ultérieur |
 | Traduction sur l'appareil | Oui — entièrement sur l'appareil, hors ligne après la configuration | Oui — sur l'appareil ; Sound peut traduire le texte en ligne pendant le téléchargement d'un pack de langue |
 | Langues | 11 en entrée, 21 en sortie | 14 en entrée, 20 en sortie |
-| Traduction du texte à l'écran | Oui — le mode Screen OCR (depuis la v1.4) lit le texte à l'écran, y compris vertical | Oui — le mode Screen traduit le texte à l'écran |
+| Traduction du texte à l'écran | Oui — le mode Screen OCR (depuis la v1.4) lit le texte à l'écran | Oui — le mode Screen traduit le texte à l'écran |
 | Traduction en direct dans les écouteurs | Non | Oui — depuis la v1.3.0, avec n'importe quels écouteurs |
 | Transcriptions | Historique de 500 éléments sur votre téléphone | Fonction Premium |
 | Classement | Hors classement (0 avis aux États-Unis) | Top Grossing (Reference) n° 37 au Japon, n° 26 en Corée du Sud |
