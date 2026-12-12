@@ -55,7 +55,7 @@ Toque fora do diálogo para fechá-lo, abra seu app de dramas e aperte o play. A
 
 ## O que a tradução ao vivo não faz
 
-- **Texto na tela pede o modo Screen OCR.** O System Audio só ouve a fala, então placas, mensagens do celular e cartões de título não são traduzidos enquanto você assiste. Desde a v1.4, o modo Screen OCR do SubLive lê o texto da tela — jogos, mangás e apps estrangeiros, inclusive texto vertical, com foco nas legendas da metade inferior da tela. Troque para esse modo quando o que você precisa traduzir é o texto em si.
+- **Texto na tela pede o modo Screen OCR.** O System Audio só ouve a fala, então placas, mensagens do celular e cartões de título não são traduzidos enquanto você assiste. Desde a v1.4, o modo Screen OCR do SubLive lê o texto da tela — jogos e apps estrangeiros, com foco nas legendas da metade inferior da tela. Troque para esse modo quando o que você precisa traduzir é o texto em si.
 - **Ela chega depois da frase.** A tradução acompanha o diálogo com um pequeno atraso: é uma ajuda para assistir ao vivo, não um arquivo de legendas já pronto.
 - **Diálogos rápidos e sobrepostos são mais difíceis.** Vários personagens falando ao mesmo tempo sobre música, dialetos, frases inacabadas e trocadilhos podem sair traduzidos errado. Não decida uma pista importante da trama só com tradução automática: ouça a frase de novo ou confira as legendas humanas quando estiverem disponíveis.
 
