@@ -11,7 +11,7 @@ meta:
   - "2026-12-07 核对"
 cardTitle: "SubLive 还是 Whisperr？"
 cardDek: "全设备云端翻译，对上 iPhone 设备端翻译。2026-12-07 核对。"
-updated: "2026-12-07"
+updated: "2026-12-12"
 ---
 
 SubLive 和 Whisperr 都能显示实时翻译字幕，但做法不同。Whisperr 把你的声音送到它的服务器上翻译，所以能在 iPhone、Android、Mac、Windows 和浏览器上跑。SubLive 完全在你的 iPhone 上翻译，所以可以离线使用，声音也绝不离开手机。如果你用电脑看、或需要翻译会议，选 Whisperr；如果你只在 iPhone 上看、想让声音留在手机里，选 SubLive。实绩上 Whisperr 领先：App Store 4.0 星（144 条），SubLive 的评分是 0 条。
@@ -35,7 +35,7 @@ SubLive 和 Whisperr 都能显示实时翻译字幕，但做法不同。Whisperr
 | 会议机器人 | 无 | 有 — 机器人可加入 Zoom、Teams 或 Meet |
 | 广播模式 | 无 | 有 — 分享链接，每位观众自选语言 |
 | 语音模式（朗读） | 无 | 有 |
-| 屏幕文字翻译 | 无 | 无 — 只翻译声音 |
+| 屏幕文字翻译 | 有 — Screen OCR 模式（v1.4 起） | 无 — 只翻译声音 |
 | 逐字稿 | 手机内保留 500 条历史记录 | 只有开启 Save to Cloud 才会存到账号 |
 
 来源：Whisperr 的事实来自 [whisperr.co](https://whisperr.co/)——[Weverse](https://whisperr.co/use-cases/translate-weverse-live/)、[Viki](https://whisperr.co/use-cases/translate-viki-subtitles/) 与[播客](https://whisperr.co/use-cases/translate-podcast/)页面——以及其[美国 App Store 页面](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888)。评分数量于 2026-12-07 复核；其余事实核查于 2026-12-03。SubLive 的事实来自 SubLive 自己的 App Store 页面与网站。
