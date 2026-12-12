@@ -30,7 +30,7 @@ SubLive und Hono Translate erledigen dieselbe Kernaufgabe: live übersetzte Unte
 | Benötigt iOS | 26.4 oder neuer | 26.0 oder neuer |
 | Übersetzung auf dem Gerät | Ja — vollständig auf dem Gerät, nach der Einrichtung offline nutzbar | Ja — auf dem Gerät; Sound übersetzt Text während eines Sprachpaket-Downloads ggf. online |
 | Sprachen | 11 rein, 21 raus | 14 rein, 20 raus |
-| Bildschirmtext-Übersetzung | Ja — der Screen-OCR-Modus (seit v1.4) liest Text auf dem Bildschirm, auch vertikal | Ja — der Screen-Modus übersetzt Text auf dem Bildschirm |
+| Bildschirmtext-Übersetzung | Ja — der Screen-OCR-Modus (seit v1.4) liest Text auf dem Bildschirm | Ja — der Screen-Modus übersetzt Text auf dem Bildschirm |
 | Live-Übersetzung in Ohrhörern | Nein | Ja — seit v1.3.0, mit beliebigen Ohrhörern |
 | Transkripte | Verlauf mit 500 Einträgen auf deinem Telefon | Premium-Funktion |
 | Chartplatzierung | Nicht in den Charts (0 US-Bewertungen) | Top Grossing (Reference) Platz 37 in Japan, Platz 26 in Südkorea |
