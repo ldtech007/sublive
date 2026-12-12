@@ -30,7 +30,7 @@ SubLive and Hono Translate do the same core job: live translated subtitles float
 | Needs iOS | 26.4 or later | 26.0 or later |
 | On-device translation | Yes — fully on-device, works offline after setup | Yes — on-device; Sound may translate text online while a language pack downloads |
 | Languages | 11 in, 21 out | 14 in, 20 out |
-| Screen text translation | Yes — Screen OCR mode (since v1.4) reads text on screen, including vertical text | Yes — Screen mode translates text on screen |
+| Screen text translation | Yes — Screen OCR mode (since v1.4) reads text on screen | Yes — Screen mode translates text on screen |
 | Live translation in earbuds | No | Yes — since v1.3.0, any earbuds |
 | Transcripts | 500-item history on your phone | Premium feature |
 | Chart rank | Not in the charts (0 US ratings) | Top Grossing (Reference) #37 in Japan, #26 in South Korea |
