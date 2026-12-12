@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "Viki-Untertitel noch nicht fertig?"
 cardDek: "Übersetzen Sie den Ton eines Viki-Dramas live, während die Community-Untertitel aufholen — derselbe Ablauf wie bei jeder anderen App."
-updated: "2026-12-02"
+updated: "2026-12-12"
 ---
 
 Eine neue Folge erscheint auf Rakuten Viki, und Ihre Sprache ist noch nicht untertitelt. Die Untertitel von Viki werden von seiner Community von Mitwirkenden geschrieben, daher ist der Fertigstellungsgrad jeder Sprache von Folge zu Folge unterschiedlich — der Player zeigt den Prozentsatz an, wenn Sie eine Sprache wählen. SubLive übersetzt den Ton selbst, live, auf Ihrem iPhone, sodass Sie die Folge verfolgen können, während die Untertitel aufholen.
@@ -55,7 +55,7 @@ Tippen Sie außerhalb des Dialogs, um ihn zu schließen, öffnen Sie die Viki-Ap
 
 ## Was die Live-Übersetzung nicht kann
 
-- **Text auf dem Bildschirm wird nicht übersetzt.** Schilder, Handy-Nachrichten und Titelkarten sind Schrift, keine Sprache — SubLive hat kein Screen-OCR und kann sie daher nicht lesen.
+- **Bildschirmtext braucht den Screen-OCR-Modus.** System Audio hört nur auf Sprache, daher werden Schilder, Handy-Nachrichten und Titelkarten beim Ansehen nicht übersetzt. Seit v1.4 liest der Screen-OCR-Modus von SubLive Text auf dem Bildschirm — in Spielen, Manga und fremdsprachigen Apps, auch vertikal geschriebenen Text, mit Fokus auf Untertitel in der unteren Bildschirmhälfte. Wechsle in diesen Modus, wenn du die Schrift selbst übersetzt brauchst.
 - **Sie kommt nach der gesprochenen Zeile.** Die Übersetzung folgt dem Dialog mit kurzer Verzögerung; sie ist eine Live-Sehhilfe, keine fertig erstellte Untertiteldatei.
 - **Schnelle, sich überschneidende Dialoge sind schwerer.** Mehrere Figuren, die über Musik hinweg durcheinander sprechen, Slang, unvollendete Sätze und Wortspiele können falsch übersetzt werden. Verlassen Sie sich bei einem wichtigen Hinweis zur Handlung nicht allein auf die Maschinenübersetzung — spielen Sie die Zeile erneut ab oder prüfen Sie die Untertitel von Viki, sobald sie vollständig sind.
 
