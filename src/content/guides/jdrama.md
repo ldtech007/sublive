@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "No subtitles on the J-drama?"
 cardDek: "Translate a Japanese drama's audio live with the System Audio flow — same as any other app."
-updated: "2026-12-02"
+updated: "2026-12-12"
 ---
 
 A Japanese drama with no subtitles in your language is easy to lose track of — the dialogue is fast, names and honorifics pile up, and pausing to look up lines breaks the scene. SubLive translates the audio itself, live, on your iPhone, so it does not depend on the streaming app providing captions.
@@ -55,7 +55,7 @@ Tap outside the dialog to dismiss it, open your drama app, and press play. Subti
 
 ## What live translation will not do
 
-- **On-screen text is not translated.** Signs, phone messages, and title cards are writing, not speech — SubLive has no Screen OCR, so it cannot read them.
+- **On-screen text needs the Screen OCR mode.** System Audio only listens to speech, so signs, phone messages, and title cards are not translated while you watch. Since v1.4, SubLive's Screen OCR mode can read text on screen — games, manga, and foreign apps, including vertical text, with a focus on subtitles in the lower half of the screen. Switch to that mode when the writing itself is what you need translated.
 - **It arrives after the line is spoken.** Translation follows the dialogue with a short delay; it is a live viewing aid, not a pre-made subtitle file.
 - **Fast, overlapping dialogue is harder.** Several characters talking over music, dialect, unfinished sentences, and wordplay may be mistranslated. Do not use machine translation alone to settle an important plot clue — replay the line or check human subtitles when they become available.
 
