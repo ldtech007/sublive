@@ -11,7 +11,7 @@ meta:
   - "2026-12-07確認"
 cardTitle: "SubLiveとWhisperr、どっち？"
 cardDek: "あらゆるデバイスでのクラウド翻訳か、iPhoneでの端末内翻訳か。2026-12-07確認。"
-updated: "2026-12-07"
+updated: "2026-12-12"
 ---
 
 SubLiveもWhisperrもライブ翻訳字幕を表示しますが、仕組みが違います。Whisperrは音声を自社のサーバーに送ってそこで翻訳するため、iPhone、Android、Mac、Windows、ブラウザで動きます。SubLiveはiPhoneの中で完全に翻訳するため、オフラインで使え、音声が電話から出ることはありません。パソコンで見る人や会議の翻訳が必要な人にはWhisperr、iPhoneだけで見て音声を電話の中に留めたい人にはSubLiveが合います。実績ではWhisperrが先を行っています。App Storeで4.0つ星（144件）なのに対し、SubLiveの評価は0件です。
@@ -35,7 +35,7 @@ SubLiveもWhisperrもライブ翻訳字幕を表示しますが、仕組みが�
 | 会議ボット | なし | あり — Zoom、Teams、Meetにボットが参加 |
 | ブロードキャストモード | なし | あり — リンクを共有し、見る人がそれぞれ言語を選ぶ |
 | スピーチモード（読み上げ） | なし | あり |
-| 画面テキスト翻訳 | なし | なし — 音声のみ翻訳 |
+| 画面テキスト翻訳 | あり — Screen OCRモード（v1.4から） | なし — 音声のみ翻訳 |
 | 文字起こし | 端末内に500件の履歴 | Save to Cloudをオンにした場合のみアカウントに保存 |
 
 出典：Whisperrの事実は [whisperr.co](https://whisperr.co/)（[Weverse](https://whisperr.co/use-cases/translate-weverse-live/)、[Viki](https://whisperr.co/use-cases/translate-viki-subtitles/)、[ポッドキャスト](https://whisperr.co/use-cases/translate-podcast/)の各ページ）と [米国App Storeの掲載ページ](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888) から。評価件数は2026-12-07に再確認。その他の事実は2026-12-03確認。SubLiveの事実はSubLive自身のApp Store掲載ページとサイトから。
