@@ -5,7 +5,7 @@
 - Website: https://sublive.ldtiger.com/
 - App Store: https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871 (China: https://apps.apple.com/cn/app/%E9%9A%8F%E8%AF%91-sublive-%E5%AE%9E%E6%97%B6%E8%A7%86%E9%A2%91%E5%8F%8C%E8%AF%AD%E5%AD%97%E5%B9%95%E7%A6%BB%E7%BA%BF%E7%BF%BB%E8%AF%91/id6836255871?uo=4)
 - Developer: Liudahu Technology (Shenzhen) Co., Ltd.
-- Category: Utilities. Age rating: 4+. Size: 27.9 MB. Current version: 1.3.
+- Category: Utilities. Age rating: 4+. Size: 29.6 MB. Current version: 1.4.
 
 ## What it does
 
@@ -16,10 +16,11 @@
 - Translation history keeps the most recent 500 items; you can copy or share them.
 - 11 source languages, 21 target languages.
 
-## Two modes
+## Three modes
 
 - System Audio: captures audio playing in other apps (videos, live streams, online meetings). Pick SubLive in the system picker, tap "Start Broadcast", and wait for the countdown. The same flow works on every supported iOS version.
 - Microphone: translates live speech around you through the iPhone microphone — meetings, classes, face-to-face conversations. No share dialog.
+- Screen OCR (since v1.4): reads text on screen — games, manga, and foreign apps — including vertical text, with a focus on subtitles in the lower half of the screen. System Audio itself still only listens to speech.
 
 ## Pricing
 
