@@ -20,7 +20,7 @@
 
 - System Audio: captures audio playing in other apps (videos, live streams, online meetings). Pick SubLive in the system picker, tap "Start Broadcast", and wait for the countdown. The same flow works on every supported iOS version.
 - Microphone: translates live speech around you through the iPhone microphone — meetings, classes, face-to-face conversations. No share dialog.
-- Screen OCR (since v1.4): reads text on screen — games, manga, and foreign apps — including vertical text, with a focus on subtitles in the lower half of the screen. System Audio itself still only listens to speech.
+- Screen OCR (since v1.4): reads text on screen — games and foreign apps, with a focus on subtitles in the lower half of the screen. System Audio itself still only listens to speech.
 
 ## Pricing
 
