@@ -55,7 +55,7 @@ Touchez en dehors de la boîte de dialogue pour la fermer, ouvrez l'app Viki et 
 
 ## Ce que la traduction en direct ne fait pas
 
-- **Le texte à l'écran demande le mode Screen OCR.** System Audio n'écoute que la parole : les panneaux, les messages du téléphone et les cartons de titre ne sont pas traduits pendant le visionnage. Depuis la v1.4, le mode Screen OCR de SubLive lit le texte à l'écran — jeux, manga et applis étrangères, y compris le texte vertical, avec un focus sur les sous-titres dans la moitié inférieure de l'écran. Passez à ce mode quand c'est l'écrit lui-même qu'il faut traduire.
+- **Le texte à l'écran demande le mode Screen OCR.** System Audio n'écoute que la parole : les panneaux, les messages du téléphone et les cartons de titre ne sont pas traduits pendant le visionnage. Depuis la v1.4, le mode Screen OCR de SubLive lit le texte à l'écran — jeux et applis étrangères, avec un focus sur les sous-titres dans la moitié inférieure de l'écran. Passez à ce mode quand c'est l'écrit lui-même qu'il faut traduire.
 - **Elle arrive après la réplique.** La traduction suit le dialogue avec un léger décalage : c'est une aide pour regarder en direct, pas un fichier de sous-titres déjà prêt.
 - **Les dialogues rapides qui se chevauchent sont plus difficiles.** Plusieurs personnages qui parlent en même temps sur de la musique, l'argot, les phrases inachevées et les jeux de mots peuvent être mal traduits. Ne tranchez pas un indice important de l'intrigue avec la seule traduction automatique : réécoutez la réplique ou vérifiez les sous-titres de Viki quand ils sont complets.
 
