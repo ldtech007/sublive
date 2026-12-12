@@ -5,7 +5,7 @@
 - Website: https://sublive.ldtiger.com/
 - App Store: https://apps.apple.com/us/app/sublive-live-video-subtitles/id6836255871 (China: https://apps.apple.com/cn/app/%E9%9A%8F%E8%AF%91-sublive-%E5%AE%9E%E6%97%B6%E8%A7%86%E9%A2%91%E5%8F%8C%E8%AF%AD%E5%AD%97%E5%B9%95%E7%A6%BB%E7%BA%BF%E7%BF%BB%E8%AF%91/id6836255871?uo=4)
 - Developer: Liudahu Technology (Shenzhen) Co., Ltd.
-- Category: Utilities. Age rating: 4+. Size: 27.9 MB. Current version: 1.3.
+- Category: Utilities. Age rating: 4+. Size: 29.6 MB. Current version: 1.4.
 
 ## What it does
 
@@ -16,10 +16,11 @@
 - Translation history keeps the most recent 500 items; you can copy or share them.
 - 11 source languages, 21 target languages.
 
-## Two modes
+## Three modes
 
 - System Audio: captures audio playing in other apps (videos, live streams, online meetings). Pick SubLive in the system picker, tap "Start Broadcast", and wait for the countdown. The same flow works on every supported iOS version.
 - Microphone: translates live speech around you through the iPhone microphone — meetings, classes, face-to-face conversations. No share dialog.
+- Screen OCR (since v1.4): reads text on screen — games, manga, and foreign apps — including vertical text, with a focus on subtitles in the lower half of the screen. System Audio itself still only listens to speech.
 
 ## Pricing
 
@@ -254,7 +255,7 @@ Tap outside the dialog to dismiss it, open your drama app, and press play. Subti
 
 ## What live translation will not do
 
-- **On-screen text is not translated.** Signs, phone messages, and title cards are writing, not speech — SubLive has no Screen OCR, so it cannot read them.
+- **On-screen text needs the Screen OCR mode.** System Audio only listens to speech, so signs, phone messages, and title cards are not translated while you watch. Since v1.4, SubLive's Screen OCR mode can read text on screen — games, manga, and foreign apps, including vertical text, with a focus on subtitles in the lower half of the screen. Switch to that mode when the writing itself is what you need translated.
 - **It arrives after the line is spoken.** Translation follows the dialogue with a short delay; it is a live viewing aid, not a pre-made subtitle file.
 - **Fast, overlapping dialogue is harder.** Several characters talking over music, dialect, unfinished sentences, and wordplay may be mistranslated. Do not use machine translation alone to settle an important plot clue — replay the line or check human subtitles when they become available.
 
@@ -468,7 +469,7 @@ No. History stores the translations themselves; style only changes how the PiP w
 
 https://sublive.ldtiger.com/guides/sublive-vs-hono/
 
-SubLive and Hono Translate do the same core job: live translated subtitles floating over any app on your iPhone, translated on the device. Pick Hono if you also want to translate text on screen, hear a face-to-face conversation in your earbuds, or your iPhone is still on iOS 26.0–26.3. Pick SubLive if you want the lower monthly price and mainly watch videos and live streams. Hono is ahead where it counts for many people: it has 59 US App Store ratings at 4.7 stars, while SubLive has none yet.
+SubLive and Hono Translate do the same core job: live translated subtitles floating over any app on your iPhone, translated on the device. Pick Hono if you want to hear a face-to-face conversation in your earbuds, or your iPhone is still on iOS 26.0–26.3. Pick SubLive if you want the lower monthly price and mainly watch videos and live streams — since v1.4 it reads text on screen too, with its Screen OCR mode. Hono is ahead where it counts for many people: it has 59 US App Store ratings at 4.7 stars, while SubLive has none yet.
 
 ## SubLive vs Hono at a glance
 
@@ -480,11 +481,11 @@ SubLive and Hono Translate do the same core job: live translated subtitles float
 | Free trial | 3 days | 7 days (yearly plan) |
 | Free use | 10 minutes, then 5 minutes a day | Free to try; no minute limit published |
 | US App Store rating | 0 ratings | 4.7 stars, 59 ratings |
-| Current version | 1.3 | 1.3.3 (updated Nov 29, 2026) |
+| Current version | 1.4 | 1.3.3 (updated Nov 29, 2026) |
 | Needs iOS | 26.4 or later | 26.0 or later |
 | On-device translation | Yes — fully on-device, works offline after setup | Yes — on-device; Sound may translate text online while a language pack downloads |
 | Languages | 11 in, 21 out | 14 in, 20 out |
-| Screen text translation | No | Yes — Screen mode translates text on screen |
+| Screen text translation | Yes — Screen OCR mode (since v1.4) reads text on screen, including vertical text | Yes — Screen mode translates text on screen |
 | Live translation in earbuds | No | Yes — since v1.3.0, any earbuds |
 | Transcripts | 500-item history on your phone | Premium feature |
 | Chart rank | Not in the charts (0 US ratings) | Top Grossing (Reference) #37 in Japan, #26 in South Korea |
@@ -496,7 +497,6 @@ Sources: Hono's facts come from [honoapps.com](https://honoapps.com/honotranslat
 
 Hono does several things SubLive does not — and if any of these is what you need, Hono is the better pick:
 
-- **Screen translation:** it reads text on web pages, feeds, games and manga. SubLive only translates audio.
 - **Earbuds:** a face-to-face conversation is translated into your ears, with subtitles on screen at the same time.
 - **Older iOS:** it needs iOS 26.0, so iPhones that cannot yet run SubLive (26.4+) can run Hono.
 - **Proof:** 59 US ratings at 4.7 stars and top-grossing chart ranks in Japan and South Korea. SubLive has 0 US ratings.
@@ -512,7 +512,7 @@ Hono has almost no public complaints — 59 US ratings at 4.7 stars. The frictio
 ## What we will not do
 
 - We will not upload your audio — translation runs on your iPhone.
-- We will not claim screen-text translation or an earbuds mode — we do not have them.
+- We will not claim an earbuds mode — we do not have one.
 - We will not invent ratings — we have 0 US ratings, and this page says so.
 - We will not promise DRM-protected content works — it may block audio sharing.
 - We will not pretend to be a Weverse, TikTok or YouTube integration — there is none. The same System Audio flow works for every app: see our [Weverse](/guides/weverse/), [K-drama](/guides/kdrama/) and [YouTube](/guides/youtube/) guides.
@@ -521,7 +521,7 @@ Hono has almost no public complaints — 59 US ratings at 4.7 stars. The frictio
 
 ### Is Hono a good alternative to SubLive?
 
-Yes, if you want screen-text translation, earbuds translation, a lifetime purchase, or your iPhone is on iOS 26.0–26.3. If you mainly watch videos and live streams and want the lower price, SubLive is the cheaper fit.
+Yes, if you want earbuds translation, a lifetime purchase, or your iPhone is on iOS 26.0–26.3. If you mainly watch videos and live streams and want the lower price, SubLive is the cheaper fit.
 
 ### Which is cheaper, SubLive or Hono?
 
@@ -565,7 +565,7 @@ SubLive and Whisperr both show live translated subtitles, but they are built dif
 | Meeting bot | No | Yes — a bot can join Zoom, Teams or Meet |
 | Broadcast mode | No | Yes — share a link, each viewer picks a language |
 | Speech mode (reads aloud) | No | Yes |
-| Screen text translation | No | No — translates audio only |
+| Screen text translation | Yes — Screen OCR mode (since v1.4) | No — translates audio only |
 | Transcripts | 500-item history on your phone | Saved to your account only if you turn on Save to Cloud |
 
 Sources: Whisperr's facts come from [whisperr.co](https://whisperr.co/) — its [Weverse](https://whisperr.co/use-cases/translate-weverse-live/), [Viki](https://whisperr.co/use-cases/translate-viki-subtitles/) and [podcast](https://whisperr.co/use-cases/translate-podcast/) pages — and its [US App Store listing](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888). Ratings re-checked 2026-12-07; all other facts checked 2026-12-03. SubLive's facts are from SubLive's own App Store listing and site.
@@ -775,7 +775,7 @@ Tap outside the dialog to dismiss it, open the Viki app, and press play. Subtitl
 
 ## What live translation will not do
 
-- **On-screen text is not translated.** Signs, phone messages, and title cards are writing, not speech — SubLive has no Screen OCR, so it cannot read them.
+- **On-screen text needs the Screen OCR mode.** System Audio only listens to speech, so signs, phone messages, and title cards are not translated while you watch. Since v1.4, SubLive's Screen OCR mode can read text on screen — games, manga, and foreign apps, including vertical text, with a focus on subtitles in the lower half of the screen. Switch to that mode when the writing itself is what you need translated.
 - **It arrives after the line is spoken.** Translation follows the dialogue with a short delay; it is a live viewing aid, not a pre-made subtitle file.
 - **Fast, overlapping dialogue is harder.** Several characters talking over music, slang, unfinished sentences, and wordplay may be mistranslated. Do not use machine translation alone to settle an important plot clue — replay the line or check Viki's subtitles when they are complete.
 
