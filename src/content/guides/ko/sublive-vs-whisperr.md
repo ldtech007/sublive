@@ -11,7 +11,7 @@ meta:
   - "2026-12-07 확인"
 cardTitle: "SubLive와 Whisperr, 어느 쪽?"
 cardDek: "모든 기기에서의 클라우드 번역 대 iPhone에서의 온디바이스 번역. 2026-12-07 확인."
-updated: "2026-12-07"
+updated: "2026-12-12"
 ---
 
 SubLive와 Whisperr는 둘 다 라이브 번역 자막을 보여주지만, 만드는 방식이 다릅니다. Whisperr는 음성을 자사 서버로 보내 거기서 번역하기 때문에 iPhone, Android, Mac, Windows, 브라우저에서 됩니다. SubLive는 iPhone 안에서 완전히 번역하기 때문에 오프라인으로 되고, 음성이 전화 밖으로 나가지 않습니다. 컴퓨터로 보거나 회의 번역이 필요하다면 Whisperr, iPhone으로만 보고 음성을 전화 안에 두고 싶다면 SubLive가 맞습니다. 실적에서는 Whisperr가 앞서 있습니다. App Store 4.0점(144개)인 반면 SubLive의 평점은 0개입니다.
@@ -35,7 +35,7 @@ SubLive와 Whisperr는 둘 다 라이브 번역 자막을 보여주지만, 만�
 | 회의 봇 | 없음 | 있음 — Zoom, Teams, Meet에 봇 참가 |
 | 브로드캐스트 모드 | 없음 | 있음 — 링크를 공유하면 보는 사람이 각자 언어를 선택 |
 | 스피치 모드 (읽어주기) | 없음 | 있음 |
-| 화면 텍스트 번역 | 없음 | 없음 — 음성만 번역 |
+| 화면 텍스트 번역 | 있음 — Screen OCR 모드 (v1.4부터) | 없음 — 음성만 번역 |
 | 대화 기록 | 기기에 500개 기록 보관 | Save to Cloud를 켠 경우에만 계정에 저장 |
 
 출처: Whisperr의 사실은 [whisperr.co](https://whisperr.co/) — [Weverse](https://whisperr.co/use-cases/translate-weverse-live/), [Viki](https://whisperr.co/use-cases/translate-viki-subtitles/), [팟캐스트](https://whisperr.co/use-cases/translate-podcast/) 페이지 — 와 [미국 App Store 등록 페이지](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888)에서 가져왔습니다. 평점 개수는 2026-12-07에 재확인했습니다. 그 외 사실은 2026-12-03 확인. SubLive의 사실은 SubLive 자체 App Store 등록 페이지와 사이트에서 가져왔습니다.
