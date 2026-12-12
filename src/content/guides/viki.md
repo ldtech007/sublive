@@ -55,7 +55,7 @@ Tap outside the dialog to dismiss it, open the Viki app, and press play. Subtitl
 
 ## What live translation will not do
 
-- **On-screen text needs the Screen OCR mode.** System Audio only listens to speech, so signs, phone messages, and title cards are not translated while you watch. Since v1.4, SubLive's Screen OCR mode can read text on screen — games, manga, and foreign apps, including vertical text, with a focus on subtitles in the lower half of the screen. Switch to that mode when the writing itself is what you need translated.
+- **On-screen text needs the Screen OCR mode.** System Audio only listens to speech, so signs, phone messages, and title cards are not translated while you watch. Since v1.4, SubLive's Screen OCR mode can read text on screen — games and foreign apps, with a focus on subtitles in the lower half of the screen. Switch to that mode when the writing itself is what you need translated.
 - **It arrives after the line is spoken.** Translation follows the dialogue with a short delay; it is a live viewing aid, not a pre-made subtitle file.
 - **Fast, overlapping dialogue is harder.** Several characters talking over music, slang, unfinished sentences, and wordplay may be mistranslated. Do not use machine translation alone to settle an important plot clue — replay the line or check Viki's subtitles when they are complete.
 
