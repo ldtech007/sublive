@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "¿Subtítulos de Viki aún no listos?"
 cardDek: "Traduce el audio de un drama de Viki en vivo mientras los subtítulos de la comunidad se ponen al día, igual que en cualquier otra app."
-updated: "2026-12-02"
+updated: "2026-12-12"
 ---
 
 Llega un episodio nuevo a Rakuten Viki y tu idioma aún no está subtitulado. Los subtítulos de Viki los escribe su comunidad de colaboradores, así que lo completo que esté cada idioma varía según el episodio: el reproductor muestra el porcentaje de avance cuando eliges un idioma. SubLive traduce el audio mismo, en vivo, en tu iPhone, así que puedes seguir el episodio mientras los subtítulos se ponen al día.
@@ -55,7 +55,7 @@ Toca fuera del diálogo para cerrarlo, abre la app de Viki y dale a reproducir. 
 
 ## Lo que la traducción en vivo no hace
 
-- **El texto en pantalla no se traduce.** Los letreros, los mensajes del teléfono y las tarjetas de título son escritura, no voz: SubLive no tiene Screen OCR, así que no puede leerlos.
+- **El texto en pantalla necesita el modo Screen OCR.** System Audio solo escucha la voz, así que los letreros, los mensajes del teléfono y las tarjetas de título no se traducen mientras ves el vídeo. Desde la v1.4, el modo Screen OCR de SubLive lee el texto de la pantalla: juegos, manga y apps extranjeras, también texto vertical, con enfoque en los subtítulos de la mitad inferior. Cambia a ese modo cuando lo que necesitas traducir es lo escrito.
 - **Llega después de la frase.** La traducción sigue al diálogo con un breve retraso: es una ayuda para ver en vivo, no un archivo de subtítulos ya hecho.
 - **El diálogo rápido y solapado es más difícil.** Varios personajes hablando a la vez sobre música, jerga, frases sin terminar y juegos de palabras pueden traducirse mal. No resuelvas una pista importante de la trama solo con traducción automática: vuelve a escuchar la frase o consulta los subtítulos de Viki cuando estén completos.
 
