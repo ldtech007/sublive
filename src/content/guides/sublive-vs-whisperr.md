@@ -11,7 +11,7 @@ meta:
   - "Checked 2026-12-07"
 cardTitle: "SubLive or Whisperr?"
 cardDek: "Cloud translation on every device vs on-device translation on iPhone. Checked 2026-12-07."
-updated: "2026-12-07"
+updated: "2026-12-12"
 ---
 
 SubLive and Whisperr both show live translated subtitles, but they are built differently. Whisperr sends your audio to its servers and translates it there, which is why it runs on iPhone, Android, Mac, Windows and in the browser. SubLive translates entirely on your iPhone, so it works offline and your audio never leaves your phone. Pick Whisperr if you watch on a computer or need meetings translated; pick SubLive if you only watch on iPhone and want your audio to stay on your phone. Whisperr is ahead on proof: 4.0 stars on the App Store (144 ratings) against SubLive's 0 ratings.
@@ -35,7 +35,7 @@ SubLive and Whisperr both show live translated subtitles, but they are built dif
 | Meeting bot | No | Yes — a bot can join Zoom, Teams or Meet |
 | Broadcast mode | No | Yes — share a link, each viewer picks a language |
 | Speech mode (reads aloud) | No | Yes |
-| Screen text translation | No | No — translates audio only |
+| Screen text translation | Yes — Screen OCR mode (since v1.4) | No — translates audio only |
 | Transcripts | 500-item history on your phone | Saved to your account only if you turn on Save to Cloud |
 
 Sources: Whisperr's facts come from [whisperr.co](https://whisperr.co/) — its [Weverse](https://whisperr.co/use-cases/translate-weverse-live/), [Viki](https://whisperr.co/use-cases/translate-viki-subtitles/) and [podcast](https://whisperr.co/use-cases/translate-podcast/) pages — and its [US App Store listing](https://apps.apple.com/us/app/live-voice-translator-whisperr/id6504528888). Ratings re-checked 2026-12-07; all other facts checked 2026-12-03. SubLive's facts are from SubLive's own App Store listing and site.
