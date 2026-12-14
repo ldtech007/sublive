@@ -8,13 +8,13 @@ meta:
   - "⏱ 3 min read"
   - "Comparison"
   - "iPhone"
-  - "Checked 2026-12-07"
+  - "Checked 2026-12-14"
 cardTitle: "SubLive or Hono?"
-cardDek: "Same idea, different strengths — earbuds and a lifetime option vs a lower price. Checked 2026-12-07."
+cardDek: "Same idea, different strengths — earbuds and a lifetime option vs a lower price. Checked 2026-12-14."
 updated: "2026-12-12"
 ---
 
-SubLive and Hono Translate do the same core job: live translated subtitles floating over any app on your iPhone, translated on the device. Pick Hono if you want to hear a face-to-face conversation in your earbuds, or your iPhone is still on iOS 26.0–26.3. Pick SubLive if you want the lower monthly price and mainly watch videos and live streams — since v1.4 it reads text on screen too, with its Screen OCR mode. Hono is ahead where it counts for many people: it has 59 US App Store ratings at 4.7 stars, while SubLive has none yet.
+SubLive and Hono Translate do the same core job: live translated subtitles floating over any app on your iPhone, translated on the device. Pick Hono if you want to hear a face-to-face conversation in your earbuds, or your iPhone is still on iOS 26.0–26.3. Pick SubLive if you want the lower monthly price and mainly watch videos and live streams — since v1.4 it reads text on screen too, with its Screen OCR mode. Hono is ahead where it counts for many people: it has 63 US App Store ratings at 4.7 stars, while SubLive has none yet.
 
 ## SubLive vs Hono at a glance
 
@@ -25,8 +25,8 @@ SubLive and Hono Translate do the same core job: live translated subtitles float
 | Lifetime purchase | No | Yes — $49.99 |
 | Free trial | 3 days | 7 days (yearly plan) |
 | Free use | 10 minutes, then 5 minutes a day | Free to try; no minute limit published |
-| US App Store rating | 0 ratings | 4.7 stars, 59 ratings |
-| Current version | 1.4 | 1.3.3 (updated Nov 29, 2026) |
+| US App Store rating | 0 ratings | 4.7 stars, 63 ratings |
+| Current version | 1.4 | 1.3.5 |
 | Needs iOS | 26.4 or later | 26.0 or later |
 | On-device translation | Yes — fully on-device, works offline after setup | Yes — on-device; Sound may translate text online while a language pack downloads |
 | Languages | 11 in, 21 out | 14 in, 20 out |
@@ -36,7 +36,7 @@ SubLive and Hono Translate do the same core job: live translated subtitles float
 | Chart rank | Not in the charts (0 US ratings) | Top Grossing (Reference) #37 in Japan, #26 in South Korea |
 | Weverse lives | Yes — same System Audio flow as any app | Yes — listed in its tested apps |
 
-Sources: Hono's facts come from [honoapps.com](https://honoapps.com/honotranslate/) and its [US App Store listing](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6799000160); chart ranks from [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6799000160). Ratings re-checked 2026-12-07; all other facts checked 2026-12-03. SubLive's facts are from SubLive's own App Store listing and site.
+Sources: Hono's facts come from [honoapps.com](https://honoapps.com/honotranslate/) and its [US App Store listing](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6799000160); chart ranks from [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6799000160). Ratings re-checked 2026-12-14; all other facts checked 2026-12-03. SubLive's facts are from SubLive's own App Store listing and site.
 
 ## Better than us at
 
@@ -44,12 +44,12 @@ Hono does several things SubLive does not — and if any of these is what you ne
 
 - **Earbuds:** a face-to-face conversation is translated into your ears, with subtitles on screen at the same time.
 - **Older iOS:** it needs iOS 26.0, so iPhones that cannot yet run SubLive (26.4+) can run Hono.
-- **Proof:** 59 US ratings at 4.7 stars and top-grossing chart ranks in Japan and South Korea. SubLive has 0 US ratings.
+- **Proof:** 63 US ratings at 4.7 stars and top-grossing chart ranks in Japan and South Korea. SubLive has 0 US ratings.
 - **Lifetime purchase:** pay $49.99 once, no subscription. SubLive has no lifetime option.
 
 ## Frictions, from Hono's own listing
 
-Hono has almost no public complaints — 59 US ratings at 4.7 stars. The frictions below are not user complaints: Hono states them itself, in the "Before you buy" section of its App Store listing:
+Hono has almost no public complaints — 63 US ratings at 4.7 stars. The frictions below are not user complaints: Hono states them itself, in the "Before you buy" section of its App Store listing:
 
 - **Sound and Screen can't run at once.** Changing the spoken language means starting again: "Sound and Screen can't run at once. Changing the spoken language means starting again."
 - **Your own PiP closes the subtitles.** "If the app you are watching opens its own Picture in Picture, the subtitle window closes."
