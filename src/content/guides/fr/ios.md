@@ -9,10 +9,19 @@ meta:
   - "iOS 26.4+"
 cardTitle: "Démarrer System Audio."
 cardDek: "Choisissez SubLive dans le sélecteur système, touchez « Démarrer la diffusion » et attendez le compte à rebours — les mêmes étapes sur toutes les versions."
-updated: "2026-12-01"
+updated: "2026-12-16"
 ---
 
 Oui. Ouvrez SubLive, démarrez System Audio et lancez n'importe quelle vidéo : les sous-titres apparaissent dans une fenêtre flottante, même si la vidéo n'a pas de sous-titres. La traduction se fait sur votre iPhone ; votre audio ne quitte jamais le téléphone.
+
+
+### L'iPhone ne traduit-il pas déjà les vidéos tout seul ?
+
+En partie — et si l'option intégrée vous suffit, utilisez-la ; elle est gratuite. Les **sous-titres en direct** d'Apple (Réglages > Accessibilité > Sous-titres en direct) transcrivent la parole dans la langue parlée ; ils ne la traduisent pas. Les sous-titres traduits d'Apple sont documentés pour les appels FaceTime individuels compatibles sur les iPhone avec Apple Intelligence, pas comme un interrupteur qui traduit la vidéo de n'importe quelle app.
+
+- Des sous-titres dans la même langue suffisent → utilisez les sous-titres en direct.
+- La vidéo a déjà des sous-titres lisibles ou la traduction automatique de YouTube fonctionne → utilisez-les.
+- Une vidéo ou un direct en langue étrangère doit être traduit dans votre langue, en flottant sur l'app → c'est le vide que comble SubLive : il traduit l'audio lui-même en sous-titres bilingues, sur votre iPhone.
 
 ### Étape 0 : Préparez les ressources
 
