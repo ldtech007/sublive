@@ -9,10 +9,19 @@ meta:
   - "iOS 26.4+"
 cardTitle: "Starting System Audio."
 cardDek: "One flow on every version — pick SubLive, tap Start Broadcast, and wait for the countdown."
-updated: "2026-12-01"
+updated: "2026-12-16"
 ---
 
 Yes. Open SubLive, start System Audio, and play any video — subtitles appear in a floating window, even if the video has no captions. Translation runs on your iPhone; your audio never leaves the phone.
+
+
+### Doesn't iPhone already translate videos on its own?
+
+Partly — and if the built-in option covers you, use it; it's free. Apple's **Live Captions** (Settings > Accessibility > Live Captions) transcribes speech in the language being spoken; it does not translate it. Apple's translated captions are documented for supported one-on-one FaceTime calls on Apple Intelligence iPhones, not as a switch that translates any app's video.
+
+- Same-language captions are enough → use Live Captions.
+- The video already has captions you can read, or YouTube's auto-translate works on it → use those.
+- A foreign-language video or live stream needs translating into your language, floating over the app → that is the gap SubLive fills: it translates the audio itself into bilingual subtitles, on your iPhone.
 
 ### How to start System Audio
 
