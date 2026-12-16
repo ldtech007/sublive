@@ -10,10 +10,19 @@ meta:
   - "iOS 26.4+"
 cardTitle: "System Audio starten."
 cardDek: "Ein Ablauf für jede iOS-Version — SubLive in der Systemauswahl wählen, auf „Übertragung starten“ tippen, Countdown abwarten."
-updated: "2026-12-01"
+updated: "2026-12-16"
 ---
 
 Ja. Öffnen Sie SubLive, starten Sie System Audio und spielen Sie ein beliebiges Video ab — die Untertitel erscheinen in einem schwebenden Fenster, auch wenn das Video keine Untertitel hat. Die Übersetzung läuft auf Ihrem iPhone; Ihr Ton verlässt das Telefon nie.
+
+
+### Übersetzt das iPhone Videos nicht schon selbst?
+
+Teilweise — und wenn die eingebaute Option reicht, nutzen Sie sie; sie ist kostenlos. Apples **Live-Untertitel** (Einstellungen > Bedienungshilfen > Live-Untertitel) transkribieren Sprache in der gesprochenen Sprache; sie übersetzen nicht. Apples übersetzte Untertitel sind für unterstützte FaceTime-Einzelgespräche auf iPhones mit Apple Intelligence dokumentiert, nicht als Schalter, der Videos in jeder App übersetzt.
+
+- Untertitel in derselben Sprache genügen → Live-Untertitel nutzen.
+- Das Video hat bereits lesbare Untertitel oder YouTubes automatische Übersetzung funktioniert → diese nutzen.
+- Ein fremdsprachiges Video oder ein Livestream soll in Ihre Sprache übersetzt über der App schweben → genau diese Lücke füllt SubLive: Es übersetzt den Ton selbst in zweisprachige Untertitel, auf Ihrem iPhone.
 
 ### Schritt 0: Vor dem Start: Downloads abschließen
 
