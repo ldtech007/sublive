@@ -9,10 +9,19 @@ meta:
   - "iOS 26.4+"
 cardTitle: "Como iniciar o System Audio."
 cardDek: "Um único fluxo para começar o System Audio: escolha o SubLive no seletor do sistema e toque em «Iniciar transmissão»."
-updated: "2026-12-01"
+updated: "2026-12-16"
 ---
 
 Sim. Abra o SubLive, inicie o System Audio e reproduza qualquer vídeo — as legendas aparecem em uma janela flutuante, mesmo que o vídeo não tenha legendas. A tradução roda no seu iPhone; seu áudio nunca sai do celular.
+
+
+### O iPhone já não traduz vídeos sozinho?
+
+Em parte — e se a opção integrada basta para você, use-a; é grátis. As **legendas ao vivo** da Apple (Ajustes > Acessibilidade > Legendas ao vivo) transcrevem a fala no idioma falado; não traduzem. As legendas traduzidas da Apple são documentadas para chamadas individuais do FaceTime compatíveis em iPhones com Apple Intelligence, não como um interruptor que traduz o vídeo de qualquer app.
+
+- Legendas no mesmo idioma bastam → use as legendas ao vivo.
+- O vídeo já tem legendas que você lê, ou a tradução automática do YouTube funciona → use essas.
+- Um vídeo ou live em outro idioma precisa ser traduzido para o seu, flutuando sobre o app → é essa lacuna que o SubLive preenche: ele traduz o próprio áudio em legendas bilíngues, no seu iPhone.
 
 ### Passo 0: Deixe os downloads prontos
 
