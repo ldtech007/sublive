@@ -180,7 +180,7 @@ export const dict = {
   faqQ2: "免费试用是怎么算的？",
   faqA2: "SubLive Pro 一开始有 3 天免费试用，试用结束后是每月 $2.99 或每年 $24.99，随时都可以在 iPhone 的订阅设置里取消。",
   faqQ3: "SubLive 会上传我的声音吗？",
-  faqA3: "不会。语音识别和翻译都在你的 iPhone 上完成，声音不会离开设备。System Audio 只抓其他 App 的声音，不会保存或传送你的画面。",
+  faqA3: "不会。语音识别和翻译都在你的 iPhone 上完成，声音不会离开设备。System Audio 只抓其他 App 的声音，不会保存或传送你的画面。v1.5 起可在 Apple 语音与端侧 Qwen 引擎之间切换。唯一例外：Pro 用户填自己的 Soniox API key 时，该云端模式会把音频发给 Soniox。",
   faqQ4: "支持哪些语言？",
   faqA4: "语音识别支持 11 种语言，翻译目标有 21 种，App 界面有 20 种语言可选。",
   faqQ5: "需要哪款 iPhone 或哪个 iOS 版本？",
