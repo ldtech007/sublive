@@ -190,7 +190,7 @@ export const dict = {
   faqQ2: "How does the free trial work?",
   faqA2: "SubLive Pro starts with a 3-day free trial. After the trial it's $2.99/month or $24.99/year. You can cancel anytime in your iPhone's subscription settings.",
   faqQ3: "Does SubLive upload my audio?",
-  faqA3: "No. Speech recognition and translation run entirely on your phone — your audio never leaves your device. System Audio only captures the sound of other apps; your screen is never saved or sent anywhere.",
+  faqA3: "No. Speech recognition and translation run entirely on your phone — your audio never leaves your device. System Audio only captures the sound of other apps; your screen is never saved or sent anywhere. Since v1.5 you can switch between Apple Speech and the on-device Qwen engine. The only exception: Pro users who add their own Soniox API key send audio to Soniox in that cloud mode.",
   faqQ4: "Which languages does it support?",
   faqA4: "It recognises speech in 11 languages and can translate into 21. The app's own interface is available in 20 languages.",
   faqQ5: "Which iPhone or iOS version do I need?",
