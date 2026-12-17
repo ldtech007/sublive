@@ -186,7 +186,7 @@ export const dict = {
   faqQ2: "Wie funktioniert die kostenlose Testphase?",
   faqA2: "SubLive Pro startet mit einer kostenlosen 3-Tage-Testphase. Danach kostet es $2.99 pro Monat oder $24.99 pro Jahr. Du kannst jederzeit in den Abo-Einstellungen deines iPhones kündigen.",
   faqQ3: "Wird mein Audio hochgeladen?",
-  faqA3: "Nein. Spracherkennung und Übersetzung laufen komplett auf deinem iPhone — dein Audio verlässt das Gerät nie. System Audio nimmt nur den Ton anderer Apps auf; dein Bildschirm wird weder gespeichert noch versendet.",
+  faqA3: "Nein. Spracherkennung und Übersetzung laufen komplett auf deinem iPhone — dein Audio verlässt das Gerät nie. System Audio nimmt nur den Ton anderer Apps auf; dein Bildschirm wird weder gespeichert noch versendet. Seit v1.5 kannst du zwischen Apple Speech und der On-Device-Qwen-Engine wechseln. Einzige Ausnahme: Pro-Nutzer mit eigenem Soniox-API-Key senden in diesem Cloud-Modus Audio an Soniox.",
   faqQ4: "Welche Sprachen werden unterstützt?",
   faqA4: "Sprache wird in 11 Sprachen erkannt, übersetzt werden kann in 21 Sprachen. Die Oberfläche der App gibt es in 20 Sprachen.",
   faqQ5: "Welches iPhone bzw. welche iOS-Version brauche ich?",
