@@ -56,7 +56,7 @@ Hono n'a presque aucune plainte publique : 63 avis aux États-Unis avec 4,7 éto
 
 ## Ce que nous ne ferons pas
 
-- Nous ne téléverserons pas votre audio — la traduction se fait sur votre iPhone.
+- En mode local, nous ne téléverserons pas votre audio : la traduction se fait sur votre iPhone. La seule option cloud est votre propre clé Soniox, si vous choisissez de l'ajouter.
 - Nous ne prétendrons pas offrir un mode écouteurs — nous ne l'avons pas.
 - Nous n'inventerons pas d'avis — nous avons 0 avis aux États-Unis, et cette page le dit.
 - Nous ne promettrons pas que le contenu protégé par DRM fonctionne — il peut bloquer le partage audio.
@@ -74,7 +74,7 @@ SubLive : $2.99/month ou $24.99/year. Hono : $3.99/month ou $29.99/year, avec un
 
 ### SubLive et Hono fonctionnent-ils hors ligne ?
 
-Oui, les deux traduisent sur l'appareil après le téléchargement des packs de langue. Une différence : pendant qu'un pack de langue est encore en cours de téléchargement, le mode Sound de Hono peut traduire le texte reconnu en ligne. SubLive ne téléverse jamais votre audio.
+Oui, les deux traduisent sur l'appareil après le téléchargement des packs de langue. Une différence : pendant qu'un pack de langue est encore en cours de téléchargement, le mode Sound de Hono peut traduire le texte reconnu en ligne. En mode local, SubLive ne téléverse jamais votre audio ; la seule exception est le mode cloud optionnel Soniox BYOK avec votre propre clé.
 
 ### Puis-je utiliser SubLive et Hono en même temps ?
 
