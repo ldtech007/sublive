@@ -14,7 +14,7 @@ cardDek: "Traduction dans le cloud sur tous les appareils contre traduction sur 
 updated: "2026-12-12"
 ---
 
-SubLive et Whisperr affichent tous deux des sous-titres traduits en direct, mais ils sont construits différemment. Whisperr envoie votre audio sur ses serveurs et le traduit là-bas, c'est pourquoi il fonctionne sur iPhone, Android, Mac, Windows et dans le navigateur. SubLive traduit entièrement sur votre iPhone, donc il fonctionne hors ligne et votre audio ne quitte jamais votre téléphone. Choisissez Whisperr pour un ordinateur ou pour traduire des réunions ; SubLive pour l'iPhone seul, avec votre audio sur votre téléphone. Whisperr est en avance : 4,0 étoiles sur l'App Store (146 avis) contre 0 avis pour SubLive.
+SubLive et Whisperr affichent tous deux des sous-titres traduits en direct, mais ils sont construits différemment. Whisperr envoie votre audio sur ses serveurs et le traduit là-bas, c'est pourquoi il fonctionne sur iPhone, Android, Mac, Windows et dans le navigateur. En mode local, SubLive traduit entièrement sur votre iPhone, donc il fonctionne hors ligne et votre audio ne quitte jamais votre téléphone. Choisissez Whisperr pour un ordinateur ou pour traduire des réunions ; SubLive pour l'iPhone seul, avec votre audio sur votre téléphone. Whisperr est en avance : 4,0 étoiles sur l'App Store (146 avis) contre 0 avis pour SubLive.
 
 ## SubLive vs Whisperr en un coup d'œil
 
@@ -25,7 +25,7 @@ SubLive et Whisperr affichent tous deux des sous-titres traduits en direct, mais
 | Utilisation gratuite | 10 minutes, puis 5 minutes par jour | Sessions gratuites de durée limitée (aucune minute publiée) ; les formules payantes sont au forfait avec utilisation illimitée |
 | Où ça fonctionne | iPhone et iPad (iOS 26.4+) | iPhone, iPad, Mac, Windows, Android, app web, extension Chrome |
 | Où se fait la traduction | Sur votre iPhone — hors ligne après la configuration | Sur les serveurs de Whisperr — connexion internet requise |
-| Votre audio | Ne quitte jamais votre téléphone | Envoyé sur les serveurs de Whisperr, traité en temps réel, puis supprimé |
+| Votre audio | Ne quitte jamais votre téléphone en mode local | Envoyé sur les serveurs de Whisperr, traité en temps réel, puis supprimé |
 | Langues | 11 en entrée, 21 en sortie | 62 listées sur son site (app web) |
 | Note sur l'App Store | 0 avis (États-Unis) | 4,0 étoiles, 146 avis (aussi 4,8 sur G2, 4,6 sur Google Play) |
 | Latence | Non publiée | Environ 0,2 seconde (affirmation de Whisperr) |
@@ -67,7 +67,7 @@ Whisperr compte 146 avis sur l'App Store américain, avec 4,0 étoiles — la pl
 
 ## Ce que nous ne ferons pas
 
-- Nous n'enverrons pas votre audio sur un serveur — il ne quitte jamais votre iPhone.
+- En mode local, nous n'enverrons pas votre audio sur un serveur : il ne quitte jamais votre iPhone. La seule option cloud est votre propre clé Soniox, si vous choisissez de l'ajouter.
 - Nous ne rejoindrons pas vos réunions comme un bot, ne partagerons pas votre traduction avec une salle et ne la lirons pas à voix haute — nous n'avons pas ces modes.
 - Nous n'inventerons pas d'avis — 0 avis aux États-Unis, dit clairement.
 - Nous ne promettrons pas que le contenu protégé par DRM fonctionne — il peut bloquer le partage audio.
@@ -89,7 +89,7 @@ SubLive : $2.99/month ou $24.99/year. Whisperr sur l'App Store américain : hebd
 
 ### Whisperr téléverse-t-il mon audio ?
 
-Oui. Votre audio va sur les serveurs de Whisperr, il est traité en temps réel puis supprimé. Les transcriptions ne sont enregistrées sur ses serveurs que si vous activez Save to Cloud. SubLive ne téléverse jamais votre audio.
+Oui. Votre audio va sur les serveurs de Whisperr, il est traité en temps réel puis supprimé. Les transcriptions ne sont enregistrées sur ses serveurs que si vous activez Save to Cloud. En mode local, SubLive ne téléverse jamais votre audio ; la seule exception est le mode cloud optionnel Soniox BYOK avec votre propre clé.
 
 ### Puis-je utiliser SubLive et Whisperr en même temps ?
 
