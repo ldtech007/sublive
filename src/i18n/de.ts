@@ -54,7 +54,7 @@ export const dict = {
   heroPill: "LIVE • PiP-Untertitel für iPhone",
   heroTitle: "SubLive — Live-Untertitel für jedes Video auf dem iPhone",
   heroAppStoreName: "App Store: “SubLive - Live Video Subtitles” • PiP Audio & Speech Translator",
-  heroLead: "Live-Untertitel für jedes Video und jede Sprache – in Echtzeit in Ihre Sprache übersetzt. Erkennung und Übersetzung laufen auf Ihrem iPhone, nichts wird hochgeladen. Das schwebende Bild-in-Bild-Fenster übersetzt weiter, auch wenn Sie zu anderen Apps wechseln!",
+  heroLead: "Live-Untertitel für jedes Video und jede Sprache – in Echtzeit in Ihre Sprache übersetzt. Im On-Device-Modus laufen Erkennung und Übersetzung auf Ihrem iPhone, nichts wird hochgeladen. Das schwebende Bild-in-Bild-Fenster übersetzt weiter, auch wenn Sie zu anderen Apps wechseln!",
   heroCtaGuides: "Zu den Anleitungen ↓",
   heroMetaTrial: "3-tägige kostenlose Testphase",
   heroMetaIos: "iOS 26.4+",
