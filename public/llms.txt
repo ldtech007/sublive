@@ -46,6 +46,7 @@ The site is available in 9 languages: English (https://sublive.ldtiger.com/), Ja
 ## Guides
 
 - Starting System Audio: https://sublive.ldtiger.com/guides/ios/
+- Bring your own Soniox key to SubLive (Pro): https://sublive.ldtiger.com/guides/soniox-byok/
 - Live subtitles for a Zoom meeting: https://sublive.ldtiger.com/guides/zoom/
 - Translate a live meeting or face-to-face conversation: https://sublive.ldtiger.com/guides/meeting/
 - How to translate a TikTok LIVE on iPhone in real time: https://sublive.ldtiger.com/guides/tiktok/
@@ -66,7 +67,7 @@ The site is available in 9 languages: English (https://sublive.ldtiger.com/), Ja
 
 - How much can I use for free? You get 10 minutes free in total. After that, 5 minutes free every day. Unused minutes do not carry over to the next day.
 - How does the free trial work? SubLive Pro starts with a 3-day free trial. After the trial it's $2.99/month or $24.99/year. Cancel anytime in your iPhone's subscription settings.
-- Does SubLive upload my audio? No. Speech recognition and translation run entirely on your phone — your audio never leaves your device. System Audio only captures the sound of other apps; your screen is never saved or sent anywhere.
+- Does SubLive upload my audio? Not in on-device mode. Speech recognition and translation run entirely on your phone — your audio never leaves your device. System Audio only captures the sound of other apps; your screen is never saved or sent anywhere. Since v1.5 you can switch between Apple Speech and the on-device Qwen engine. The only exception: Pro users who add their own Soniox API key send audio to Soniox in that cloud mode.
 - Which languages does it support? It recognises speech in 11 languages and can translate into 21. The app's own interface is available in 20 languages.
 - Which iPhone or iOS version do I need? SubLive requires iOS 26.4 or later.
 - Can I use it for Zoom meetings or short dramas? Yes. System Audio mode works with Zoom, Teams, Google Meet and other meeting apps, as well as short dramas and videos in other apps. For a face-to-face conversation in the same room, use Microphone mode instead.
