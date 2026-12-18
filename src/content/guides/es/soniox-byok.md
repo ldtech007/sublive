@@ -5,13 +5,13 @@ category: "everyday"
 pair: "Soniox"
 dek: "Los motores en el dispositivo siguen sin conexión. Los usuarios Pro pueden usar opcionalmente su propia clave API de Soniox; en ese caso el audio va a Soniox y no es offline."
 meta:
-  - "⏱ 2 min"
+  - "⏱ 5 min"
   - "3 steps"
   - "iOS 26.4+"
   - "Pro"
 cardTitle: "Tu clave, tu motor en la nube: solo si quieres."
 cardDek: "Función Pro opcional: reconocimiento en la nube con tu clave de Soniox. Qwen y Apple Speech en el dispositivo siguen totalmente offline."
-updated: "2026-12-17"
+updated: "2026-12-18"
 ---
 
 SubLive tiene dos tipos de motor de voz. Los **motores en el dispositivo** — Apple Speech y el nuevo motor local **Qwen** de la v1.5, entre los que puedes cambiar, con mayor precisión multilingüe, streaming por tokens y menor latencia — funcionan por completo en tu iPhone. No se sube nada.
@@ -20,7 +20,21 @@ Aparte, **los usuarios Pro pueden introducir su propia clave API de Soniox**. En
 
 ### Paso 1: Consigue una clave API de Soniox
 
-Crea una cuenta de Soniox, configura el pago y crea una clave API en su consola. Soniox es prepago: la recarga mínima es de $10, las tarifas no son reembolsables y el uso bilingüe en tiempo real cuesta unos $0.18 por hora (comprobado el 2026-12-13). **Empieza con la recarga mínima.**
+**1. Regístrate.** Entra en [console.soniox.com/signup](https://console.soniox.com/signup) y crea una cuenta con tu correo, o continúa con Google o GitHub.
+
+![Ilustración de la página de registro de Soniox](/soniox-byok-1-signup.png)
+
+**2. Crea la clave.** Inicia sesión en la consola y abre el proyecto predeterminado (**My First Project**). A la izquierda elige **API Keys → Create API key**, ponle un nombre reconocible (por ejemplo, `SubLive`), activa **Full access** y créala.
+
+![Ilustración de cómo crear una clave API en la consola de Soniox](/soniox-byok-2-create-key.png)
+
+**3. Cópiala en el momento.** La clave completa se muestra **una sola vez**. Cópiala y guárdala en un sitio seguro antes de cerrar esa pantalla, y no se la envíes a nadie: quien tenga tu clave puede gastar tu saldo.
+
+![Ilustración: la clave se muestra una sola vez, cópiala al momento](/soniox-byok-3-copy-key.png)
+
+**4. Recarga saldo.** En **Add Funds / Billing**, añade una tarjeta y recarga. Soniox es prepago: la recarga mínima es de $10, las tarifas no son reembolsables y el uso bilingüe en tiempo real cuesta unos $0.18 por hora (comprobado el 2026-12-13), así que $10 dan para unas 55 horas. **Empieza con la recarga mínima.** El pago automático viene desactivado por defecto; déjalo así.
+
+![Ilustración de cómo recargar $10 en la consola de Soniox](/soniox-byok-4-add-funds.png)
 
 ### Paso 2: Añade la clave en SubLive
 
