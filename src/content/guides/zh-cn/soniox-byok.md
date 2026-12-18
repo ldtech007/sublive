@@ -5,13 +5,13 @@ category: "everyday"
 pair: "Soniox"
 dek: "SubLive 的端侧引擎保持离线。Pro 用户可选填自己的 Soniox API key 走云端识别——那种模式音频会发给 Soniox，不算离线。"
 meta:
-  - "⏱ 2 min"
+  - "⏱ 5 min"
   - "3 steps"
   - "iOS 26.4+"
   - "Pro"
 cardTitle: "自己的 key，自己的云端引擎——想用才用。"
 cardDek: "可选 Pro 功能：用自己的 Soniox key 做云端语音识别。端侧 Qwen 与 Apple 语音引擎仍然完全离线。"
-updated: "2026-12-17"
+updated: "2026-12-18"
 ---
 
 SubLive 有两类语音引擎。**端侧引擎**——Apple 语音和 v1.5 新增的本地 **Qwen** 引擎，两者可切换，Qwen 多语种识别精度更高、Token 级流式出字、延迟更低——全部在你的 iPhone 上运行，不上传任何音频。
@@ -20,7 +20,21 @@ SubLive 有两类语音引擎。**端侧引擎**——Apple 语音和 v1.5 新�
 
 ### 第 1 步：拿到 Soniox API key
 
-注册 Soniox 账号、绑好付款，在控制台创建 API key。Soniox 是预付费：最低充值 $10，费用不可退，双语实时使用约 $0.18/小时（2026-12-13 核实）。**先只充最低额**，摸清用量再说。
+**1. 注册。**打开 [console.soniox.com/signup](https://console.soniox.com/signup)，用邮箱注册，或直接用 Google / GitHub 登录。
+
+![Soniox 注册页示意图](/soniox-byok-1-signup.png)
+
+**2. 创建 key。**登录控制台，进默认项目（**My First Project**），左侧选 **API Keys → Create API key**，起个好认的名字（比如 `SubLive`），权限打开 **Full access**，点创建。
+
+![在 Soniox 控制台创建 API key 示意图](/soniox-byok-2-create-key.png)
+
+**3. 当场复制。**完整 key **只显示一次**，关掉页面前先复制保存好。也不要把 key 发给任何人——拿到你 key 的人能花你的余额。
+
+![key 只显示一次、请当场复制的示意图](/soniox-byok-3-copy-key.png)
+
+**4. 充值。**在 **Add Funds / Billing** 里绑卡充值。Soniox 是预付费：最低充值 $10，费用不可退，双语实时使用约 $0.18/小时（2026-12-13 核实），$10 大约够用 55 小时。**先只充最低额**，摸清用量再说。autopay 默认不开，不用开。
+
+![在 Soniox 控制台充值 $10 示意图](/soniox-byok-4-add-funds.png)
 
 ### 第 2 步：在 SubLive 里填 key
 
