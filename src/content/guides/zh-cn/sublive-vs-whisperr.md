@@ -14,7 +14,7 @@ cardDek: "全设备云端翻译，对上 iPhone 设备端翻译。2026-12-14 核
 updated: "2026-12-12"
 ---
 
-SubLive 和 Whisperr 都能显示实时翻译字幕，但做法不同。Whisperr 把你的声音送到它的服务器上翻译，所以能在 iPhone、Android、Mac、Windows 和浏览器上跑。SubLive 完全在你的 iPhone 上翻译，所以可以离线使用，声音也绝不离开手机。如果你用电脑看、或需要翻译会议，选 Whisperr；如果你只在 iPhone 上看、想让声音留在手机里，选 SubLive。实绩上 Whisperr 领先：App Store 4.0 星（146 条），SubLive 的评分是 0 条。
+SubLive 和 Whisperr 都能显示实时翻译字幕，但做法不同。Whisperr 把你的声音送到它的服务器上翻译，所以能在 iPhone、Android、Mac、Windows 和浏览器上跑。端侧模式下，SubLive 完全在你的 iPhone 上翻译，所以可以离线使用，声音也绝不离开手机。如果你用电脑看、或需要翻译会议，选 Whisperr；如果你只在 iPhone 上看、想让声音留在手机里，选 SubLive。实绩上 Whisperr 领先：App Store 4.0 星（146 条），SubLive 的评分是 0 条。
 
 ## SubLive vs Whisperr 一览
 
@@ -25,7 +25,7 @@ SubLive 和 Whisperr 都能显示实时翻译字幕，但做法不同。Whisperr
 | 免费额度 | 10 分钟，之后每天 5 分钟 | 免费场次有时间限制（未公布分钟数）；付费方案是固定费用、不限量使用 |
 | 适用设备 | iPhone 与 iPad（iOS 26.4 以上） | iPhone、iPad、Mac、Windows、Android、网页版、Chrome 扩展 |
 | 翻译地点 | 在你的 iPhone 上 — 设置后可离线使用 | 在 Whisperr 的服务器上 — 需要联网 |
-| 你的声音 | 绝不离开手机 | 送到 Whisperr 服务器实时处理，用完即删 |
+| 你的声音 | 端侧模式下绝不离开手机 | 送到 Whisperr 服务器实时处理，用完即删 |
 | 语言数 | 识别 11 种、目标 21 种 | 网站列出 62 种（网页版） |
 | App Store 评分 | 0 条（美国） | 4.0 星、146 条（G2 4.8、Google Play 4.6） |
 | 延迟 | 未公布 | 约 0.2 秒（Whisperr 自称） |
@@ -67,7 +67,7 @@ Whisperr 在美国 App Store 有 146 条评分、4.0 星，大多数用户是满
 
 ## 我们不会做的事
 
-- 不会把你的声音送到服务器——它绝不离开你的 iPhone。
+- 端侧模式下不会把你的声音送到服务器——它绝不离开你的 iPhone。唯一的云端选项是你自己选择填入的 Soniox key。
 - 不会以机器人加入你的会议、不会把翻译分享给整个房间、不会念给你听——我们没有这些模式。
 - 不会编造评分——美国评分 0 条，直接写出来。
 - 不会保证 DRM 保护的内容一定能用——它可能拦截声音分享。
@@ -89,7 +89,7 @@ SubLive：$2.99/month 或 $24.99/year。Whisperr 在美国 App Store：周费 $7
 
 ### Whisperr 会上传我的声音吗？
 
-会。声音会送到 Whisperr 的服务器实时处理，用完即删。只有开启 Save to Cloud 时，逐字稿才会存在它的服务器上。SubLive 绝不上传你的声音。
+会。声音会送到 Whisperr 的服务器实时处理，用完即删。只有开启 Save to Cloud 时，逐字稿才会存在它的服务器上。端侧模式下 SubLive 绝不上传你的声音；唯一例外是你用自己的 key 开启可选的 Soniox BYOK 云端模式。
 
 ### 可以同时用 SubLive 和 Whisperr 吗？
 
