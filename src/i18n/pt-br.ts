@@ -52,7 +52,7 @@ export const dict = {
   heroPill: "AO VIVO • Legendas PiP para iPhone",
   heroTitle: "SubLive — legendas ao vivo para qualquer vídeo no iPhone",
   heroAppStoreName: "App Store: “SubLive - Live Video Subtitles” • PiP Audio & Speech Translator",
-  heroLead: "Legendas ao vivo para qualquer vídeo ou fala, traduzidas para o seu idioma em tempo real: o reconhecimento e a tradução acontecem no seu iPhone, sem enviar nada. A janela flutuante Picture-in-Picture continua traduzindo mesmo quando você troca de app!",
+  heroLead: "Legendas ao vivo para qualquer vídeo ou fala, traduzidas para o seu idioma em tempo real: no modo no aparelho, o reconhecimento e a tradução acontecem no seu iPhone, sem enviar nada. A janela flutuante Picture-in-Picture continua traduzindo mesmo quando você troca de app!",
   heroCtaGuides: "Ver os guias ↓",
   heroMetaTrial: "Teste grátis de 3 dias",
   heroMetaIos: "iOS 26.4+",
