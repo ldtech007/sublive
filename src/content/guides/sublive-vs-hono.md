@@ -56,7 +56,7 @@ Hono has almost no public complaints — 63 US ratings at 4.7 stars. The frictio
 
 ## What we will not do
 
-- We will not upload your audio — translation runs on your iPhone.
+- We will not upload your audio in on-device mode — translation runs on your iPhone. The only cloud option is your own Soniox key, if you choose to add one.
 - We will not claim an earbuds mode — we do not have one.
 - We will not invent ratings — we have 0 US ratings, and this page says so.
 - We will not promise DRM-protected content works — it may block audio sharing.
@@ -74,7 +74,7 @@ SubLive: $2.99/month or $24.99/year. Hono: $3.99/month or $29.99/year, with a $4
 
 ### Do SubLive and Hono both work offline?
 
-Yes, both translate on the device after you download the language packs. One difference: while a language pack is still downloading, Hono's Sound mode may translate the recognised text online. SubLive never uploads your audio.
+Yes, both translate on the device after you download the language packs. One difference: while a language pack is still downloading, Hono's Sound mode may translate the recognised text online. SubLive never uploads your audio in on-device mode; the only exception is the optional Soniox BYOK cloud mode using your own key.
 
 ### Can I use both SubLive and Hono?
 
