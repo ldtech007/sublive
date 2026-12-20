@@ -71,7 +71,7 @@ That is exactly the case this is for. SubLive translates the spoken audio, so no
 
 ### Can I use it for Chinese dramas on Viki too?
 
-Yes. Set the source language to Chinese instead of Korean. The same flow covers Korean, Chinese, Japanese, and Thai dramas on Viki — the app doesn't matter, only the audio.
+Yes. Set the source language to Chinese instead of Korean. The same flow covers Korean, Chinese, and Japanese dramas on Viki — the app doesn't matter, only the audio.
 
 ### Is my screen recorded or uploaded?
 
