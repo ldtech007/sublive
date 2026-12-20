@@ -52,6 +52,9 @@ The site is available in 9 languages: English (https://sublive.ldtiger.com/), Ja
 - How to translate a TikTok LIVE on iPhone in real time: https://sublive.ldtiger.com/guides/tiktok/
 - How to translate an Instagram Live on iPhone in real time: https://sublive.ldtiger.com/guides/instagram-live/
 - How to translate a Weverse live on iPhone in real time: https://sublive.ldtiger.com/guides/weverse/
+- How to translate a Twitch stream on iPhone: https://sublive.ldtiger.com/guides/twitch/
+- How to watch a VTuber stream with subtitles on iPhone: https://sublive.ldtiger.com/guides/vtuber/
+- How to translate a podcast on iPhone: https://sublive.ldtiger.com/guides/podcast/
 - Watch a K-drama with no subtitles on iPhone: https://sublive.ldtiger.com/guides/kdrama/
 - Watch a J-drama with no subtitles on iPhone: https://sublive.ldtiger.com/guides/jdrama/
 - Live subtitles for Rakuten Viki on iPhone: https://sublive.ldtiger.com/guides/viki/
@@ -436,6 +439,65 @@ No. The first-use speech and translation resources must be downloaded once, and 
 SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates).
 
 
+## How to translate a podcast on iPhone
+
+https://sublive.ldtiger.com/guides/podcast/
+
+Yes — SubLive translates a foreign-language podcast on iPhone while it plays, showing live bilingual subtitles in a floating window. Podcast apps may offer a transcript for some shows, but it's in the podcast's own language, not translated. SubLive listens to the playback audio through System Audio and translates it on-device, so it works in Apple Podcasts, Spotify or any other player, with no podcast-specific integration.
+
+### Step 0: Before you start: finish the downloads
+
+“Start Translation” stays disabled until the on-device resources are ready. Do this once, on Wi-Fi if you can:
+
+- Tap **“Download Speech”** → wait for **“Speech Ready”**
+- Tap **“Download Pack”** for the podcast's language → your language → wait for **“Pack Ready”**
+
+### Step 1: Choose languages & start
+
+In SubLive, choose **“System Audio — Translate video and app audio”**, set the source language to the podcast's language and the target to your language, then tap **“Start Translation”**.
+
+- The source language must match what's actually spoken — SubLive doesn't detect it for you
+- SubLive recognises speech in 11 languages and translates into 21; the pair must be one of the supported combinations
+
+### Step 2: Confirm in the system dialog
+
+iOS shows its system sharing dialog. Pick **SubLive**, tap **Start Broadcast**, and wait for the countdown to finish.
+
+- SubLive receives audio only — your screen is never saved or sent anywhere
+- Headphones are fine; the audio comes from iOS, not the microphone
+
+### Step 3: Dismiss & play
+
+Tap outside the dialog to dismiss it, switch to your podcast app, and press play. Subtitles float in the **“PiP”** window under **“Live Translation”**; drag the window wherever it reads best.
+
+- Paused audio produces no subtitles — subtitles follow the speech
+- Anything worth keeping lands in translation history (most recent 500 items), ready to copy
+
+> **Good to know:** Podcasts are the easiest case for live translation: one clear voice, no game sound, no crowd. If a host talks fast, dropping playback to 0.8× in your podcast app makes the subtitles noticeably calmer.
+
+## FAQ
+
+### Can I use it for language learning?
+
+That's a common use. Bilingual mode shows the original line with the translation under it, so you can listen first and glance down only when you miss something. Copy phrases from history afterwards to review them.
+
+### Does it work offline, like on a flight?
+
+Yes, once the packs are downloaded. Download the episode in your podcast app and the speech and language packs in SubLive while you're online; after that, on-device mode needs no connection.
+
+### Is my screen recorded or uploaded?
+
+No. System Audio captures audio only, and in on-device mode recognition and translation run on your iPhone — nothing is uploaded. The one exception is the optional Pro cloud mode where you add your own Soniox key; then audio goes to Soniox. First use needs internet to download the speech and language packs; after that it works offline.
+
+### Which iPhone does it need?
+
+iOS 26.4 or later. To start System Audio, pick SubLive in the system picker, tap Start Broadcast, and wait for the countdown — the same steps on every supported version.
+
+### Can I try it first?
+
+Yes. Free use is 10 minutes to start, then 5 minutes every day (resets daily, never accumulates), so you can test it on a real stream before deciding anything.
+
+
 ## Bring your own Soniox key to SubLive (Pro)
 
 https://sublive.ldtiger.com/guides/soniox-byok/
@@ -787,6 +849,65 @@ The resources for your pair aren't ready yet. Run “Download Speech” and “D
 The selected source language doesn't match the speech. Change it to the language actually being spoken and make sure the pair is Apple-supported.
 
 
+## How to translate a Twitch stream on iPhone
+
+https://sublive.ldtiger.com/guides/twitch/
+
+Yes — SubLive puts live translated subtitles over a Twitch stream on iPhone, whether or not the streamer sends captions. Twitch itself doesn't generate captions for viewers or translate speech, so if the stream is in Japanese, Korean, Spanish or another language you don't speak, the audio is the only thing to translate. SubLive listens to that audio through System Audio and translates it on-device, with no Twitch integration needed.
+
+### Step 0: Before you start: finish the downloads
+
+“Start Translation” stays disabled until the on-device resources are ready. Do this once, on Wi-Fi if you can:
+
+- Tap **“Download Speech”** → wait for **“Speech Ready”**
+- Tap **“Download Pack”** for the streamer's language → your language → wait for **“Pack Ready”**
+
+### Step 1: Choose languages & start
+
+In SubLive, choose **“System Audio — Translate video and app audio”**, set the source language to the streamer's language and the target to your language, then tap **“Start Translation”**.
+
+- The source language must match what's actually spoken — SubLive doesn't detect it for you
+- SubLive recognises speech in 11 languages and translates into 21; the pair must be one of the supported combinations
+
+### Step 2: Confirm in the system dialog
+
+iOS shows its system sharing dialog. Pick **SubLive**, tap **Start Broadcast**, and wait for the countdown to finish.
+
+- SubLive receives audio only — your screen is never saved or sent anywhere
+- Headphones are fine; the audio comes from iOS, not the microphone
+
+### Step 3: Dismiss & play
+
+Tap outside the dialog to dismiss it, switch to Twitch, and open the stream. Subtitles float over it in the **“PiP”** window under **“Live Translation”** as the streamer talks.
+
+- A quiet or paused stream produces no subtitles — there's no speech to translate
+- Chat is not translated; SubLive translates the voice only
+
+> **Good to know:** Game sound and music compete with the voice. A streamer talking over quiet gameplay comes through well; shouting over an explosion or a loud soundtrack is harder for any recogniser.
+
+## FAQ
+
+### Does Twitch have its own translated captions?
+
+No. Captions appear only when the streamer sends them, they're in the stream's own language, and there's no player setting that translates them. If the CC button shows nothing, translating the audio is the way in.
+
+### Which stream languages work?
+
+Set the source to whatever the streamer speaks — Japanese, Korean, Chinese, Spanish, French, German, Portuguese, Italian, Hindi or English are among the 11 recognised languages, with 21 target languages to read in. If the streamer switches language mid-stream, switch the source language to match; there's no speaker separation, so one source language at a time.
+
+### Is my screen recorded or uploaded?
+
+No. System Audio captures audio only, and in on-device mode recognition and translation run on your iPhone — nothing is uploaded. The one exception is the optional Pro cloud mode where you add your own Soniox key; then audio goes to Soniox. First use needs internet to download the speech and language packs; after that it works offline.
+
+### Which iPhone does it need?
+
+iOS 26.4 or later. To start System Audio, pick SubLive in the system picker, tap Start Broadcast, and wait for the countdown — the same steps on every supported version.
+
+### Can I try it first?
+
+Yes. Free use is 10 minutes to start, then 5 minutes every day (resets daily, never accumulates), so you can test it on a real stream before deciding anything.
+
+
 ## Live subtitles for Rakuten Viki on iPhone
 
 https://sublive.ldtiger.com/guides/viki/
@@ -859,6 +980,65 @@ No. System Audio captures audio only — screen visuals are never saved or trans
 SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates).
 
 Sources: SubLive facts from SubLive's own site and App Store listing. Viki's subtitle model (community-contributed subtitles, completion varies by episode, Viki Pass does not unlock region-restricted titles) per the Viki Help Center, as cited in independent guides checked 2026-12-02. Checked 2026-12-02.
+
+
+## How to watch a VTuber stream with subtitles on iPhone
+
+https://sublive.ldtiger.com/guides/vtuber/
+
+Yes — SubLive puts live translated subtitles over a Japanese VTuber stream on iPhone, so you can watch a raw stream as it airs instead of waiting for a clipped, subtitled version days later. It works the same on YouTube, Twitch or any other app: SubLive listens to the stream's audio through System Audio and translates it on-device. There's no VTuber-specific integration — and none is needed, because the subtitles come from the audio, not the platform.
+
+### Step 0: Before you start: finish the downloads
+
+“Start Translation” stays disabled until the on-device resources are ready. Do this once, on Wi-Fi if you can:
+
+- Tap **“Download Speech”** → wait for **“Speech Ready”**
+- Tap **“Download Pack”** for Japanese → your language → wait for **“Pack Ready”**
+
+### Step 1: Choose languages & start
+
+In SubLive, choose **“System Audio — Translate video and app audio”**, set the source language to Japanese and the target to your language, then tap **“Start Translation”**.
+
+- The source language must match what's actually spoken — SubLive doesn't detect it for you
+- SubLive recognises speech in 11 languages and translates into 21; the pair must be one of the supported combinations
+
+### Step 2: Confirm in the system dialog
+
+iOS shows its system sharing dialog. Pick **SubLive**, tap **Start Broadcast**, and wait for the countdown to finish.
+
+- SubLive receives audio only — your screen is never saved or sent anywhere
+- Headphones are fine; the audio comes from iOS, not the microphone
+
+### Step 3: Dismiss & play
+
+Tap outside the dialog to dismiss it, switch to the stream, and play it. Subtitles float over it in the **“PiP”** window under **“Live Translation”**, newest line as she speaks.
+
+- Members-only streams work too, as long as you can watch them — SubLive only needs the audio
+- Names and in-jokes can come out misspelled; recognition hears sounds, not fandom
+
+> **Good to know:** Singing, voice effects and loud game audio are the hard parts. Normal talking segments translate best; a karaoke stream will be rough in any live translator, this one included.
+
+## FAQ
+
+### Do I need the stream to have captions?
+
+No. SubLive translates the audio itself, so it doesn't depend on the streamer or YouTube providing captions. Auto-captions, where they exist, stay in the stream's language anyway.
+
+### What about Korean or English VTubers?
+
+Same flow — set the source language to Korean or English instead of Japanese. SubLive recognises 11 source languages and translates into 21, but the source must match what's spoken, and there's no speaker separation if two people talk over each other.
+
+### Is my screen recorded or uploaded?
+
+No. System Audio captures audio only, and in on-device mode recognition and translation run on your iPhone — nothing is uploaded. The one exception is the optional Pro cloud mode where you add your own Soniox key; then audio goes to Soniox. First use needs internet to download the speech and language packs; after that it works offline.
+
+### Which iPhone does it need?
+
+iOS 26.4 or later. To start System Audio, pick SubLive in the system picker, tap Start Broadcast, and wait for the countdown — the same steps on every supported version.
+
+### Can I try it first?
+
+Yes. Free use is 10 minutes to start, then 5 minutes every day (resets daily, never accumulates), so you can test it on a real stream before deciding anything.
 
 
 ## Translate a Weverse live on iPhone
