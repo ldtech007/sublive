@@ -71,7 +71,7 @@ Genau dafür ist sie da. SubLive übersetzt den gesprochenen Ton, also braucht e
 
 ### Kann ich sie auch für chinesische Dramen auf Viki nutzen?
 
-Ja. Stellen Sie die Ausgangssprache auf Chinesisch statt auf Koreanisch. Derselbe Ablauf deckt koreanische, chinesische, japanische und thailändische Dramen auf Viki ab — die App spielt keine Rolle, nur der Ton.
+Ja. Stellen Sie die Ausgangssprache auf Chinesisch statt auf Koreanisch. Derselbe Ablauf deckt koreanische, chinesische und japanische Dramen auf Viki ab — die App spielt keine Rolle, nur der Ton.
 
 ### Wird mein Bildschirm aufgezeichnet oder hochgeladen?
 
