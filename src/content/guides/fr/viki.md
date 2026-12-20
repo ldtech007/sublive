@@ -71,7 +71,7 @@ C'est exactement le cas pour lequel ça sert. SubLive traduit l'audio parlé, do
 
 ### Est-ce que ça marche aussi pour les dramas chinois sur Viki ?
 
-Oui. Mettez la langue source sur le chinois plutôt que sur le coréen. Le même flux couvre les dramas coréens, chinois, japonais et thaïlandais sur Viki : l'app n'a pas d'importance, seul l'audio compte.
+Oui. Mettez la langue source sur le chinois plutôt que sur le coréen. Le même flux couvre les dramas coréens, chinois et japonais sur Viki : l'app n'a pas d'importance, seul l'audio compte.
 
 ### Mon écran est-il enregistré ou envoyé ?
 
