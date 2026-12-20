@@ -52,6 +52,9 @@ The site is available in 9 languages: English (https://sublive.ldtiger.com/), Ja
 - How to translate a TikTok LIVE on iPhone in real time: https://sublive.ldtiger.com/guides/tiktok/
 - How to translate an Instagram Live on iPhone in real time: https://sublive.ldtiger.com/guides/instagram-live/
 - How to translate a Weverse live on iPhone in real time: https://sublive.ldtiger.com/guides/weverse/
+- How to translate a Twitch stream on iPhone: https://sublive.ldtiger.com/guides/twitch/
+- How to watch a VTuber stream with subtitles on iPhone: https://sublive.ldtiger.com/guides/vtuber/
+- How to translate a podcast on iPhone: https://sublive.ldtiger.com/guides/podcast/
 - Watch a K-drama with no subtitles on iPhone: https://sublive.ldtiger.com/guides/kdrama/
 - Watch a J-drama with no subtitles on iPhone: https://sublive.ldtiger.com/guides/jdrama/
 - Live subtitles for Rakuten Viki on iPhone: https://sublive.ldtiger.com/guides/viki/
