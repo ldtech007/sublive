@@ -3,7 +3,7 @@ title: "Einen Podcast auf dem iPhone übersetzen"
 scenario: "Podcast • Nur Audio"
 category: "video"
 pair: "Sprache des Podcasts → Ihre"
-dek: "Ein Podcast hat kein Bild zum Untertiteln, aber er hat Ton — und Ton ist alles, was SubLive braucht. Live übersetzte Untertitel für fremdsprachige Podcasts auf dem iPhone."
+dek: "Ein Podcast hat kein Bild, aber Ton — und Ton ist alles, was SubLive braucht. Live übersetzte Untertitel für fremdsprachige Podcasts auf dem iPhone."
 meta:
   - "⏱ 2 Min. Lesezeit"
   - "3 Schritte"
