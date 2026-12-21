@@ -1,0 +1,87 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { alternatesFor } from '../i18n/langs.ts';
+import { appStoreUrl } from '../lib/appStore.ts';
+import { CAMPAIGN_FORM_URL, getCampaignCopy, getCampaignExample } from '../i18n/campaign.ts';
+
+const { lang, dict } = Astro.props;
+const copy = getCampaignCopy(lang);
+const example = getCampaignExample(lang);
+const APP_STORE = appStoreUrl(lang);
+const prefix = lang === 'en' ? '' : `/${lang}`;
+const alternates = alternatesFor((l) => (l.path ? `/${l.path}/campaign/` : '/campaign/'));
+---
+<Layout lang={lang} title={copy.title} description={copy.description} alternates={alternates}>
+<div class="view article article-page">
+<div class="wrap">
+<div class="crumb"><a class="back-btn" href={`${prefix}/`}>{dict.guideBack}</a></div>
+<div class="art-hero">
+<span class="pill">{copy.pill}</span>
+<h1 style="margin-top:16px">{copy.h1}</h1>
+<p class="dek">{copy.dek}</p>
+</div>
+
+<h2 style="margin-top:36px;font-size:32px">{copy.tiersHeading}</h2>
+<div class="fact-grid" style="max-width:760px">
+{copy.tiers.map((t) => (
+<div class="fact"><b>{t.big}</b><span>{t.label}</span></div>
+))}
+</div>
+<p style="max-width:760px;color:var(--muted);margin-top:14px">{copy.tiersNote}</p>
+
+<h2 style="margin-top:36px;font-size:32px">{copy.howHeading}</h2>
+<div class="steps">
+{copy.steps.map((s, i) => (
+<div class="step">
+<div class="step-num">{i + 1}</div>
+<div><h3>{s.h}</h3><p>{s.p}</p></div>
+</div>
+))}
+</div>
+
+<div class="note-box" style="max-width:760px">
+<h3>{copy.postHeading}</h3>
+<ul style="grid-template-columns:1fr">
+{copy.postItems.map((item) => <li>{item}</li>)}
+</ul>
+</div>
+
+<h2 style="margin-top:36px;font-size:32px">{copy.disclosureHeading}</h2>
+<p style="max-width:760px;color:var(--muted);margin-top:12px">{copy.disclosureText}</p>
+<div class="tip" style="margin-top:14px">{copy.disclosureExample}</div>
+
+<h2 style="margin-top:36px;font-size:32px">{example.heading}</h2>
+<p style="max-width:760px;color:var(--muted);margin-top:12px">{example.intro}</p>
+<div class="note-box" style="max-width:760px">
+<h3>{example.titleLabel}：{example.postTitle}</h3>
+{example.body.map((p) => <p style="margin-top:12px">{p}</p>)}
+<ul style="grid-template-columns:1fr;margin-top:16px">
+{example.notes.map((n) => <li>{n}</li>)}
+</ul>
+</div>
+
+<h2 style="margin-top:36px;font-size:32px">{copy.submitHeading}</h2>
+<p style="max-width:760px;color:var(--muted);margin-top:12px">{copy.submitText}</p>
+{copy.submitButton && (
+<p style="margin-top:16px"><a class="btn btn-grad" href={CAMPAIGN_FORM_URL} target="_blank" rel="noopener">{copy.submitButton}</a></p>
+)}
+
+<h2 style="margin-top:36px;font-size:32px">{copy.rulesHeading}</h2>
+<ul class="checklist" style="max-width:760px">
+{copy.rules.map((r) => <li>{r}</li>)}
+</ul>
+
+<p style="max-width:760px;color:var(--muted);margin-top:24px;font-size:15px">{copy.note}</p>
+
+<div class="cta-card">
+<div>
+<h3>{copy.ctaTitle}</h3>
+<p>{copy.ctaText}</p>
+</div>
+<a class="btn btn-apple" href={APP_STORE} target="_blank" rel="noopener" aria-label={dict.appStoreAria} style="background:#fff;color:#000;border:1px solid #8A94A3">
+<span><small>{dict.ctaDownloadSmall}</small><strong>{dict.ctaDownloadStrong}</strong></span>
+</a>
+</div>
+</div>
+</div>
+</Layout>
