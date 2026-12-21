@@ -1,9 +1,9 @@
 ---
-title: "Utiliser votre propre clé Soniox dans SubLive (Pro)"
+title: "Votre propre clé Soniox dans SubLive (Pro)"
 scenario: "Option moteur cloud"
 category: "everyday"
 pair: "Soniox"
-dek: "Les moteurs sur l'appareil restent hors ligne. Les utilisateurs Pro peuvent, en option, utiliser leur propre clé API Soniox ; l'audio part alors chez Soniox et ce n'est pas hors ligne."
+dek: "Les moteurs sur l'appareil restent hors ligne. En Pro, vous pouvez utiliser votre propre clé API Soniox ; l'audio part chez Soniox, ce n'est pas hors ligne."
 meta:
   - "⏱ 5 min"
   - "3 steps"
