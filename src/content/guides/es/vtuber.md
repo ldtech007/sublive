@@ -1,9 +1,9 @@
 ---
-title: "Cómo ver un directo de VTuber con subtítulos en iPhone"
+title: "Ver un directo de VTuber con subtítulos en iPhone"
 scenario: "VTuber • hololive y más"
 category: "video"
 pair: "JA → tu idioma"
-dek: "Los directos en bruto de VTubers japonesas rara vez traen subtítulos, y las traducciones de fans llegan días después. SubLive traduce el directo en el mismo iPhone."
+dek: "Los directos en bruto de VTubers japonesas rara vez traen subtítulos y las traducciones de fans tardan días. SubLive los traduce en el mismo iPhone."
 meta:
   - "⏱ 2 min de lectura"
   - "3 pasos"
