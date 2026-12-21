@@ -1,9 +1,9 @@
 ---
-title: "Comment regarder un stream VTuber avec sous-titres sur iPhone"
+title: "Stream VTuber avec sous-titres sur iPhone"
 scenario: "VTuber • hololive et plus"
 category: "video"
 pair: "JA → votre langue"
-dek: "Les streams bruts de VTubers japonaises ont rarement des sous-titres, et les traductions de fans arrivent des jours plus tard. SubLive traduit le stream en direct, sur le même iPhone."
+dek: "Les streams bruts de VTubers japonaises ont rarement des sous-titres et les traductions de fans arrivent des jours plus tard. SubLive traduit en direct."
 meta:
   - "⏱ 2 min de lecture"
   - "3 étapes"
