@@ -1,5 +1,5 @@
 ---
-title: "How to watch a VTuber stream with subtitles on iPhone"
+title: "Watch a VTuber stream with subtitles on iPhone"
 scenario: "VTuber • hololive & more"
 category: "video"
 pair: "JA → your language"
