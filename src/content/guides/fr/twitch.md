@@ -3,7 +3,7 @@ title: "Comment traduire un stream Twitch sur iPhone"
 scenario: "Twitch • LIVE"
 category: "video"
 pair: "Langue du stream → la vôtre"
-dek: "Twitch n'affiche des sous-titres que si le streamer les envoie, et ne les traduit jamais. SubLive traduit l'audio du stream lui-même, en direct, sur votre iPhone."
+dek: "Twitch n'affiche des sous-titres que si le streamer les envoie, sans les traduire. SubLive traduit l'audio du stream en direct sur votre iPhone."
 meta:
   - "⏱ 2 min de lecture"
   - "3 étapes"
