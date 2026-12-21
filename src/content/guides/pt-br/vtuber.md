@@ -1,5 +1,5 @@
 ---
-title: "Como assistir a uma live de VTuber com legendas no iPhone"
+title: "Assistir a live de VTuber com legendas no iPhone"
 scenario: "VTuber • hololive e mais"
 category: "video"
 pair: "JA → seu idioma"
