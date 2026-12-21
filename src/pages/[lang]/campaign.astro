@@ -1,0 +1,13 @@
+---
+import CampaignPage from '../../components/CampaignPage.astro';
+import { getDict } from '../../i18n/index.ts';
+import { NON_EN_LANGS } from '../../i18n/langs.ts';
+
+export async function getStaticPaths() {
+  return NON_EN_LANGS.map((l) => ({ params: { lang: l.code } }));
+}
+
+const { lang } = Astro.params;
+const dict = getDict(lang);
+---
+<CampaignPage lang={lang} dict={dict} />
