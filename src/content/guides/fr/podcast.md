@@ -3,7 +3,7 @@ title: "Comment traduire un podcast sur iPhone"
 scenario: "Podcast • Audio seul"
 category: "video"
 pair: "Langue du podcast → la vôtre"
-dek: "Un podcast n'a pas d'image à sous-titrer, mais il a de l'audio — et l'audio est tout ce qu'il faut à SubLive. Des sous-titres traduits en direct pour les podcasts en langue étrangère."
+dek: "Un podcast n'a pas d'image à sous-titrer, mais il a de l'audio, et c'est tout ce qu'il faut à SubLive. Sous-titres traduits en direct sur iPhone."
 meta:
   - "⏱ 2 min de lecture"
   - "3 étapes"
