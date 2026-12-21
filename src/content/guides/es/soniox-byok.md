@@ -3,7 +3,7 @@ title: "Usa tu propia clave de Soniox en SubLive (Pro)"
 scenario: "Opción de motor en la nube"
 category: "everyday"
 pair: "Soniox"
-dek: "Los motores en el dispositivo siguen sin conexión. Los usuarios Pro pueden usar opcionalmente su propia clave API de Soniox; en ese caso el audio va a Soniox y no es offline."
+dek: "Los motores en el dispositivo siguen sin conexión. Con Pro puedes usar tu propia clave API de Soniox; el audio va a Soniox y no es offline."
 meta:
   - "⏱ 5 min"
   - "3 steps"
