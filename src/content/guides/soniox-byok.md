@@ -3,7 +3,7 @@ title: "Bring your own Soniox key to SubLive (Pro)"
 scenario: "Cloud engine option"
 category: "everyday"
 pair: "Soniox"
-dek: "SubLive's on-device engines stay offline. Pro users can optionally plug in their own Soniox API key for cloud recognition — audio then goes to Soniox, so this mode is not offline."
+dek: "SubLive's on-device engines stay offline. Pro users can plug in their own Soniox API key for cloud recognition — audio then goes to Soniox, not offline."
 meta:
   - "⏱ 5 min"
   - "3 steps"
