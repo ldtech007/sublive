@@ -12,6 +12,40 @@ const prefix = lang === 'en' ? '' : `/${lang}`;
 const alternates = alternatesFor((l) => (l.path ? `/${l.path}/campaign/` : '/campaign/'));
 ---
 <Layout lang={lang} title={copy.title} description={copy.description} alternates={alternates}>
+{lang === 'en' && (
+<script is:inline>
+(function(){try{
+  // One shared /campaign/ link for every region: send visitors to their
+  // language version. A stored manual choice (site language switcher)
+  // always wins; sessionStorage guard means we redirect at most once
+  // per session, so switching back to English is never bounced away.
+  if(sessionStorage.getItem('sublive-campaign-lang-redirect'))return;
+  var saved=localStorage.getItem('sublive-lang');
+  var target=null;
+  if(saved&&['en','ja','ko','es','de','fr','pt-br','zh-tw','zh-cn'].indexOf(saved)>-1){
+    if(saved==='en')return;
+    target=saved;
+  }else{
+    var list=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||''];
+    for(var i=0;i<list.length&&!target;i++){
+      var nav=(list[i]||'').toLowerCase();
+      if(!nav)continue;
+      if(nav.indexOf('hant')!==-1||nav==='zh-tw'||nav==='zh-hk'||nav==='zh-mo')target='zh-tw';
+      else if(nav.indexOf('zh')===0)target='zh-cn';
+      else{
+        var p=nav.split('-')[0];
+        if(p==='en')return;
+        if(p==='ja'||p==='ko'||p==='es'||p==='de'||p==='fr')target=p;
+        else if(p==='pt')target='pt-br';
+      }
+    }
+  }
+  if(!target)return;
+  sessionStorage.setItem('sublive-campaign-lang-redirect','1');
+  location.replace('/'+target+'/campaign/');
+}catch(e){}})();
+</script>
+)}
 <div class="view article article-page">
 <div class="wrap">
 <div class="crumb"><a class="back-btn" href={`${prefix}/`}>{dict.guideBack}</a></div>
