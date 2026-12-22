@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "Pas de sous-titres sur le live ? Utilisez System Audio."
 cardDek: "Traduisez l'audio d'un live Weverse en temps réel avec le flux System Audio générique — le même que pour toutes les autres apps."
-updated: "2026-12-09"
+updated: "2026-12-22"
 ---
 
 Oui. SubLive affiche des sous-titres traduits en direct sur n'importe quel live Weverse sur iPhone. Il écoute l'audio du live via System Audio, reconnaît la parole et la traduit directement sur l'appareil, sans intégration Weverse ni abonnement. Les sous-titres live de Weverse sont un avantage payant du Digital Membership, un abonnement par artiste (avis Weverse, 16 janvier 2025).
@@ -67,3 +67,23 @@ iOS 26.4 ou version ultérieure. Choisissez SubLive dans le sélecteur système,
 ### Combien ça coûte ?
 
 SubLive Pro commence par un essai gratuit de 3 jours, puis $2.99/month ou $24.99/year. L'utilisation gratuite est de 10 minutes au total, puis 5 minutes par jour (réinitialisation quotidienne, sans cumul).
+
+### Qu'est-ce qui a changé dans SubLive v1.5 ?
+
+La v1.5 a ajouté un moteur vocal Qwen sur l'appareil en plus d'Apple Speech, et les utilisateurs Pro peuvent utiliser leur propre clé Soniox (BYOK) pour un moteur cloud. En mode sur l'appareil, rien n'est envoyé et la traduction fonctionne hors ligne après le premier téléchargement. En mode BYOK, votre audio est envoyé à Soniox pour la reconnaissance : ce mode n'est pas hors ligne et ne fonctionne que si vous ajoutez votre propre clé et le choisissez. Voir le [guide Soniox BYOK](/fr/guides/soniox-byok/).
+
+### Traduit-il le texte affiché à l'écran ?
+
+Ce guide concerne l'audio du live. L'OCR d'écran peut aider pour une partie du texte à l'écran, mais le texte vertical n'est pas pris en charge et traduire un manga brut n'est pas un usage pris en charge.
+
+### Et si le live est en japonais, pas en coréen ?
+
+Réglez la langue source sur celle réellement parlée avant de commencer. SubLive ne détecte pas automatiquement la langue source ; si elle ne correspond pas, les sous-titres seront mauvais ou absents.
+
+## Guides associés
+
+- [Traduire un stream Twitch sur iPhone](/fr/guides/twitch/)
+- [Traduire un stream VTuber sur iPhone](/fr/guides/vtuber/)
+- [Traduire un podcast sur iPhone](/fr/guides/podcast/)
+
+Vérifié le 2026-12-22.
