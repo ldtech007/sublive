@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "No subtitles on the live? Use System Audio."
 cardDek: "Translate a Weverse live's audio in real time with the generic System Audio flow — the same flow as every other app."
-updated: "2026-12-09"
+updated: "2026-12-22"
 ---
 
 Yes — SubLive puts live translated subtitles over any Weverse live on iPhone. It listens to the live's audio through System Audio, recognizes the speech and translates it on-device, with no Weverse integration and no membership needed. Weverse's own live subtitles are a paid Digital Membership benefit, one membership per artist (Weverse notice, January 16, 2025).
@@ -67,3 +67,23 @@ iOS 26.4 or later. To start System Audio, pick SubLive in the system picker, the
 ### How much does it cost?
 
 SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates).
+
+### What changed in SubLive v1.5?
+
+v1.5 added an on-device Qwen speech engine alongside Apple Speech, plus an optional Soniox bring-your-own-key (BYOK) cloud engine for Pro users. In on-device mode nothing is uploaded and translation works offline after the first download. In BYOK mode your audio is sent to Soniox for recognition — that mode is not offline, and it only runs if you add your own key and choose it. See the [Soniox BYOK guide](/guides/soniox-byok/).
+
+### Does it translate text shown on screen?
+
+This guide is about the live's audio. Screen OCR can help with some on-screen text, but vertical text is not supported and raw manga translation is not a supported use — don't rely on SubLive for those.
+
+### What if the live is in Japanese, not Korean?
+
+Set the source language to whatever is actually spoken before you start. SubLive doesn't auto-detect the source language, so a mismatch means poor or no subtitles.
+
+## Related guides
+
+- [Translate a Twitch stream on iPhone](/guides/twitch/)
+- [Translate a VTuber stream on iPhone](/guides/vtuber/)
+- [Translate a podcast on iPhone](/guides/podcast/)
+
+Checked 2026-12-22.
