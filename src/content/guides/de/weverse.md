@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "Keine Untertitel im Live? Nutzen Sie System Audio."
 cardDek: "Übersetzen Sie den Ton eines Weverse-Lives in Echtzeit mit dem allgemeinen System-Audio-Ablauf — demselben Ablauf wie bei jeder anderen App."
-updated: "2026-12-09"
+updated: "2026-12-22"
 ---
 
 Ja. SubLive legt bei jedem Weverse-Live auf dem iPhone live übersetzte Untertitel darüber. Es hört den Ton des Lives über System Audio, erkennt die Sprache und übersetzt direkt auf dem Gerät — ohne Weverse-Integration und ohne Mitgliedschaft. Weverse-eigene Live-Untertitel sind eine kostenpflichtige Leistung der Digital Membership, eine Mitgliedschaft pro Künstler (Weverse-Mitteilung, 16. Januar 2025).
@@ -67,3 +67,23 @@ iOS 26.4 oder neuer. Der Ablauf ist auf jeder Version derselbe: SubLive in der S
 ### Was kostet es?
 
 SubLive Pro beginnt mit einer 3-tägigen kostenlosen Testphase, danach $2.99/month oder $24.99/year. Die kostenlose Nutzung beträgt insgesamt 10 Minuten, danach 5 Minuten pro Tag (täglich zurückgesetzt, nie angesammelt).
+
+### Was hat sich in SubLive v1.5 geändert?
+
+v1.5 brachte eine Qwen-Sprachengine auf dem Gerät neben Apple Speech, und Pro-Nutzer können mit eigenem Soniox-Schlüssel (BYOK) eine Cloud-Engine nutzen. Im Modus auf dem Gerät wird nichts hochgeladen, und die Übersetzung funktioniert nach dem ersten Download offline. Im BYOK-Modus wird Ihr Ton zur Erkennung an Soniox gesendet – dieser Modus ist nicht offline und läuft nur, wenn Sie Ihren eigenen Schlüssel hinzufügen und ihn wählen. Siehe die [Soniox-BYOK-Anleitung](/de/guides/soniox-byok/).
+
+### Übersetzt es auch Text auf dem Bildschirm?
+
+Diese Anleitung behandelt den Ton des Lives. Bildschirm-OCR kann bei manchem Text auf dem Bildschirm helfen, aber vertikaler Text wird nicht unterstützt, und das Übersetzen unübersetzter Manga ist kein unterstützter Einsatz.
+
+### Was, wenn der Live auf Japanisch statt Koreanisch ist?
+
+Stellen Sie die Ausgangssprache vor dem Start auf die tatsächlich gesprochene Sprache ein. SubLive erkennt die Ausgangssprache nicht automatisch; stimmt sie nicht, sind die Untertitel schlecht oder fehlen.
+
+## Verwandte Anleitungen
+
+- [Einen Twitch-Stream auf dem iPhone übersetzen](/de/guides/twitch/)
+- [Einen VTuber-Stream auf dem iPhone übersetzen](/de/guides/vtuber/)
+- [Einen Podcast auf dem iPhone übersetzen](/de/guides/podcast/)
+
+Geprüft am 2026-12-22.
