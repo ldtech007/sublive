@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "直播没有字幕？用 System Audio。"
 cardDek: "用通用 System Audio 流程实时翻译 Weverse 直播的音频——和其他 App 用的流程一样。"
-updated: "2026-12-09"
+updated: "2026-12-22"
 ---
 
 可以。SubLive 能在 iPhone 上给任何一场 Weverse 直播实时加上翻译字幕：它通过 System Audio 收听直播音频，在手机本地识别语音并翻译，不需要接入 Weverse，也不需要会员。Weverse 自己的直播字幕是付费 Digital Membership 的权益，每个艺人要单独开会员（Weverse 公告，2025 年 1 月 16 日）。
@@ -67,3 +67,23 @@ iOS 26.4 或更高版本。开始 System Audio 时，在系统菜单里选 SubLi
 ### 多少钱？
 
 SubLive Pro 先有 3 天免费试用，之后 $2.99/月或 $24.99/年。免费额度是总共 10 分钟，之后每天 5 分钟（每天重置，不累计）。
+
+### SubLive v1.5 有什么变化？
+
+v1.5 新增了端侧 Qwen 语音引擎（与 Apple Speech 并列），Pro 用户还可以自带 Soniox 密钥（BYOK）使用云端引擎。端侧模式下不上传任何内容，首次下载资源后可离线翻译。BYOK 模式下音频会发送给 Soniox 识别——该模式不是离线模式，且只有你自己添加密钥并主动选择时才会启用。详见 [Soniox BYOK 指南](/zh-cn/guides/soniox-byok/)。
+
+### 能翻译画面上的文字吗？
+
+本指南讲的是直播音频。屏幕 OCR 对部分画面文字有帮助，但不支持竖排文字，生肉漫画翻译也不是支持的用途——不要指望 SubLive 做这些。
+
+### 直播说的是日语不是韩语怎么办？
+
+开始前把源语言设成实际说的语言。SubLive 不会自动检测源语言，设错会导致字幕很差或没有字幕。
+
+## 相关指南
+
+- [在 iPhone 上翻译 Twitch 直播](/zh-cn/guides/twitch/)
+- [在 iPhone 上翻译 VTuber 直播](/zh-cn/guides/vtuber/)
+- [在 iPhone 上翻译播客](/zh-cn/guides/podcast/)
+
+核查日期 2026-12-22。
