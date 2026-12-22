@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "Sem legendas na live? Use o System Audio."
 cardDek: "Traduza o áudio de uma live do Weverse em tempo real com o fluxo genérico de System Audio — o mesmo fluxo de qualquer outro app."
-updated: "2026-12-09"
+updated: "2026-12-22"
 ---
 
 Sim. O SubLive coloca legendas traduzidas ao vivo sobre qualquer live do Weverse no iPhone. Ele ouve o áudio da live pelo System Audio, reconhece a fala e traduz no próprio aparelho, sem integração com o Weverse e sem assinatura. As legendas próprias do Weverse são um benefício pago da Digital Membership, uma assinatura por artista (aviso do Weverse, 16 de janeiro de 2025).
@@ -67,3 +67,23 @@ iOS 26.4 ou posterior. Para começar o System Audio, escolha **SubLive** no sele
 ### Quanto custa?
 
 O SubLive Pro começa com um teste grátis de 3 dias, depois $2.99/month ou $24.99/year. O uso grátis é de 10 minutos no total, depois 5 minutos por dia (zera todo dia, nunca acumula).
+
+### O que mudou no SubLive v1.5?
+
+A v1.5 adicionou um motor de voz Qwen no aparelho ao lado do Apple Speech, e usuários Pro podem usar a própria chave Soniox (BYOK) para um motor na nuvem. No modo no aparelho, nada é enviado e a tradução funciona offline após o primeiro download. No modo BYOK, seu áudio é enviado ao Soniox para reconhecimento — esse modo não é offline e só funciona se você adicionar sua própria chave e escolhê-lo. Veja o [guia Soniox BYOK](/pt-br/guides/soniox-byok/).
+
+### Ele traduz o texto exibido na tela?
+
+Este guia é sobre o áudio da live. O OCR de tela pode ajudar com parte do texto na tela, mas texto vertical não é compatível e traduzir mangá bruto não é um uso compatível.
+
+### E se a live for em japonês, não em coreano?
+
+Defina o idioma de origem como o que realmente está sendo falado antes de começar. O SubLive não detecta o idioma de origem automaticamente, então se não corresponder, as legendas serão ruins ou não aparecerão.
+
+## Guias relacionados
+
+- [Traduzir uma live da Twitch no iPhone](/pt-br/guides/twitch/)
+- [Traduzir uma live de VTuber no iPhone](/pt-br/guides/vtuber/)
+- [Traduzir um podcast no iPhone](/pt-br/guides/podcast/)
+
+Verificado em 2026-12-22.
