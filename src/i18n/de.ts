@@ -116,6 +116,9 @@ export const dict = {
   modeCardMicUi: "Microphone — Gespräche um Sie herum übersetzen",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "Hört über das Mikrofon Ihres iPhones bei Meetings und Gesprächen von Angesicht zu Angesicht zu. Kein System-Freigabedialog, keine zusätzliche Auswahl — einfach Mikrofonzugriff erlauben und loslegen.",
+  modeCardScreenUi: "Bildschirmübersetzung — Manga-Modus",
+  modeCardScreenTitle: "Bildschirmübersetzung",
+  modeCardScreenText: "Neu in v1.6: Der Manga-Modus der Bildschirmübersetzung liest vertikalen japanischen Text, sodass Sie unübersetzte Manga Seite für Seite lesen können. Auch Text in Spielen und fremdsprachigen Apps wird übersetzt.",
 
   // System Audio note-box.
   noteTitle: "Was System Audio kann — und was nicht",
@@ -193,6 +196,8 @@ export const dict = {
   faqA5: "SubLive braucht iOS 26.4 oder neuer.",
   faqQ6: "Kann ich es für Zoom-Meetings oder Kurzdramen nutzen?",
   faqA6: "Ja. Der System-Audio-Modus funktioniert mit Zoom, Teams, Google Meet und anderen Meeting-Apps sowie mit Kurzdramen und Videos aus anderen Apps. Für ein Gespräch von Angesicht zu Angesicht im selben Raum nimmst du den Microphone-Modus.",
+  faqQ7: "Kann es Manga übersetzen?",
+  faqA7: "Ja. Seit v1.6 hat die Bildschirmübersetzung einen Manga-Modus mit Unterstützung für vertikalen japanischen Text — praktisch für Manga ohne Übersetzung.",
 };
 
 export type Dict = typeof dict;
