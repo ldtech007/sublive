@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "劇沒有字幕？"
 cardDek: "用 System Audio 流程即時翻譯韓劇音訊——與其他 App 的流程完全相同。"
-updated: "2026-12-02"
+updated: "2026-12-23"
 ---
 
 韓劇或短劇如果沒有你看得懂的字幕，很容易跟不上劇情——故事推進得很快，暫停去查台詞會打斷場面。SubLive 直接在你的 iPhone 上即時翻譯音訊本身，不依賴影片 App 提供字幕。
@@ -66,3 +66,19 @@ iOS 會顯示系統分享對話框。確認分享，點按 <strong>Start Broadca
 ### 費用是多少？
 
 SubLive Pro 先有 3 天免費試用，之後是 $2.99/month 或 $24.99/year。免費額度是 10 分鐘，之後每天 5 分鐘（每天重設，絕不累積）。
+
+### SubLive v1.5 有什麼變化？
+
+v1.5 在 Apple Speech 之外新增端側 Qwen 語音引擎，Pro 用戶也可選用 Soniox BYOK（自備金鑰）雲端引擎。端側模式下不會上傳任何內容，首次下載後可離線翻譯。BYOK 模式會把音訊送到 Soniox 做辨識，該模式不是離線，且只有在你自己加入金鑰並選擇時才會啟用。見 [Soniox BYOK 指南](/zh-tw/guides/soniox-byok/)。
+
+### 畫面上的韓文，像招牌或訊息，也能翻譯嗎？
+
+這篇指南講的是劇的音訊。招牌、信件、聊天訊息等畫面文字可用螢幕翻譯幫忙；自 v1.6 起，其漫畫模式也支援直排日文，包括生肉漫畫。
+
+## 相關指南
+
+- [在 iPhone 上用即時字幕看 Rakuten Viki](/zh-tw/guides/viki/)
+- [在 iPhone 上看沒有字幕的日劇](/zh-tw/guides/jdrama/)
+- [在 iPhone 上即時翻譯 Weverse 直播](/zh-tw/guides/weverse/)
+
+核查日期 2026-12-23。
