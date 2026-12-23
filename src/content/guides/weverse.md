@@ -74,7 +74,7 @@ v1.5 added an on-device Qwen speech engine alongside Apple Speech, plus an optio
 
 ### Does it translate text shown on screen?
 
-This guide is about the live's audio. Screen OCR can help with some on-screen text, but vertical text is not supported and raw manga translation is not a supported use — don't rely on SubLive for those.
+This guide is about the live's audio. For on-screen text, Screen Translation can help — since v1.6 its Manga Mode also supports vertical Japanese text, including raw manga.
 
 ### What if the live is in Japanese, not Korean?
 
