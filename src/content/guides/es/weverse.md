@@ -74,7 +74,7 @@ La v1.5 añadió un motor de voz Qwen en el dispositivo junto a Apple Speech, y 
 
 ### ¿Traduce el texto que aparece en pantalla?
 
-Esta guía trata del audio del en vivo. El OCR de pantalla puede ayudar con parte del texto en pantalla, pero el texto vertical no es compatible y traducir manga sin traducir no es un uso compatible.
+Esta guía trata del audio del en vivo. Para el texto en pantalla está la traducción de pantalla: desde v1.6 su Modo Manga admite texto japonés vertical, incluido el manga sin traducir.
 
 ### ¿Y si el en vivo es en japonés, no en coreano?
 
