@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "No subtitles on the drama?"
 cardDek: "Translate a K-drama's audio live with the System Audio flow — same as any other app."
-updated: "2026-12-02"
+updated: "2026-12-23"
 ---
 
 A K-drama or short drama with no subtitles in your language is easy to lose track of — the story moves fast and pausing to look up lines breaks the scene. SubLive translates the audio itself, live, on your iPhone, so it does not depend on the video app providing captions.
@@ -66,3 +66,19 @@ No. System Audio captures audio only — screen visuals are never saved or trans
 ### How much does it cost?
 
 SubLive Pro starts with a 3-day free trial, then $2.99/month or $24.99/year. Free use is 10 minutes total, then 5 minutes per day (resets daily, never accumulates).
+
+### What changed in SubLive v1.5?
+
+v1.5 added an on-device Qwen speech engine alongside Apple Speech, plus an optional Soniox bring-your-own-key (BYOK) cloud engine for Pro users. In on-device mode nothing is uploaded and translation works offline after the first download. In BYOK mode your audio is sent to Soniox for recognition — that mode is not offline, and it only runs if you add your own key and choose it. See the [Soniox BYOK guide](/guides/soniox-byok/).
+
+### Does it translate Korean text shown on screen, like signs or messages?
+
+This guide is about the drama's audio. For on-screen text such as signs, letters, or chat messages, Screen Translation can help — since v1.6 its Manga Mode also supports vertical Japanese text, including raw manga.
+
+## Related guides
+
+- [Live subtitles for Rakuten Viki on iPhone](/guides/viki/)
+- [Watch a J-drama with no subtitles on iPhone](/guides/jdrama/)
+- [Translate a Weverse live on iPhone](/guides/weverse/)
+
+Checked 2026-12-23.
