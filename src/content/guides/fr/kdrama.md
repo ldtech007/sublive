@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "Pas de sous-titres sur le drama ?"
 cardDek: "Traduisez l'audio d'un K-drama en direct avec le flux System Audio, comme pour n'importe quelle autre app."
-updated: "2026-12-02"
+updated: "2026-12-23"
 ---
 
 Un K-drama ou un drama court sans sous-titres dans votre langue, c'est facile de perdre le fil : l'histoire avance vite, et mettre en pause pour chercher les répliques casse la scène. SubLive traduit l'audio lui-même, en direct, sur votre iPhone, sans dépendre des sous-titres fournis par l'app vidéo.
@@ -66,3 +66,19 @@ Non. System Audio capte uniquement l'audio — l'image de l'écran n'est jamais 
 ### Combien ça coûte ?
 
 SubLive Pro commence par un essai gratuit de 3 jours, puis $2.99/month ou $24.99/year. L'utilisation gratuite est de 10 minutes au total, puis 5 minutes par jour (réinitialisation quotidienne, sans cumul).
+
+### Qu'est-ce qui a changé dans SubLive v1.5 ?
+
+La v1.5 a ajouté un moteur vocal Qwen sur l'appareil en plus d'Apple Speech, ainsi qu'un moteur cloud optionnel Soniox BYOK (avec votre propre clé) pour les utilisateurs Pro. En mode sur l'appareil, rien n'est envoyé et la traduction fonctionne hors ligne après le premier téléchargement. En mode BYOK, votre audio est envoyé à Soniox pour la reconnaissance — ce mode n'est pas hors ligne et ne fonctionne que si vous ajoutez votre propre clé et le choisissez. Voir le [guide Soniox BYOK](/fr/guides/soniox-byok/).
+
+### Traduit-il le texte coréen à l'écran, comme les enseignes ou les messages ?
+
+Ce guide concerne l'audio du drama. Pour le texte à l'écran comme les enseignes, lettres ou messages de discussion, la traduction d'écran peut aider — depuis la v1.6, son mode manga prend aussi en charge le texte japonais vertical, y compris les mangas bruts.
+
+## Guides associés
+
+- [Sous-titres en direct pour Rakuten Viki sur iPhone](/fr/guides/viki/)
+- [Regarder un J-drama sans sous-titres sur iPhone](/fr/guides/jdrama/)
+- [Traduire un live Weverse sur iPhone en temps réel](/fr/guides/weverse/)
+
+Vérifié le 2026-12-23.
