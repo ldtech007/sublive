@@ -114,6 +114,9 @@ export const dict = {
   modeCardMicUi: "Microphone — Traduzir conversas ao seu redor",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "Escuta pelo microfone do iPhone para reuniões e conversas presenciais. Sem diálogo de compartilhamento do sistema, sem seletor de transmissão — basta permitir o acesso ao microfone e começar.",
+  modeCardScreenUi: "Tradução de tela — Modo Mangá",
+  modeCardScreenTitle: "Tradução de tela",
+  modeCardScreenText: "Novo na v1.6: o Modo Mangá da tradução de tela lê texto japonês vertical, para acompanhar mangá sem tradução página por página. Também traduz texto na tela de jogos e apps em outros idiomas.",
 
   // System Audio note-box.
   noteTitle: "O que o System Audio pode e não pode fazer",
@@ -191,6 +194,8 @@ export const dict = {
   faqA5: "É preciso ter o iOS 26.4 ou mais recente.",
   faqQ6: "Dá para usar em reuniões no Zoom ou para assistir a minisséries?",
   faqA6: "Sim. O modo System Audio funciona com Zoom, Teams, Google Meet e outros apps de reunião, e também com minisséries e vídeos de outros apps. Para uma conversa cara a cara no mesmo ambiente, use o modo Microphone.",
+  faqQ7: "Ele traduz mangá?",
+  faqA7: "Sim. Desde a v1.6, a tradução de tela tem um Modo Mangá com suporte a texto japonês vertical, útil para mangá que ainda não tem tradução.",
 };
 
 export type Dict = typeof dict;
