@@ -106,6 +106,9 @@ export const dict = {
   modeCardMicUi: "Microphone — Traduce las conversaciones a tu alrededor",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "Escucha a través del micrófono de tu iPhone en reuniones y conversaciones cara a cara. Sin diálogo de uso compartido del sistema ni selector de transmisión: solo permite el acceso al micrófono y empieza.",
+  modeCardScreenUi: "Traducción de pantalla — Modo Manga",
+  modeCardScreenTitle: "Traducción de pantalla",
+  modeCardScreenText: "Nuevo en v1.6: el Modo Manga de la traducción de pantalla lee texto japonés vertical, para seguir manga sin traducir página a página. También sirve para el texto en pantalla de juegos y apps en otros idiomas.",
 
   // System Audio note-box.
   noteTitle: "Qué puede y qué no puede hacer System Audio",
@@ -183,6 +186,8 @@ export const dict = {
   faqA5: "Necesitas iOS 26.4 o posterior.",
   faqQ6: "¿Puedo usarlo en reuniones de Zoom o para ver dramas cortos?",
   faqA6: "Sí. El modo System Audio funciona con Zoom, Teams, Google Meet y otras apps de reuniones, y también con dramas cortos y vídeos de otras apps. Para una conversación cara a cara en la misma habitación, usa el modo Microphone.",
+  faqQ7: "¿Puede traducir manga?",
+  faqA7: "Sí. Desde v1.6, la traducción de pantalla tiene un Modo Manga compatible con texto japonés vertical, útil para manga que aún no tiene traducción.",
 };
 
 export type Dict = typeof dict;
