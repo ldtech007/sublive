@@ -105,6 +105,9 @@ export const dict = {
   modeCardMicUi: "Microphone — 주변 대화를 번역해요",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "회의나 대면 대화에서 iPhone 마이크로 소리를 들어요. 따로 선택하는 화면 없이, 마이크 접근만 허용하고 시작하면 돼요.",
+  modeCardScreenUi: "화면 번역 — 만화 모드",
+  modeCardScreenTitle: "화면 번역",
+  modeCardScreenText: "v1.6 신규: 화면 번역의 만화 모드는 세로로 쓴 일본어를 지원해, 아직 번역되지 않은 원서 만화도 페이지별로 읽을 수 있습니다. 게임이나 외국어 앱의 화면 텍스트도 번역합니다.",
 
   // System Audio 안내 박스.
   noteTitle: "System Audio가 할 수 있는 일과 없는 일",
@@ -182,6 +185,8 @@ export const dict = {
   faqA5: "iOS 26.4 이상이 필요합니다.",
   faqQ6: "Zoom 회의나 숏드라마에도 사용할 수 있나요?",
   faqA6: "네. System Audio 모드는 Zoom, Teams, Google Meet 같은 회의 앱은 물론, 다른 앱의 숏드라마나 동영상에도 사용할 수 있습니다. 같은 방에서 직접 대화할 때는 Microphone 모드를 사용하세요.",
+  faqQ7: "만화도 번역할 수 있나요?",
+  faqA7: "네. v1.6부터 화면 번역에 만화 모드가 추가되어 세로 일본어 텍스트를 지원합니다. 아직 번역본이 없는 원서 만화를 볼 때 유용합니다.",
 };
 
 export type Dict = typeof dict;
