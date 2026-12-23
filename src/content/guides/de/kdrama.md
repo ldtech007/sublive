@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "Keine Untertitel im Drama?"
 cardDek: "Übersetzen Sie den Ton eines K-Dramas live mit dem System-Audio-Ablauf — derselbe Ablauf wie bei jeder anderen App."
-updated: "2026-12-02"
+updated: "2026-12-23"
 ---
 
 Bei einem K-Drama oder Kurzdrama ohne Untertitel in Ihrer Sprache verliert man leicht den Faden — die Geschichte läuft schnell, und wer pausiert, um Zeilen nachzuschlagen, reißt die Szene auseinander. SubLive übersetzt den Ton selbst, live, auf Ihrem iPhone, und hängt nicht davon ab, dass die Video-App Untertitel liefert.
@@ -66,3 +66,19 @@ Nein. System Audio erfasst nur Ton — Bildschirmbilder werden niemals gespeiche
 ### Was kostet es?
 
 SubLive Pro beginnt mit einer 3-tägigen kostenlosen Testphase, danach $2.99/month oder $24.99/year. Die kostenlose Nutzung beträgt insgesamt 10 Minuten, danach 5 Minuten pro Tag (täglich zurückgesetzt, nie angesammelt).
+
+### Was hat sich in SubLive v1.5 geändert?
+
+v1.5 ergänzte eine Qwen-Sprachengine auf dem Gerät neben Apple Speech sowie eine optionale Soniox-BYOK-Cloud-Engine (eigener Schlüssel) für Pro-Nutzer. Im Modus auf dem Gerät wird nichts hochgeladen, und die Übersetzung funktioniert nach dem ersten Download offline. Im BYOK-Modus wird dein Ton zur Erkennung an Soniox gesendet — dieser Modus ist nicht offline und läuft nur, wenn du deinen eigenen Schlüssel hinzufügst und ihn auswählst. Siehe die [Soniox-BYOK-Anleitung](/de/guides/soniox-byok/).
+
+### Übersetzt es koreanischen Text auf dem Bildschirm, etwa Schilder oder Nachrichten?
+
+Diese Anleitung geht um den Ton des Dramas. Bei Text auf dem Bildschirm wie Schildern, Briefen oder Chatnachrichten kann die Bildschirmübersetzung helfen — seit v1.6 unterstützt ihr Manga-Modus auch vertikalen japanischen Text, einschließlich Raw-Manga.
+
+## Ähnliche Anleitungen
+
+- [Live-Untertitel für Rakuten Viki auf dem iPhone](/de/guides/viki/)
+- [Ein J-Drama ohne Untertitel auf dem iPhone sehen](/de/guides/jdrama/)
+- [Weverse-Live auf dem iPhone in Echtzeit übersetzen](/de/guides/weverse/)
+
+Geprüft am 2026-12-23.
