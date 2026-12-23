@@ -13,7 +13,7 @@ const asRecord = (d: Dict) => d as unknown as Record<string, string>;
 export function homeFaq(dict: Dict): FaqItem[] {
   const rec = asRecord(dict);
   const out: FaqItem[] = [];
-  for (let i = 1; i <= 6; i++) {
+  for (let i = 1; i <= 7; i++) {
     const q = rec[`faqQ${i}`];
     const a = rec[`faqA${i}`];
     if (q && a) out.push({ q, a });
