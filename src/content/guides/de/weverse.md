@@ -74,7 +74,7 @@ v1.5 brachte eine Qwen-Sprachengine auf dem Gerät neben Apple Speech, und Pro-N
 
 ### Übersetzt es auch Text auf dem Bildschirm?
 
-Diese Anleitung behandelt den Ton des Lives. Bildschirm-OCR kann bei manchem Text auf dem Bildschirm helfen, aber vertikaler Text wird nicht unterstützt, und das Übersetzen unübersetzter Manga ist kein unterstützter Einsatz.
+Diese Anleitung behandelt den Ton des Lives. Für Text auf dem Bildschirm gibt es die Bildschirmübersetzung — seit v1.6 unterstützt ihr Manga-Modus auch vertikalen japanischen Text, einschließlich unübersetzter Manga.
 
 ### Was, wenn der Live auf Japanisch statt Koreanisch ist?
 
