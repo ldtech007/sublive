@@ -100,6 +100,9 @@ export const dict = {
   modeCardMicUi: "Microphone — 翻譯身邊的對話",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "透過 iPhone 麥克風收聽會議與面對面對話。沒有系統分享對話框——只要允許麥克風存取就能開始。",
+  modeCardScreenUi: "看畫面 — 漫畫模式",
+  modeCardScreenTitle: "看畫面",
+  modeCardScreenText: "v1.6 新增：看畫面的漫畫模式支援直式日文，生肉漫畫也能一頁頁跟著看。遊戲和外語 App 裡的畫面文字同樣能翻。",
 
   // System Audio note-box.
   noteTitle: "System Audio 做得到什麼、做不到什麼",
@@ -177,6 +180,8 @@ export const dict = {
   faqA5: "需要 iOS 26.4 或以上版本。",
   faqQ6: "Zoom 開會或追短劇也能用嗎？",
   faqA6: "可以。System Audio 模式適用於 Zoom、Teams、Google Meet 等會議 App，也適用於其他 App 裡的短劇和影片；如果是同一個房間面對面講話，改用 Microphone 模式。",
+  faqQ7: "能翻漫畫嗎？",
+  faqA7: "能。v1.6 起看畫面新增漫畫模式，支援直式日文，還沒出翻譯的生肉漫畫也能看。",
 };
 
 export type Dict = typeof dict;
