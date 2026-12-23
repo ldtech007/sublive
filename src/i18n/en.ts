@@ -120,6 +120,9 @@ export const dict = {
   modeCardMicUi: "Microphone — Translate conversations around you",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "Listens through your iPhone's microphone for meetings and face-to-face conversation. No system share dialog — just allow microphone access and start.",
+  modeCardScreenUi: "Screen Translation — Manga Mode",
+  modeCardScreenTitle: "Screen Translation",
+  modeCardScreenText: "New in v1.6: Manga Mode in Screen Translation reads vertical Japanese text, so you can follow raw, untranslated manga page by page. It also handles on-screen text in games and foreign apps.",
 
   // System Audio note-box.
   noteTitle: "What System Audio can and can't do",
@@ -197,6 +200,8 @@ export const dict = {
   faqA5: "SubLive requires iOS 26.4 or later.",
   faqQ6: "Can I use it for Zoom meetings or short dramas?",
   faqA6: "Yes. System Audio mode works with Zoom, Teams, Google Meet and other meeting apps, as well as short dramas and videos in other apps. For a face-to-face conversation in the same room, use Microphone mode instead.",
+  faqQ7: "Can it translate manga?",
+  faqA7: "Yes. Since v1.6, Screen Translation has a Manga Mode that supports vertical Japanese text — handy for raw manga that has no translation yet.",
 };
 
 export type Dict = typeof dict;
