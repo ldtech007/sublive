@@ -74,7 +74,7 @@ La v1.5 a ajouté un moteur vocal Qwen sur l'appareil en plus d'Apple Speech, et
 
 ### Traduit-il le texte affiché à l'écran ?
 
-Ce guide concerne l'audio du live. L'OCR d'écran peut aider pour une partie du texte à l'écran, mais le texte vertical n'est pas pris en charge et traduire un manga brut n'est pas un usage pris en charge.
+Ce guide concerne l'audio du live. Pour le texte à l'écran, la traduction d'écran peut aider — depuis v1.6, son Mode Manga prend aussi en charge le texte japonais vertical, y compris les mangas non traduits.
 
 ### Et si le live est en japonais, pas en coréen ?
 
