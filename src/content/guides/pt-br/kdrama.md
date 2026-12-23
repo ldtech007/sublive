@@ -11,7 +11,7 @@ meta:
   - "System Audio"
 cardTitle: "Sem legendas no drama?"
 cardDek: "Traduza o áudio de um K-drama ao vivo com o fluxo System Audio, igual ao de qualquer outro app."
-updated: "2026-12-02"
+updated: "2026-12-23"
 ---
 
 Um K-drama ou drama curto sem legendas no seu idioma é fácil de perder o fio: a história avança rápido, e pausar para procurar as falas quebra a cena. O SubLive traduz o próprio áudio, ao vivo, no seu iPhone, então não depende de o app de vídeo oferecer legendas.
@@ -66,3 +66,19 @@ Não. O System Audio captura só o áudio — a imagem da tela nunca é salva ne
 ### Quanto custa?
 
 O SubLive Pro começa com um teste grátis de 3 dias, depois $2.99/month ou $24.99/year. O uso grátis é de 10 minutos no total, depois 5 minutos por dia (zera todo dia, nunca acumula).
+
+### O que mudou no SubLive v1.5?
+
+A v1.5 adicionou um mecanismo de voz Qwen no aparelho junto ao Apple Speech, além de um mecanismo em nuvem opcional Soniox BYOK (com sua própria chave) para usuários Pro. No modo no aparelho, nada é enviado e a tradução funciona offline após o primeiro download. No modo BYOK, seu áudio é enviado ao Soniox para reconhecimento — esse modo não é offline e só funciona se você adicionar sua própria chave e escolhê-lo. Veja o [guia do Soniox BYOK](/pt-br/guides/soniox-byok/).
+
+### Ele traduz texto coreano na tela, como placas ou mensagens?
+
+Este guia é sobre o áudio do drama. Para texto na tela, como placas, cartas ou mensagens de chat, a tradução de tela pode ajudar — desde a v1.6, o modo mangá também suporta texto japonês vertical, incluindo mangá bruto.
+
+## Guias relacionados
+
+- [Legendas ao vivo para Rakuten Viki no iPhone](/pt-br/guides/viki/)
+- [Assistir a um J-drama sem legendas no iPhone](/pt-br/guides/jdrama/)
+- [Traduza uma live do Weverse no iPhone](/pt-br/guides/weverse/)
+
+Verificado em 2026-12-23.
