@@ -107,6 +107,9 @@ export const dict = {
   modeCardMicUi: "Microphone — 周りの会話を翻訳",
   modeCardMicTitle: "Microphone",
   modeCardMicText: "iPhoneのマイクで会議や対面の会話を聞き取ります。共有の確認画面は出ません。マイクへのアクセスを許可して開始するだけです。",
+  modeCardScreenUi: "画面翻訳 — 漫画モード",
+  modeCardScreenTitle: "画面翻訳",
+  modeCardScreenText: "v1.6で追加：画面翻訳の漫画モードは縦書きの日本語に対応し、未翻訳の漫画もページごとに読めます。ゲームや外国語アプリの画面文字にも使えます。",
 
   // System Audio 注意ボックス。
   noteTitle: "System Audioのできること・できないこと",
@@ -183,6 +186,8 @@ export const dict = {
   faqA5: "iOS 26.4以降が必要です。",
   faqQ6: "Zoom会議やショートドラマでも使えますか？",
   faqA6: "はい。System AudioモードはZoom、Teams、Google Meetなどの会議アプリや、他のアプリのショートドラマ・動画にも使えます。同じ部屋での対面の会話にはMicrophoneモードを使ってください。",
+  faqQ7: "漫画も翻訳できますか？",
+  faqA7: "はい。v1.6から画面翻訳に漫画モードが加わり、縦書きの日本語に対応しました。まだ翻訳されていない漫画を読むときに便利です。",
 };
 
 export type Dict = typeof dict;
