@@ -74,7 +74,7 @@ A v1.5 adicionou um motor de voz Qwen no aparelho ao lado do Apple Speech, e usu
 
 ### Ele traduz o texto exibido na tela?
 
-Este guia é sobre o áudio da live. O OCR de tela pode ajudar com parte do texto na tela, mas texto vertical não é compatível e traduzir mangá bruto não é um uso compatível.
+Este guia é sobre o áudio da live. Para texto na tela, a tradução de tela ajuda — desde a v1.6, o Modo Mangá também suporta texto japonês vertical, incluindo mangá sem tradução.
 
 ### E se a live for em japonês, não em coreano?
 
