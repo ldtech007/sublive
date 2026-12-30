@@ -8,10 +8,10 @@ meta:
   - "⏱ 3 min de leitura"
   - "Comparativo"
   - "iPhone"
-  - "Verificado em 2026-12-27"
+  - "Verificado em 2026-12-30"
 cardTitle: "SubLive ou Hono?"
-cardDek: "A mesma ideia, pontos fortes diferentes: fones e compra única contra um preço menor. Verificado em 2026-12-27."
-updated: "2026-12-27"
+cardDek: "A mesma ideia, pontos fortes diferentes: fones e compra única contra um preço menor. Verificado em 2026-12-30."
+updated: "2026-12-30"
 ---
 
 O SubLive e o Hono Translate fazem o mesmo trabalho: legendas traduzidas ao vivo flutuando sobre qualquer app do seu iPhone, traduzidas no aparelho. Escolha o Hono se você quiser ouvir uma conversa cara a cara nos fones de ouvido, ou se o seu iPhone está no iOS 26.0–26.3. Escolha o SubLive se quiser o preço mensal mais baixo e vê principalmente vídeos e lives — desde a v1.4 ele também lê o texto da tela, com o modo Screen OCR. O Hono está na frente onde importa: tem 68 avaliações na App Store dos EUA com 4,8 estrelas, enquanto o SubLive ainda não tem nenhuma.
@@ -36,7 +36,7 @@ O SubLive e o Hono Translate fazem o mesmo trabalho: legendas traduzidas ao vivo
 | Posição nos rankings | Fora dos rankings (0 avaliações nos EUA) | Top Grossing (Reference) nº 37 no Japão, nº 26 na Coreia do Sul |
 | Lives do Weverse | Sim — o mesmo fluxo de System Audio de qualquer app | Sim — na lista de apps testados |
 
-Fontes: os fatos sobre o Hono vêm de [honoapps.com](https://honoapps.com/honotranslate/) e da sua [página na App Store dos EUA](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6899000160); as posições nos rankings, do [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6899000160). Avaliações verificadas novamente em 2026-12-27; os demais dados, verificados em 2026-12-03. Os fatos sobre o SubLive vêm da sua própria página na App Store e do seu site.
+Fontes: os fatos sobre o Hono vêm de [honoapps.com](https://honoapps.com/honotranslate/) e da sua [página na App Store dos EUA](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6799000160); as posições nos rankings, do [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6799000160). Avaliações verificadas novamente em 2026-12-30; os demais dados, verificados em 2026-12-03. Os fatos sobre o SubLive vêm da sua própria página na App Store e do seu site.
 
 ## No que o Hono é melhor que nós
 
