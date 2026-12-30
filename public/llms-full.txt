@@ -627,7 +627,7 @@ SubLive and Hono Translate do the same core job: live translated subtitles float
 | Chart rank | Not in the charts (0 US ratings) | Top Grossing (Reference) #37 in Japan, #26 in South Korea |
 | Weverse lives | Yes — same System Audio flow as any app | Yes — listed in its tested apps |
 
-Sources: Hono's facts come from [honoapps.com](https://honoapps.com/honotranslate/) and its [US App Store listing](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6899000160); chart ranks from [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6899000160). Ratings re-checked 2026-12-27; all other facts checked 2026-12-03. SubLive's facts are from SubLive's own App Store listing and site.
+Sources: Hono's facts come from [honoapps.com](https://honoapps.com/honotranslate/) and its [US App Store listing](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6799000160); chart ranks from [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6799000160). Ratings re-checked 2026-12-30; all other facts checked 2026-12-03. SubLive's facts are from SubLive's own App Store listing and site.
 
 ## Better than us at
 
