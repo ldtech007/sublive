@@ -8,10 +8,10 @@ meta:
   - "⏱ 3 min read"
   - "Comparison"
   - "iPhone"
-  - "Checked 2026-12-27"
+  - "Checked 2026-12-30"
 cardTitle: "SubLive or Hono?"
-cardDek: "Same idea, different strengths — earbuds and a lifetime option vs a lower price. Checked 2026-12-27."
-updated: "2026-12-27"
+cardDek: "Same idea, different strengths — earbuds and a lifetime option vs a lower price. Checked 2026-12-30."
+updated: "2026-12-30"
 ---
 
 SubLive and Hono Translate do the same core job: live translated subtitles floating over any app on your iPhone, translated on the device. Pick Hono if you want to hear a face-to-face conversation in your earbuds, or your iPhone is still on iOS 26.0–26.3. Pick SubLive if you want the lower monthly price and mainly watch videos and live streams — since v1.4 it reads text on screen too, with its Screen OCR mode. Hono is ahead where it counts for many people: it has 68 US App Store ratings at 4.8 stars, while SubLive has none yet.
@@ -36,7 +36,7 @@ SubLive and Hono Translate do the same core job: live translated subtitles float
 | Chart rank | Not in the charts (0 US ratings) | Top Grossing (Reference) #37 in Japan, #26 in South Korea |
 | Weverse lives | Yes — same System Audio flow as any app | Yes — listed in its tested apps |
 
-Sources: Hono's facts come from [honoapps.com](https://honoapps.com/honotranslate/) and its [US App Store listing](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6899000160); chart ranks from [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6899000160). Ratings re-checked 2026-12-27; all other facts checked 2026-12-03. SubLive's facts are from SubLive's own App Store listing and site.
+Sources: Hono's facts come from [honoapps.com](https://honoapps.com/honotranslate/) and its [US App Store listing](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6799000160); chart ranks from [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6799000160). Ratings re-checked 2026-12-30; all other facts checked 2026-12-03. SubLive's facts are from SubLive's own App Store listing and site.
 
 ## Better than us at
 
