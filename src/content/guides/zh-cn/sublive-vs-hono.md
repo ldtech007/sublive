@@ -8,10 +8,10 @@ meta:
   - "⏱ 约 3 分钟"
   - "比较"
   - "iPhone"
-  - "2026-12-27 核对"
+  - "2026-12-30 核对"
 cardTitle: "SubLive 还是 Hono？"
-cardDek: "同样的想法，不同的强项——耳机模式与买断，对上更低的月费。2026-12-27 核对。"
-updated: "2026-12-27"
+cardDek: "同样的想法，不同的强项——耳机模式与买断，对上更低的月费。2026-12-30 核对。"
+updated: "2026-12-30"
 ---
 
 SubLive 和 Hono Translate 的核心功能相同：在 iPhone 任何 App 上方浮动显示实时翻译字幕，翻译都在设备上完成。如果你想用耳机听面对面对话的翻译，或 iPhone 还停在 iOS 26.0–26.3，选 Hono。如果你想要更低的月费、主要看视频和直播，选 SubLive——v1.4 起它也能用 Screen OCR 模式读屏幕文字。在很多人看重的地方，Hono 领先：美国 App Store 有 68 条评分、4.8 星，SubLive 目前还是 0 条。
@@ -36,7 +36,7 @@ SubLive 和 Hono Translate 的核心功能相同：在 iPhone 任何 App 上方�
 | 排行榜 | 未上榜（美国评分 0 条） | 畅销榜（Reference 类）日本第 37 名、韩国第 26 名 |
 | Weverse 直播 | 可以 — 与任何 App 相同的 System Audio 流程 | 可以 — 列在其测试过的 App 清单中 |
 
-来源：Hono 的事实来自 [honoapps.com](https://honoapps.com/honotranslate/) 与其[美国 App Store 页面](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6899000160)；排行榜来自 [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6899000160)。评分数量于 2026-12-27 复核；其余事实核查于 2026-12-03。SubLive 的事实来自 SubLive 自己的 App Store 页面与网站。
+来源：Hono 的事实来自 [honoapps.com](https://honoapps.com/honotranslate/) 与其[美国 App Store 页面](https://apps.apple.com/us/app/hono-translate-live-subtitles/id6799000160)；排行榜来自 [AppBrain](https://www.appbrain.com/appstore/hono-translate-live-subtitles/ios-6799000160)。评分数量于 2026-12-30 复核；其余事实核查于 2026-12-03。SubLive 的事实来自 SubLive 自己的 App Store 页面与网站。
 
 ## Hono 比我们强的地方
 
